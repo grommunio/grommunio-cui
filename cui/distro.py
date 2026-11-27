@@ -224,7 +224,12 @@ def _read_base_product_version() -> str:
 def _opensuse_leap_release() -> str:
     """Return the openSUSE Leap point-release used in the repo path."""
     version = get_distro_version()
-    if get_distro_id().startswith("opensuse") and re.match(r"^\d+\.\d+$", version):
+    distro_id = get_distro_id()
+    if re.match(r"^\d+\.\d+$", version) and (
+        distro_id.startswith("opensuse")
+        # appliances: VERSION_ID is the Leap base, skip old product versions
+        or (distro_id.startswith("grommunio") and int(version.split(".")[0]) < 100)
+    ):
         return version
     base = _read_base_product_version()
     if base:
