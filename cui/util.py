@@ -383,10 +383,11 @@ def reset_system_passwd(new_pw: str) -> bool:
     return False
 
 
-def reset_aapi_passwd(new_pw: str) -> bool:
-    """Reset admin-API password."""
+def reset_aapi_passwd(new_pw: str) -> Tuple[bool, str]:
+    """Reset admin-API password. Returns whether that worked and, if it did
+    not, the last thing grommunio-admin had to say about it."""
     if not new_pw:
-        return False
+        return False, ""
     exe = None
     for candidate in ("/usr/sbin/grommunio-admin", "/usr/bin/grommunio-admin",
                       "/usr/sbin/grammm-admin"):
@@ -394,7 +395,7 @@ def reset_aapi_passwd(new_pw: str) -> bool:
             exe = candidate
             break
     if exe is None:
-        return False
+        return False, ""
     try:
         # The password is fed through stdin rather than argv: /proc/<pid>/cmdline
         # is world readable, so any local account could read it off the process
@@ -402,10 +403,13 @@ def reset_aapi_passwd(new_pw: str) -> bool:
         with subprocess.Popen(
             [exe, "passwd", "--password-stdin"],
             stdin=subprocess.PIPE,
-            stderr=subprocess.DEVNULL,
-            stdout=subprocess.DEVNULL,
+            stderr=subprocess.STDOUT,
+            stdout=subprocess.PIPE,
         ) as proc:
-            proc.communicate(f"{new_pw}\n".encode())
-            return proc.returncode == 0
-    except OSError:
-        return False
+            said = proc.communicate(f"{new_pw}\n".encode())[0]
+            if proc.returncode == 0:
+                return True, ""
+            lines = said.decode(errors="replace").strip().splitlines()
+            return False, lines[-1].strip() if lines else ""
+    except OSError as exc:
+        return False, str(exc)

@@ -114,7 +114,14 @@ class AdminPassword(_PasswordPage):
         return [widgets.Card(self._form_rows())]
 
     def _apply(self, password: str) -> Tuple[bool, str]:
-        return util.reset_aapi_passwd(password), ""
+        ok, reason = util.reset_aapi_passwd(password)
+        if not ok and "--password-stdin" in reason:
+            # An admin-api from before it could be handed the password on
+            # stdin. Say what helps instead of what argparse said.
+            reason = _('grommunio-admin on this system is too old for this. '
+                       'Update the system under "%s" and try again.') \
+                % _("Repository & updates")
+        return ok, reason
 
     def _changed(self) -> str:
         return _("Admin password changed.")
