@@ -3,67 +3,51 @@
 # SPDX-FileCopyrightText: 2021-2026 grommunio GmbH
 """The main module of grommunio-cui."""
 import sys
-from typing import Tuple, Union
-# from pudb.remote import set_trace
-import urwid
-from cui import classes
-from cui.classes.gwidgets import GText, GEdit
-from cui import util, parameter
-from cui import distro, localetime, network  # noqa: F401  pulled in for `cui.distro` etc.
-import cui.classes.parser
-from cui.classes.application import Header, MainFrame, GScreen, ButtonStore
-from cui.classes.handler import ApplicationHandler
-from cui.classes.scroll import ScrollBar, Scrollable
-from cui.classes.button import GButton, GBoxButton
-from cui.classes.interface import BaseApplication, WidgetDrawer
-from cui.symbol import PRODUCTION, MAIN, MAIN_MENU, TERMINAL, LOGIN, REBOOT, SHUTDOWN, \
-    UNSUPPORTED, PASSWORD, MESSAGE_BOX, INPUT_BOX, LOG_VIEWER, ADMIN_WEB_PW, TIMESYNCD, \
-    KEYBOARD_SWITCH, REPO_SELECTION
+import syslog
+import traceback
+import warnings
+from typing import Optional, Tuple
 
-try:
-    import asyncio
-except ImportError:
-    import trollius as asyncio
+from cui import util
 
 _ = util.init_localization()
 
 
-class Application(ApplicationHandler):
-    """Placeholder class for future extensions"""
-
-
-def create_application() -> Tuple[Union[Application, None], bool]:
+def create_application() -> Tuple[Optional[object], bool]:
     """Creates and returns the main application"""
-    urwid.set_encoding("utf-8")
-    production = True
     if "--help" in sys.argv:
         print(_("Usage: %s [OPTIONS]") % sys.argv[0])
         print(_("\tOPTIONS:"))
         print(_("\t\t--help: Show this message."))
         print(_("\t\t-v/--debug: Verbose/Debugging mode."))
-        return None, PRODUCTION
-    app = Application()
-    if "-v" in sys.argv:
-        app.set_debug(True)
-    else:
-        app.set_debug(False)
-
-    app.view.gscreen.quiet = True
-
-    if "--hidden-login" in sys.argv:
-        production = False
-
-    return app, production
+        return None, True
+    # Imported late so that --help works without a terminal.
+    from cui.ui.app import App  # pylint: disable=import-outside-toplevel
+    return App(debug="-v" in sys.argv or "--debug" in sys.argv), True
 
 
-def main_app(immediate_restart: bool = False):
+def _log_warning(message, category, filename, lineno, _file=None, _line=None):
+    """Send a warning to the journal; on the terminal it would be scribbled
+    across the user interface."""
+    syslog.syslog(syslog.LOG_WARNING, "%s:%s: %s: %s" % (
+        filename, lineno, category.__name__, message))
+
+
+def main_app():
     """Starts main application."""
-    # application, PRODUCTION = create_application()
+    syslog.openlog("grommunio-cui")
+    warnings.showwarning = _log_warning
     application = create_application()[0]
-    # application.set_debug(True)
-    # application.gscreen.quiet = False
-    # # PRODUCTION = False
-    application.start(immediate_restart)
+    if application is None:
+        return
+    try:
+        application.start()
+    except Exception:
+        # On the console the traceback is gone as soon as the service
+        # restarts; keep it in the journal.
+        for line in traceback.format_exc().splitlines():
+            syslog.syslog(syslog.LOG_ERR, line)
+        raise
     print("\n\x1b[J")
 
 
