@@ -42,6 +42,53 @@ dispatched to the right backend automatically:
 
 grommunio-cui does not depend on yast2 on any distribution.
 
+User interface
+==============
+
+The start page shows the setup status of the appliance, the next open step
+and the URLs of the administration web interface. A sidebar leads to the
+settings; they open next to it instead of in stacked dialogs.
+
+* **Up/Down** select a page, **Enter** opens it, **Esc** goes back.
+* **Tab** and **Shift+Tab** walk through the inputs of a form.
+* Long lists (language, keyboard layout, time zone) are narrowed down by
+  typing.
+* **F1** switches between the dark and the light color set, **F5** changes
+  the keyboard layout, **F10** logs out on the console or exits when the CUI
+  was started from a shell.
+* The mouse works as well: a click on an entry, a button, a row or a check
+  box, the wheel to scroll. In a terminal window the terminal reports the
+  mouse. On the Linux console the CUI reads the pointing devices itself, so
+  gpm is not needed; the pointer disappears as soon as a key is pressed.
+
+The terminal has to be at least 80x24. Smaller sizes than 110x34 get a
+narrower sidebar and tighter spacing.
+
+On the system console the CUI asks for the password of root (or another
+system account) before it shows or changes settings, provided root has a
+password. The overview and the logs can be read without logging in.
+
+Colors follow the grommunio brand. The Linux console gets its sixteen color
+slots redefined for the time the CUI runs; terminals with 24-bit or 256
+colors get the nearest match. ``CUI_COLORS=vt|true|256|basic|mono`` overrides
+the detection.
+
+On the Linux console the logo is drawn at the resolution of the screen. For
+that the CUI replaces up to fifty glyphs of the console font that a console
+showing the CUI does not need (card suits, faces, frames of double lines) on
+its own virtual console, and puts the original ones back when it ends or
+opens the terminal. The shapes are those of the official logo. A character
+cell has two colors only, so the logo is drawn in one color and its grey
+shards as a fine chequerboard, which reads as a darker tone. Nothing has to
+be installed or configured for this. It
+takes a font with cells of 8x14, 8x16 or 16x32 pixels and a console of at
+least 37 lines; with fewer lines or fewer glyphs to spare the logo comes out
+smaller. Everywhere else the name stands without the logo: a terminal window
+draws ready-made characters only, and those are too coarse for it.
+
+Errors the CUI did not expect are written to the journal:
+``journalctl -t grommunio-cui``.
+
 Getting Started
 ===============
 
@@ -91,11 +138,14 @@ Translations
 ============
 
 First, use xgettext from the package ``gettext-tools`` and run it to search for
-``T_`` function calls to generate the template .pot file via:
+``_`` function calls to generate the template .pot file via:
 
 .. code-block:: sh
 
-	xgettext -kT_ -d cui -o locale/cui.pot cui/*.py
+	xgettext -L Python --from-code=UTF-8 -k_ --package-name=grommunio-cui \
+		--package-version=2.0 --copyright-holder="grommunio GmbH" \
+		--msgid-bugs-address=dev@grommunio.com -o locale/cui.pot \
+		$(find cui -name '*.py' | sort)
 
 Then use ``msgmerge`` to merge the new or changed keys into the corresponding
 language file.
@@ -103,7 +153,8 @@ language file.
 .. code-block:: sh
 
 	for lang in $(cd locale && echo */); do \
-		msgmerge --update locale/$lang/LC_MESSAGES/cui.po locale/cui.pot; \
+		msgmerge --update --no-fuzzy-matching \
+			locale/$lang/LC_MESSAGES/cui.po locale/cui.pot; \
 	done
 
 The translations are managed through a `Weblate project
