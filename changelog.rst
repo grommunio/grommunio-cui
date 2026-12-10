@@ -2,6 +2,7 @@ unreleased
 ==========
 
 * The ``grommunio-cui`` command passes its arguments on (``--help``, ``-v``).
+* Errors during the start of the CUI are written to the journal.
 * Translations are no longer loaded from the current directory.
 * The overview shows the version of Debian and Ubuntu, not the code name.
 * Redesigned user interface. A start page with the setup status, the next

@@ -37,16 +37,16 @@ def main_app():
     """Starts main application."""
     syslog.openlog("grommunio-cui")
     warnings.showwarning = _log_warning
-    application = create_application()[0]
-    if application is None:
-        return
     try:
+        application = create_application()[0]
+        if application is None:
+            return
         application.start()
-    except Exception:
-        # On the console the traceback is gone as soon as the service
-        # restarts; keep it in the journal.
-        for line in traceback.format_exc().splitlines():
-            syslog.syslog(syslog.LOG_ERR, line)
+    except BaseException as exc:
+        # The restart of the service wipes the traceback off the console.
+        if not isinstance(exc, (SystemExit, KeyboardInterrupt)):
+            for line in traceback.format_exc().splitlines():
+                syslog.syslog(syslog.LOG_ERR, line)
         raise
     print("\n\x1b[J")
 
