@@ -2,6 +2,7 @@ unreleased
 ==========
 
 * The ``grommunio-cui`` command passes its arguments on (``--help``, ``-v``).
+* The overview shows the version of Debian and Ubuntu, not the code name.
 * Redesigned user interface. A start page with the setup status, the next
   open step and the URLs of the administration web interface replaces the
   information screen; a sidebar replaces the main menu. Settings open next

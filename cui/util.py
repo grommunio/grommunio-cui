@@ -135,10 +135,14 @@ def get_os_release() -> Tuple[str, str]:
     try:
         with osr.open("r", encoding="utf-8") as file_handle:
             for line in file_handle:
-                if line.startswith("NAME"):
-                    name = line.strip().split("=")[1]
-                elif line.startswith("VERSION"):
-                    version = line.strip().split("=")[1]
+                key, _sep, value = line.strip().partition("=")
+                if key == "NAME":
+                    name = value
+                elif key == "VERSION":
+                    version = value
+                elif key == "VERSION_ID" and version == _("No version detectable"):
+                    # Tumbleweed has no VERSION.
+                    version = value
     except OSError:
         pass
     return name.strip('"'), version.strip('"')
