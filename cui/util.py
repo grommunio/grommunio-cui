@@ -25,6 +25,13 @@ def _(msg):
     return msg
 
 
+def local_locale_dir():
+    """The catalogs next to the code, or None."""
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "locale")
+    return path if os.path.exists(os.path.join(path, "de/LC_MESSAGES/cui.mo")) else None
+
+
 def init_localization(language: Union[str, str, Iterable[Union[str, str]], None] = ''):
     """Initialize localisation"""
     try:
@@ -33,9 +40,7 @@ def init_localization(language: Union[str, str, Iterable[Union[str, str]], None]
         # E.g. an SSH client that forwards a locale this system lacks.
         locale.setlocale(locale.LC_ALL, "C")
     try:
-        locale.bindtextdomain(
-            'cui', 'locale' if os.path.exists("locale/de/LC_MESSAGES/cui.mo") else None
-        )
+        locale.bindtextdomain('cui', local_locale_dir())
         locale.textdomain('cui')
         return locale.gettext
     except (OSError, AttributeError):
