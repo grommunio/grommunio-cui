@@ -96,23 +96,32 @@ def check_if_gradmin_exists():
     return False
 
 
-def check_if_password_is_set(user):
-    """Check if user exists in /etc/shadow and has his password set."""
-    file = "/etc/shadow"
-    items = {}
+def _shadow_field(user: str):
+    """user's password field in /etc/shadow (first entry, as PAM reads it), or None."""
     try:
-        if os.access(file, os.R_OK):
-            with open(file, encoding="utf-8") as file_handle:
-                for line in file_handle:
-                    parts = line.split(":")
-                    username = parts[0]
-                    password = parts[1]
-                    items[username.strip()] = password.strip()
-            if len(items.get(user)) > 0:
-                return True
+        with open("/etc/shadow", encoding="utf-8", errors="replace") as file_handle:
+            for line in file_handle:
+                parts = line.rstrip("\n").split(":")
+                if len(parts) > 1 and parts[0].strip() == user:
+                    return parts[1].strip()
     except OSError:
         pass
-    return False
+    return None
+
+
+def check_if_password_is_set(user):
+    """True if user's password field in /etc/shadow is not empty ("!" and "*" count)."""
+    return bool(_shadow_field(user))
+
+
+def password_state(user: str = "root") -> str:
+    """'set', 'locked' ("!..." or "*", as on sudo systems) or 'none' (empty or unknown)."""
+    field = _shadow_field(user)
+    if not field:
+        return "none"
+    if field.startswith(("!", "*")):
+        return "locked"
+    return "set"
 
 
 def pam_available() -> bool:

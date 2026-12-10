@@ -83,8 +83,9 @@ class SystemPassword(_PasswordPage):
                  "and is used for SSH logins.")
 
     def body(self) -> list:
-        is_set = util.check_if_password_is_set("root")
-        state = ("good", _("set")) if is_set else ("warn", _("not set"))
+        state = {"set": ("good", _("set")),
+                 "locked": ("warn", _("disabled"))}.get(
+                     util.password_state("root"), ("warn", _("not set")))
         return [widgets.Card([widgets.info(_("Status"), state),
                               urwid.Divider()] + self._form_rows())]
 

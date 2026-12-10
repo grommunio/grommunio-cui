@@ -87,10 +87,14 @@ def hostname() -> str:
 def collect() -> List[Check]:
     """Evaluate every step needed for a working grommunio installation."""
     checks = []
-    have_password = util.check_if_password_is_set("root")
-    checks.append(Check(
-        "password", _("System password"), OK if have_password else TODO,
-        _("set") if have_password else _("not set")))
+    state = util.password_state("root")
+    if state == "set":
+        checks.append(Check("password", _("System password"), OK, _("set")))
+    elif state == "locked":
+        # Normal on sudo systems.
+        checks.append(Check("password", _("System password"), HINT, _("disabled")))
+    else:
+        checks.append(Check("password", _("System password"), TODO, _("not set")))
     found = addresses()
     checks.append(Check(
         "network", _("Network"), OK if found else TODO,
@@ -123,8 +127,9 @@ def next_step(checks: List[Check]) -> Optional[str]:
     """Return the key of the first check the operator should take care of."""
     states = {check.key: check.state for check in checks}
     for key in ("password", "network", "hostname", "setup"):
-        if states.get(key) != OK:
-            return key
+        if states.get(key) == OK or (key == "password" and states.get(key) == HINT):
+            continue
+        return key
     return None
 
 

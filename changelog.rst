@@ -3,6 +3,7 @@ unreleased
 
 * The ``grommunio-cui`` command passes its arguments on (``--help``, ``-v``).
 * Errors during the start of the CUI are written to the journal.
+* A locked root password is shown as "disabled" rather than "set".
 * The CUI starts without python3-pamela, though nobody can log in then.
 * Translations are no longer loaded from the current directory.
 * The overview shows the version of Debian and Ubuntu, not the code name.
