@@ -14,7 +14,6 @@ from datetime import datetime
 import re
 
 import psutil
-from pamela import authenticate, PAMError
 
 from cui import distro as _distro
 from cui.classes import parser as _parser
@@ -116,6 +115,15 @@ def check_if_password_is_set(user):
     return False
 
 
+def pam_available() -> bool:
+    """False if python3-pamela is missing, so that nobody can log in."""
+    try:
+        import pamela  # noqa: F401 pylint: disable=import-outside-toplevel,unused-import
+    except ImportError:
+        return False
+    return True
+
+
 def authenticate_user(username: str, password: str, service: str = "login") -> bool:
     """
     Authenticates username against password on service.
@@ -126,9 +134,17 @@ def authenticate_user(username: str, password: str, service: str = "login") -> b
     :return: True on success, False if not.
     """
     try:
-        authenticate(username, password, service)
+        # Not packaged everywhere.
+        import pamela  # pylint: disable=import-outside-toplevel
+    except ImportError:
+        import syslog  # pylint: disable=import-outside-toplevel
+        syslog.syslog(syslog.LOG_ERR, "python3-pamela is not installed; "
+                      "nobody can log in")
+        return False
+    try:
+        pamela.authenticate(username, password, service)
         return True
-    except PAMError:
+    except pamela.PAMError:
         return False
 
 
