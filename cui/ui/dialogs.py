@@ -1,6 +1,8 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # SPDX-FileCopyrightText: 2026 grommunio GmbH
 """Modal dialogs: confirmation, login, list picker, busy indicator."""
+import syslog
+import time
 from typing import Callable, List, Optional
 
 import urwid
@@ -137,6 +139,7 @@ class Login(Dialog):
     def __init__(self, app, on_success: Callable):
         super().__init__(app)
         self._on_success = on_success
+        self._name = ""
         self._user = widgets.Field(_("User"), "root", label_width=14)
         self._password = widgets.Field(_("Password"), "", mask="*", label_width=14,
                                        on_submit=self._submit)
@@ -160,17 +163,35 @@ class Login(Dialog):
         password = self._password.value
         if not user or not password:
             return
-        self.app.run_task(
-            _("Checking credentials"),
-            lambda _progress: util.authenticate_user(user, password),
-            self._checked)
+        self._name = user
+
+        def check(_progress):
+            if not util.pam_available():
+                return "nopam"
+            started = time.monotonic()
+            if util.may_administer(user) and util.authenticate_user(user, password):
+                return "ok"
+            # Same delay for all, or it would tell who may administer.
+            time.sleep(max(0.0, 3 - (time.monotonic() - started)))
+            return "wrong"
+
+        self.app.run_task(_("Checking credentials"), check, self._checked)
 
     def _checked(self, result, error) -> None:
         self._password.value = ""
-        if result and not error:
+        if result == "nopam" and not error:
+            self._error.set_text(("bad", _("Logging in is not possible: python3-pamela "
+                                           "is not installed.")))
+            self._pile.focus_position = 3
+            return
+        if result == "ok" and not error:
+            syslog.syslog(syslog.LOG_AUTHPRIV | syslog.LOG_NOTICE,
+                          "Console unlocked by %s" % self._name)
             self.close()
             self._on_success()
             return
+        syslog.syslog(syslog.LOG_AUTHPRIV | syslog.LOG_NOTICE,
+                      "Failed console login as %s" % self._name)
         self._error.set_text(("bad", _("Incorrect credentials. Access denied!")))
         self._pile.focus_position = 3
 

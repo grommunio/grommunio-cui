@@ -2,7 +2,9 @@
 # SPDX-FileCopyrightText: 2021-2026 grommunio GmbH
 """The module contains all cui utilities/functions"""
 import cffi
+import grp
 import os
+import pwd
 import subprocess
 import time
 from pathlib import Path
@@ -122,6 +124,31 @@ def password_state(user: str = "root") -> str:
     if field.startswith(("!", "*")):
         return "locked"
     return "set"
+
+
+# Groups that get root through sudo.
+ADMIN_GROUPS = ("wheel", "sudo", "admin")
+
+
+def may_administer(user: str) -> bool:
+    """True for root, and for members of ADMIN_GROUPS if root's password is locked."""
+    if user == "root":
+        return True
+    # wheel grants no root rights on openSUSE.
+    if password_state("root") != "locked":
+        return False
+    try:
+        entry = pwd.getpwnam(user)
+        groups = os.getgrouplist(user, entry.pw_gid)
+    except (KeyError, OSError):
+        return False
+    for gid in groups:
+        try:
+            if grp.getgrgid(gid).gr_name in ADMIN_GROUPS:
+                return True
+        except KeyError:
+            continue
+    return False
 
 
 def pam_available() -> bool:
