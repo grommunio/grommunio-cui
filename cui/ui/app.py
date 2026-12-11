@@ -19,7 +19,7 @@ from cui.ui.pages import base
 
 try:
     from urwid.display import raw as raw_display
-except ImportError:  # urwid < 2.2
+except ImportError:  # urwid < 2.4
     from urwid import raw_display
 
 _ = util.init_localization()
