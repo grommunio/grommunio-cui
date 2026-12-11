@@ -49,10 +49,20 @@ class _Loop(urwid.MainLoop):
         self._before_draw()
         super().draw_screen()
 
+    # Set when a key has run a command.
+    resumed = False
+
     def process_input(self, keys):
         try:
             self._on_input(keys)
-            return super().process_input(keys)
+            handled = False
+            self.resumed = False
+            for key in keys:
+                handled = super().process_input([key]) or handled
+                if self.resumed:
+                    # Drop the keys typed along with it.
+                    break
+            return handled
         except urwid.ExitMainLoop:
             raise
         except Exception as exc:  # pylint: disable=broad-except
@@ -459,6 +469,7 @@ class App:
                 self.art = None
                 self._build(self.page.key if self.page is not None else "")
             self.loop.start()
+            self.loop.resumed = True
             self.screen.clear()
             if self.mouse is not None:
                 # Clicks made in the meantime were not meant for us.
