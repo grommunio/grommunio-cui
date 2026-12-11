@@ -5,6 +5,7 @@ unreleased
   members of wheel, sudo and admin. Before, any system account could.
 * The ``grommunio-cui`` command passes its arguments on (``--help``, ``-v``).
 * Fixed a crash when text pasted into a list picker matches nothing.
+* The mouse wheel no longer opens pages from the sidebar.
 * Confirmations of things that cannot be undone show what Enter does.
 * Errors during the start of the CUI are written to the journal.
 * A locked root password is shown as "disabled" rather than "set".

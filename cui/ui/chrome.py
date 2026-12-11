@@ -194,11 +194,12 @@ class Sidebar(urwid.WidgetWrap):
         return key
 
     def mouse_event(self, size, event, button, col, row, focus):
-        # A click on an entry shows its page and goes straight into it.
+        # A click opens the page, the wheel only moves the highlight.
         if not self._w.mouse_event(size, event, button, col, row, focus):
             return False
         self._sync()
-        self._on_open()
+        if widgets.clicked(event, button):
+            self._on_open()
         return True
 
 
