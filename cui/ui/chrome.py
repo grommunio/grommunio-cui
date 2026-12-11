@@ -228,6 +228,8 @@ class Hints(urwid.WidgetWrap):
         self._items = []  # type: list
         self._spots = []  # type: list
         self._toast_width = 0
+        self._toast_full = ("", "good")
+        self._toast_room = None  # type: Optional[int]
         self._shown = None
         super().__init__(urwid.Columns([self._hints, ("pack", self._toast)]))
 
@@ -239,10 +241,23 @@ class Hints(urwid.WidgetWrap):
             self._invalidate()
 
     def set_toast(self, text: str = "", kind: str = "good") -> None:
+        self._toast_full = (text, kind)
+        self._toast_room = None
         if not text:
             self._toast_width = 0
             self._toast.set_text("")
+
+    def _fit_toast(self, width: int) -> None:
+        """Cut a notification that would not fit, or urwid drops it with the hints."""
+        text, kind = self._toast_full
+        if not text or self._toast_room == width:
             return
+        self._toast_room = width
+        room = max(1, width - 5)
+        if widgets.text_width(text) > room:
+            while text and widgets.text_width(text + "...") > room:
+                text = text[:-1]
+            text += "..."
         self._toast_width = widgets.text_width(text) + 4
         self._toast.set_text([("bad" if kind == "bad" else "good",
                                "  " + theme.glyph("dot") + " "), ("soft", text)])
@@ -267,6 +282,7 @@ class Hints(urwid.WidgetWrap):
         self._hints.set_text(markup or "")
 
     def render(self, size, focus=False):
+        self._fit_toast(size[0])
         self._fit(size[0])
         return super().render(size, focus)
 
