@@ -115,7 +115,10 @@ class Software(base.Page):
                   _("Please wait while %s is invoked.") % refresh[0], "\n",
                   flush=True)
             subprocess.run(refresh, check=False)
-            subprocess.run(update, check=False)
+            if self.app.interrupted:
+                print("\n", _("The update has been cancelled."))
+            else:
+                subprocess.run(update, check=False)
             input("\n \033[36m▼\033[0m " + _("Press ENTER to return to the CUI."))
 
         self.app.suspend(run)

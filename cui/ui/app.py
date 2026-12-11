@@ -189,6 +189,8 @@ class App:
         self.is_root = os.geteuid() == 0
         # Started by systemd on a console rather than from a shell.
         self.is_service = os.getppid() == 1
+        # Set when Ctrl-C reaches a command started with suspend().
+        self.interrupted = False
         self.lockable = self._lockable()
         self.locked = self.lockable
         self.page = None  # type: Optional[base.Page]
@@ -459,9 +461,20 @@ class App:
         if self.font is not None:
             self.font.restore()
         self._write(self.theme.vt_reset_sequence() + "\033[0m\033[2J\033[H")
+        # Keeps subprocess from killing the command; it would inherit SIG_IGN.
+        self.interrupted = False
+
+        def note(_signum, _frame):
+            self.interrupted = True
+
+        previous = {}
+        for signum in (signal.SIGINT, signal.SIGQUIT):
+            previous[signum] = signal.signal(signum, note)
         try:
             action()
         finally:
+            for signum, handler in previous.items():
+                signal.signal(signum, handler)
             self.screen.tty_signal_keys(*_NO_SIGNAL_KEYS)
             self._write(self.theme.vt_sequence())
             if self.font is not None and not self.font.reinstall():
