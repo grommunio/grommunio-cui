@@ -71,32 +71,65 @@ def read_journal(unit: str, count: int) -> List[Tuple[int, str, str]]:
     return entries
 
 
-class _Tabs(urwid.WidgetWrap):
-    """The services as a row of tabs; the chosen one stands out."""
+class _Tabs(urwid.Widget):
+    """The services as a row of tabs: as many as fit, around the chosen one."""
+
+    _sizing = frozenset(["flow"])
 
     def __init__(self, on_pick):
+        super().__init__()
         self._on_pick = on_pick
+        self._names = []  # type: List[str]
+        self._chosen = 0
         self._spots = []  # type: List[Tuple[int, int, int]]
-        self._text = urwid.Text("", wrap="clip")
-        super().__init__(self._text)
 
     def show(self, names: List[str], chosen: int) -> None:
         """Draw the tabs around the chosen one; names[i] belongs to unit i."""
+        self._names = list(names)
+        self._chosen = chosen
+        self._invalidate()
+
+    def rows(self, size, focus=False):
+        return 1
+
+    def _window(self, cols: int) -> Tuple[int, int]:
+        """First and last index of the tabs that fit into cols."""
+        widths = [widgets.text_width(name) + 4 for name in self._names]
+        if not widths:
+            return 0, -1
+        low = high = max(0, min(self._chosen, len(widths) - 1))
+        used = widths[low]
+        grown = True
+        while grown:
+            grown = False
+            if high + 1 < len(widths) and used + widths[high + 1] <= cols:
+                high += 1
+                used += widths[high]
+                grown = True
+            if low > 0 and used + widths[low - 1] <= cols:
+                low -= 1
+                used += widths[low]
+                grown = True
+        return low, high
+
+    def render(self, size, focus=False):
+        low, high = self._window(size[0])
         markup = []
-        self._spots = []
+        spots = []
         column = 0
-        for index in range(max(0, chosen - 3), min(len(names), chosen + 4)):
-            name = names[index]
-            if index == chosen:
+        for index in range(low, high + 1):
+            name = self._names[index]
+            if index == self._chosen:
                 # The soft ends of a button.
                 markup += [("edge.sel", theme.glyph("rhalf")), ("sel", " %s " % name),
                            ("edge.sel", theme.glyph("lhalf"))]
             else:
                 markup.append(("muted", "  %s  " % name))
             width = widgets.text_width(name) + 4
-            self._spots.append((column, column + width, index))
+            spots.append((column, column + width, index))
             column += width
-        self._text.set_text(markup or "")
+        self._spots = spots
+        return urwid.Text(markup or "", wrap="clip").render((size[0],), focus)
 
     def mouse_event(self, size, event, button, col, row, focus):
         if not widgets.clicked(event, button):

@@ -5,6 +5,7 @@ unreleased
   members of wheel, sudo and admin. Before, any system account could.
 * The ``grommunio-cui`` command passes its arguments on (``--help``, ``-v``).
 * Fixed a crash when text pasted into a list picker matches nothing.
+* The logs page always shows the selected service.
 * The mouse wheel no longer opens pages from the sidebar.
 * Long notifications are shortened instead of blanking the footer.
 * Confirmations of things that cannot be undone show what Enter does.
