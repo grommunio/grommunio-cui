@@ -82,7 +82,7 @@ class Overview(base.Page):
         width = self.app.content_width()
         wide = width >= _WIDE
         state, address, admin = self._tiles()
-        setup = self._setup_card()
+        setup = self._setup_card((width - 2) // 2 if wide else width)
         system = self._system_card((width - 2) // 2 if wide else width)
         if wide:
             return [widgets.card_row([state, address, admin], width, [4, 4, 7]),
@@ -127,17 +127,22 @@ class Overview(base.Page):
                 note = ("muted", urls[1][0])
         return [state, address, _tile(_("Administration"), value, note)]
 
-    def _setup_card(self) -> widgets.Card:
+    def _setup_card(self, width: int) -> widgets.Card:
         dot = theme.glyph("dot")
-        # Translations differ a lot in length; size the label column to fit.
-        span = max(widgets.text_width(check.label) for check in self._checks)
+        # Leave 15 columns for an IPv4 address.
+        room = width - 2 * widgets.GUTTER - 1 - 4
+        span = max(6, min(max(widgets.text_width(check.label) for check in self._checks),
+                          room - 15))
         rows = []
         for check in self._checks:
             tone = _TONES[check.state]
+            # Not clipped: a cut address looks like another valid one.
             detail = urwid.Text(
                 ("muted" if check.state == status.OK else tone, check.detail),
-                align="right", wrap="clip")
-            rows.append(widgets.line([(1, (tone, dot)), (span, check.label), detail]))
+                align="right", wrap="space")
+            rows.append(widgets.line([(1, (tone, dot)),
+                                      (span, urwid.Text(check.label, wrap="space")),
+                                      detail]))
         step = status.next_step(self._checks)
         if step is not None:
             target, label = self._steps()[step]
