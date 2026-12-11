@@ -3,6 +3,8 @@ unreleased
 
 * Only root can unlock the console or, where root's password is locked, the
   members of wheel, sudo and admin. Before, any system account could.
+* Keys and clicks no longer reach the UI while the terminal is too small to
+  show it.
 * The ``grommunio-cui`` command passes its arguments on (``--help``, ``-v``).
 * Fixed a crash when text pasted into a list picker matches nothing.
 * The overview wraps long values instead of cutting them off.

@@ -110,6 +110,17 @@ class _Guard(urwid.WidgetWrap):
         """The pointer is somewhere else now."""
         self._invalidate()
 
+    def keypress(self, size, key):
+        if size[0] < MIN_COLS or size[1] < MIN_ROWS:
+            # The UI is hidden, so only F10 and Ctrl-L work.
+            return key if key in ("f10", "ctrl l") else None
+        return super().keypress(size, key)
+
+    def mouse_event(self, size, event, button, col, row, focus):
+        if size[0] < MIN_COLS or size[1] < MIN_ROWS:
+            return True
+        return super().mouse_event(size, event, button, col, row, focus)
+
 
 class _Content(urwid.WidgetWrap):
     """Content area. Offers keys its page did not use to the application."""
