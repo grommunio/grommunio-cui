@@ -203,6 +203,7 @@ class App:
         self._compact = None
         self._size_class = None
         self._drawn_size = None
+        self._modal_size = None
         self.theme = themes.Theme.detect()
         themes.set_active(self.theme)
         self.font = None  # type: Optional[glyphs.ConsoleFont]
@@ -482,7 +483,10 @@ class App:
                 self.art = None
                 self._build(self.page.key if self.page is not None else "")
             self.loop.start()
+            # urwid misses a resize while it is stopped.
+            self.loop.screen_size = self.screen.get_cols_rows()
             self.loop.resumed = True
+            self._drawn_size = None
             self.screen.clear()
             if self.mouse is not None:
                 # Clicks made in the meantime were not meant for us.
@@ -523,6 +527,7 @@ class App:
         if size != self._drawn_size and not self._modals:
             resized = self._drawn_size is not None
             self._drawn_size = size
+            self._modal_size = None
             if self._size_class != self._tier():
                 # Across a line between the roomy and the tight layouts.
                 focus = self.columns.focus_position
@@ -531,6 +536,12 @@ class App:
                     self.focus_content()
             elif resized and self.page is not None and self.page.adaptive:
                 self.page.reload()
+        elif size != self._drawn_size and size != self._modal_size:
+            # urwid 2.x fails to draw widgets that no longer fit.
+            self._modal_size = size
+            if self._drawn_size is not None and self.page is not None and self.page.adaptive:
+                self.page.reload()
+            self._restack()
         self.hints.set_hints(self._hints())
 
     def _hints(self) -> list:

@@ -10,6 +10,8 @@ unreleased
 * Keys typed ahead of a command (update, terminal, setup wizard) are dropped.
 * The ``grommunio-cui`` command passes its arguments on (``--help``, ``-v``).
 * Fixed a crash when text pasted into a list picker matches nothing.
+* The UI follows a resize of the terminal while a dialog is open or a command
+  runs.
 * The overview wraps long values instead of cutting them off.
 * The logs page always shows the selected service.
 * The mouse wheel no longer opens pages from the sidebar.
