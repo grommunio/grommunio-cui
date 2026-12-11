@@ -288,9 +288,10 @@ class _PickerBody(urwid.WidgetWrap):
         words = [_squash(word) for word in self._query.split()]
         matches = [choice for choice, plain in self._plain
                    if all(word in plain for word in words)]
+        # urwid 2.x fails to draw an empty ListBox after its focus moved.
         self._walker[:] = [
             _PickerItem(choice, choice == self._current, self._on_choose)
-            for choice in matches]
+            for choice in matches] or [urwid.Text(("muted", _("No matches")))]
         self._filter.set_text(widgets.markup(
             ("muted", _("Filter") + "  "), ("title", self._query),
             ("accent", theme.glyph("lhalf"))))
@@ -298,7 +299,7 @@ class _PickerBody(urwid.WidgetWrap):
         if self._current in matches:
             self._list.set_focus(matches.index(self._current))
             self._list.set_focus_valign("middle")
-        elif matches:
+        else:
             self._list.set_focus(0)
 
     def selectable(self):
@@ -311,12 +312,11 @@ class _PickerBody(urwid.WidgetWrap):
 
     def keypress(self, size, key):
         if key == "enter":
-            if self._walker:
+            if isinstance(self._list.focus, _PickerItem):
                 self._on_choose(self._list.focus.value)
             return None
         if key in ("home", "end"):
-            if self._walker:
-                self._list.set_focus(0 if key == "home" else len(self._walker) - 1)
+            self._list.set_focus(0 if key == "home" else len(self._walker) - 1)
             return None
         if key in self._LIST_KEYS:
             self._list.keypress(self._list_size(size), key)
