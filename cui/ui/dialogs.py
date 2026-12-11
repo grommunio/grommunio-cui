@@ -71,6 +71,8 @@ class Confirm(Dialog):
         ])
         # Something that cannot be undone must not be the default.
         bar.focus_position = 1 if danger else 0
+        self._bar = bar
+        self._action = action
         body = widgets.TabPile([
             widgets.line(text),
             urwid.Divider(),
@@ -78,6 +80,11 @@ class Confirm(Dialog):
         ])
         body.focus_position = 2
         self.widget = widgets.framed(body, title)
+
+    def hints(self) -> list:
+        if self._bar.focus_position == 0:
+            return [("Enter", self._action), ("Esc", _("Cancel"))]
+        return [("Enter", _("Cancel")), ("Tab", _("Next"))]
 
     def _confirm(self) -> None:
         self.close()
