@@ -18,7 +18,7 @@ Supported platforms
 
 grommunio-cui targets server appliances and has been verified on:
 
-* openSUSE Leap 15.6 and 16.0
+* openSUSE Leap 16.0
 * Debian 13
 * Ubuntu 24.04 LTS and 26.04 LTS
 * RHEL 10 (and rebuilds: Rocky, AlmaLinux, Oracle Linux)
@@ -32,7 +32,7 @@ dispatched to the right backend automatically:
   repositories" menu items pick the right tool.
 * **Network configuration** — ``systemd-networkd`` (openSUSE 16.0,
   Debian/Ubuntu Server, RHEL when configured that way), ``NetworkManager``
-  (RHEL/Fedora default), ``wicked`` (openSUSE Leap 15.6 / SLES 15). The CUI
+  (RHEL/Fedora default), ``wicked`` (SLES 15). The CUI
   auto-detects the active backend, reads the existing config, lets you edit
   IPv4/IPv6 addresses, default gateway and static routes, DNS, and (for
   systemd-networkd / wicked) bond devices, then writes the result back in

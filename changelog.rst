@@ -51,7 +51,7 @@ unreleased
 * If the admin password cannot be changed, the dialog says why: what
   grommunio-admin reported, or that the installed admin-api is too old for
   ``--password-stdin`` and the system needs an update.
-* Cross-distribution support: openSUSE Leap 15.6/16.0, SLES 15, Debian 13,
+* Cross-distribution support: openSUSE Leap 16.0, SLES 15, Debian 13,
   Ubuntu 24.04/26.04, RHEL 10. Distribution is detected at runtime from
   ``/etc/os-release`` and all operations dispatch to the right backend.
 * New ``cui.distro`` module abstracts package manager, network backend,
