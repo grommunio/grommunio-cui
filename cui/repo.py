@@ -42,22 +42,28 @@ def current() -> Tuple[str, str, str]:
     return channel, user, password
 
 
-def credentials_valid(user: str, password: str) -> bool:
-    """Ask the download server whether the subscription credentials work."""
-    base = distro.get_repo_baseurl(channel="supported", user=user,
+def probe(channel: str, user: str = "", password: str = "") -> int:
+    """HTTP status of the repository's index on the download server, 0 if unreachable."""
+    base = distro.get_repo_baseurl(channel=channel, user=user,
                                    password=password).rstrip("/")
     if distro.is_debian_family():
         # Standard apt layout: dists/<suite>/Release, the suite being the
         # last path segment of the base URL (e.g. Debian_13).
-        probe = "%s/dists/%s/Release" % (base, base.split("/")[-1])
+        url = "%s/dists/%s/Release" % (base, base.split("/")[-1])
     else:
-        probe = "%s/repodata/repomd.xml" % base
+        url = "%s/repodata/repomd.xml" % base
     # Pass the credentials via auth= rather than inside the URL.
-    probe = re.sub(r"(https?://)[^@/]+@", r"\1", probe)
+    url = re.sub(r"(https?://)[^@/]+@", r"\1", url)
     try:
-        return requests.get(probe, auth=(user, password), timeout=10).status_code == 200
+        return requests.get(url, auth=(user, password) if user else None,
+                            timeout=10).status_code
     except requests.RequestException:
-        return False
+        return 0
+
+
+def credentials_valid(user: str, password: str) -> bool:
+    """Ask the download server whether the subscription credentials work."""
+    return probe("supported", user, password) == 200
 
 
 def apply(channel: str, user: str = "", password: str = "",
@@ -74,9 +80,18 @@ def apply(channel: str, user: str = "", password: str = "",
                         'the repository key but is not installed.')
     if channel != "supported":
         user = password = ""
-    elif not credentials_valid(user, password):
+    answer = probe(channel, user, password)
+    if answer == 0:
+        return False, _("download.grommunio.com cannot be reached.")
+    if answer == 404:
+        return False, _("grommunio publishes no packages for this version of the "
+                        "operating system (%s).") % distro.get_repo_baseurl(channel)
+    if channel == "supported" and answer in (401, 403):
         return False, _('Please check the credentials for "supported"'
                         '-version or use "community"-version.')
+    if answer != 200:
+        return False, _("download.grommunio.com answered with HTTP status %d; "
+                        "try again later.") % answer
     url = util.get_repo_url(user or None, password or None)
     if not url.startswith("http"):
         url = "https://%s" % url

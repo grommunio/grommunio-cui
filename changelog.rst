@@ -21,6 +21,8 @@ unreleased
 * Errors during the start of the CUI are written to the journal.
 * A locked root password is shown as "disabled" rather than "set".
 * The CUI starts without python3-pamela, though nobody can log in then.
+* The repository page checks that there are packages for the system before it
+  writes anything.
 * Translations are no longer loaded from the current directory.
 * The overview shows the version of Debian and Ubuntu, not the code name.
 * Redesigned user interface. A start page with the setup status, the next
