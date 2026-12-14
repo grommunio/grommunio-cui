@@ -508,8 +508,15 @@ class App:
                 if self.mouse is not None:
                     widgets.call(self._watch_mouse)
                 widgets.call(self._check_font)
+                widgets.call(self._check_password)
         finally:
             self.loop.set_alarm_in(1, self._tick)
+
+    def _check_password(self) -> None:
+        """Lock the console once root has got a password, e.g. in the web console."""
+        if self.is_service and not self.lockable and not self._modals \
+                and util.check_if_password_is_set("root"):
+            self.lock()
 
     def _update_status(self) -> None:
         """Refresh the machine's name, address and clock in the sidebar."""

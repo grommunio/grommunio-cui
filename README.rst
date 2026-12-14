@@ -64,9 +64,11 @@ settings; they open next to it instead of in stacked dialogs.
 The terminal has to be at least 80x24. Smaller sizes than 110x34 get a
 narrower sidebar and tighter spacing.
 
-On the system console the CUI asks for the password of root (or another
-system account) before it shows or changes settings, provided root has a
-password. The overview and the logs can be read without logging in.
+On the system console the CUI asks for a password before it shows or changes
+settings, unless root has none. It takes root's password or, where that is
+locked (sudo systems), the one of a member of wheel, sudo or admin. The
+console locks itself when root gets a password while it is open. The overview
+and the logs can be read without logging in.
 
 Colors follow the grommunio brand. The Linux console gets its sixteen color
 slots redefined for the time the CUI runs; terminals with 24-bit or 256

@@ -3,6 +3,7 @@ unreleased
 
 * Only root can unlock the console or, where root's password is locked, the
   members of wheel, sudo and admin. Before, any system account could.
+* The console locks itself when root gets a password while it is open.
 * Ctrl-C no longer makes the CUI kill a command it runs. While "Update the
   system" refreshes the repositories, it cancels the update.
 * Keys and clicks no longer reach the UI while the terminal is too small to
