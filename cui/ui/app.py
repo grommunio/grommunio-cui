@@ -500,14 +500,16 @@ class App:
 
     def _tick(self, _loop=None, _data=None) -> None:
         self._ticks += 1
-        self._update_status()
-        if self.page is not None:
-            widgets.call(self.page.tick)
-        if self._ticks % 5 == 0:
-            if self.mouse is not None:
-                self._watch_mouse()
-            self._check_font()
-        self.loop.set_alarm_in(1, self._tick)
+        try:
+            widgets.call(self._update_status)
+            if self.page is not None:
+                widgets.call(self.page.tick)
+            if self._ticks % 5 == 0:
+                if self.mouse is not None:
+                    widgets.call(self._watch_mouse)
+                widgets.call(self._check_font)
+        finally:
+            self.loop.set_alarm_in(1, self._tick)
 
     def _update_status(self) -> None:
         """Refresh the machine's name, address and clock in the sidebar."""
