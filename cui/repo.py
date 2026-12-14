@@ -21,14 +21,54 @@ _BASEURL = re.compile(
     r"https?://([^:/@]*):?([^@/]*)@?download\.grommunio\.com/(community|supported)/")
 
 
+_APT_SOURCES = "/etc/apt/sources.list"
+_APT_PARTS = "/etc/apt/sources.list.d"
+
+
+def _apt_text(path: str) -> str:
+    """The active entries of an apt source file (one-line or deb822 format)."""
+    try:
+        with open(path, "r", encoding="utf-8", errors="replace") as handle:
+            text = handle.read()
+    except OSError:
+        return ""
+    if not path.endswith(".sources"):
+        return "\n".join(line for line in text.splitlines()
+                         if line.strip() and not line.lstrip().startswith("#"))
+    stanzas = []
+    for stanza in re.split(r"\n\s*\n", text):
+        lines = [line for line in stanza.splitlines() if not line.lstrip().startswith("#")]
+        enabled = [line.split(":", 1)[1].strip().lower() for line in lines
+                   if line.lower().startswith("enabled:")]
+        # What apt takes for false.
+        if not enabled or not (enabled[0] in ("no", "false", "off", "disable", "without")
+                               or (enabled[0].isdigit() and int(enabled[0]) == 0)):
+            stanzas.append("\n".join(lines))
+    return "\n\n".join(stanzas)
+
+
+def other_apt_sources() -> list:
+    """Other apt source files for grommunio's repository, e.g. from grommunio-setup."""
+    ours = distro.get_repo_file_path()
+    paths = [_APT_SOURCES]
+    try:
+        paths += sorted(str(path) for path in Path(_APT_PARTS).iterdir()
+                        if path.suffix in (".list", ".sources"))
+    except OSError:
+        pass
+    return [path for path in paths
+            if path != ours and "download.grommunio.com" in _apt_text(path)]
+
+
 def current() -> Tuple[str, str, str]:
     """Return (channel, user, password) of the configured repository."""
     repofile = distro.get_repo_file_path()
     text = ""
     try:
         if distro.is_debian_family():
-            with open(repofile, "r", encoding="utf-8") as handle:
-                text = handle.read()
+            text = _apt_text(repofile)
+            for other in other_apt_sources():
+                text += "\n" + _apt_text(other)
         else:
             config = parser.ConfigParser(infile=repofile)
             if config.get("grommunio"):
@@ -80,6 +120,13 @@ def apply(channel: str, user: str = "", password: str = "",
                         'the repository key but is not installed.')
     if channel != "supported":
         user = password = ""
+    if distro.is_debian_family():
+        others = other_apt_sources()
+        if others:
+            # apt refuses two entries with different keys.
+            return False, _(
+                "The grommunio repository is already set up in %s. Change it "
+                "there.") % ", ".join(others)
     answer = probe(channel, user, password)
     if answer == 0:
         return False, _("download.grommunio.com cannot be reached.")
