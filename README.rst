@@ -27,17 +27,17 @@ Distribution detection is done at runtime via ``/etc/os-release``. Operations
 that touch the host (package install, network config, locale, timezone) are
 dispatched to the right backend automatically:
 
-* **Package manager** — ``zypper`` (SUSE), ``dnf``/``yum`` (RHEL/Fedora),
-  ``apt-get`` (Debian/Ubuntu). The "Update the system" and "Select software
-  repositories" menu items pick the right tool.
-* **Network configuration** — ``systemd-networkd`` (openSUSE 16.0,
+* **Package manager**: ``zypper`` (SUSE), ``dnf``/``yum`` (RHEL/Fedora),
+  ``apt-get`` (Debian/Ubuntu). The *Repository & updates* page picks the
+  right tool.
+* **Network configuration**: ``systemd-networkd`` (openSUSE 16.0,
   Debian/Ubuntu Server, RHEL when configured that way), ``NetworkManager``
   (RHEL/Fedora default), ``wicked`` (SLES 15). The CUI
   auto-detects the active backend, reads the existing config, lets you edit
   IPv4/IPv6 addresses, default gateway and static routes, DNS, and (for
   systemd-networkd / wicked) bond devices, then writes the result back in
   the backend's native format and applies it live.
-* **Language / Timezone / Keymap** — ``localectl`` and ``timedatectl``
+* **Language / Timezone / Keymap**: ``localectl`` and ``timedatectl``
   (systemd-native, works on all supported distros).
 
 grommunio-cui does not depend on yast2 on any distribution.
