@@ -92,6 +92,7 @@ def apply(channel: str, user: str = "", password: str = "",
         if config is not None:
             if not config.get("grommunio"):
                 config["grommunio"] = {}
+                config["grommunio"]["name"] = "grommunio"
                 config["grommunio"]["enabled"] = 1
                 config["grommunio"]["autorefresh"] = 1
             config["grommunio"]["baseurl"] = url
