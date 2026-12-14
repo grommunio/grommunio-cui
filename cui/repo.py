@@ -152,7 +152,8 @@ def apply(channel: str, user: str = "", password: str = "",
         _run_quiet(import_cmd)
     refresh_cmd = distro.pkg_refresh_cmd()
     if refresh_cmd and _run_quiet(refresh_cmd) != 0:
-        return False, failed
+        return False, _("The repository has been set up, but the package lists "
+                        "could not be refreshed (%s).") % " ".join(refresh_cmd)
     return True, _("Software repository selection has been updated.")
 
 
