@@ -1,0 +1,19 @@
+xterm.js, the terminal emulator the web console draws the CUI with.
+
+The files are the unmodified build output of the npm packages below; the
+tarballs were checked against the integrity value the npm registry publishes.
+
+  @xterm/xterm 6.0.0         lib/xterm.js, css/xterm.css
+    sha512-TQwDdQGtwwDt+2cgKDLn0IRaSxYu1tSUjgKarSDkUM0ZNiSRXFpjxEsvc/Zgc5kq5omJ+V0a8/kIM2WD3sMOYg==
+  @xterm/addon-fit 0.11.0    lib/addon-fit.js
+    sha512-jYcgT6xtVYhnhgxh3QgYDnnNMYTcf8ElbxxFzX0IZo+vabQqSPAjC3c1wJrKB5E19VwQei89QCiZZP86DCPF7g==
+  @xterm/addon-webgl 0.19.0  lib/addon-webgl.js
+    sha512-b3fMOsyLVuCeNJWxolACEUED0vm7qC0cy4wRvf3oURSzDTYVQiGPhTnhWZwIHdvC48Y+oLhvYXnY4XDXPoJo6A==
+
+License: MIT, see LICENSE (the text of @xterm/xterm; the addons carry the
+same license with "Copyright (c) 2018, The xterm.js authors").
+Upstream: https://github.com/xtermjs/xterm.js
+
+To update, fetch the tarballs from https://registry.npmjs.org/@xterm/<name>,
+verify them with "openssl dgst -sha512 -binary <tgz> | base64" against the
+"integrity" field of the registry metadata and copy the files listed above.
