@@ -1,0 +1,24 @@
+[Unit]
+Description=grommunio-cui web console (HTTPS on port 18443)
+Requires=grommunio-cui-web.socket
+After=grommunio-cui-web.socket network.target
+
+[Service]
+Type=notify
+Environment=PYTHONPATH=@pkglibexecdir@
+ExecStart=/usr/bin/python3 -s @pkglibexecdir@/__init__.py --web
+Restart=on-failure
+RestartSec=2
+UMask=0077
+# The login and the console's socket outlive a restart, e.g. by an update.
+RuntimeDirectory=grommunio-cui/web
+RuntimeDirectoryMode=0700
+RuntimeDirectoryPreserve=yes
+# The self-signed certificate, until grommunio-setup has made the real one.
+StateDirectory=grommunio-cui/web
+StateDirectoryMode=0700
+# No sandboxing: updates, the setup and the root shell would inherit it.
+
+[Install]
+WantedBy=multi-user.target
+Also=grommunio-cui-web.socket
