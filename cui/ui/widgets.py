@@ -436,6 +436,22 @@ def buttons(*items: Button) -> urwid.Widget:
     return urwid.Padding(ButtonBar(list(items)), left=GUTTER, right=GUTTER)
 
 
+def button_rows(items: List[Button], width: int) -> List[urwid.Widget]:
+    """Buttons for a card width columns wide, in as many rows as needed."""
+    room = width - 2 * GUTTER
+    rows, row, used = [], [], 0
+    for item in items:
+        need = item.width + (2 if row else 0)
+        if row and used + need > room:
+            rows.append(buttons(*row))
+            row, used, need = [], 0, item.width
+        row.append(item)
+        used += need
+    if row:
+        rows.append(buttons(*row))
+    return rows
+
+
 def meter(fraction: float, width: int = 20) -> list:
     """Markup of a horizontal bar filled to fraction (0..1)."""
     filled = int(round(max(0.0, min(1.0, fraction)) * width))

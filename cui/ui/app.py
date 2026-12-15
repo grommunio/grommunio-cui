@@ -193,6 +193,7 @@ class App:
         self.web = webconsole.in_web_session()
         # Set when Ctrl-C reaches a command started with suspend().
         self.interrupted = False
+        self.otp = webconsole.Shown()
         self.lockable = self._lockable()
         self.locked = self.lockable
         self.page = None  # type: Optional[base.Page]
@@ -263,10 +264,10 @@ class App:
             return
         slots = glyphs.free_slots(pairs, font.count)
         # The larger the logo, the more glyphs and lines of the sidebar it
-        # takes; the sidebar needs 31 lines for everything else.
+        # takes; the sidebar needs 32 lines for everything else.
         for zoom in (3, 2):
             cells = logo.compose(font.width, font.height, zoom)
-            needed = len(cells or ()) + 31
+            needed = len(cells or ()) + 32
             if cells is None or self.size()[1] < needed:
                 continue
             pictures = sorted({cell for line in cells for cell in line
@@ -738,6 +739,9 @@ class App:
                 dialog.widget, widget, "center",
                 min(dialog.width, max(20, cols - 4)), "middle", height)
         self.root.original_widget = widget
+
+    def has_modals(self) -> bool:
+        return bool(self._modals)
 
     def open_modal(self, dialog: dialogs.Dialog) -> None:
         self._modals.append(dialog)

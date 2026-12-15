@@ -11,6 +11,7 @@ from cui.ui.pages.region import Region
 from cui.ui.pages.setup import Setup
 from cui.ui.pages.software import Software
 from cui.ui.pages.tools import Power, Terminal
+from cui.ui.pages.web import Web
 
 _ = util.init_localization()
 
@@ -21,5 +22,5 @@ def create(app) -> list:
         (_("System"), [Overview(app), Network(app), Hostname(app),
                        Region(app), SystemPassword(app)]),
         ("grommunio", [Setup(app), AdminPassword(app), Software(app)]),
-        (_("Tools"), [Logs(app), Terminal(app), Power(app)]),
+        (_("Tools"), [Logs(app), Terminal(app), Web(app), Power(app)]),
     ]
