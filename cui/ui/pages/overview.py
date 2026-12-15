@@ -1,9 +1,11 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # SPDX-FileCopyrightText: 2026 grommunio GmbH
 """Overview: setup status, access URLs and system facts."""
+import time
+
 import urwid
 
-from cui import status, util
+from cui import status, util, webconsole
 from cui.ui import theme, widgets
 from cui.ui.pages import base
 
@@ -66,7 +68,50 @@ class Overview(base.Page):
         """What the page shows, apart from the figures that never stand still."""
         return (tuple((check.key, check.state, check.detail)
                       for check in self._checks),
-                tuple(status.addresses()))
+                tuple(status.addresses()), self._web())
+
+    def _web(self):
+        """(urls, one-time password or '', expiry) for the web console card, or None."""
+        if self.app.locked or self.app.web or not self.app.is_root:
+            return None
+        running = webconsole.state()
+        if running is None or running.mode != "otp":
+            return None
+        shown = self.app.otp.visible(running)
+        # The host name may not be in the DNS yet.
+        return (tuple(webconsole.urls(running.port)[:2]), shown,
+                running.otp_expires if shown else 0)
+
+    def _web_card(self, web, width: int) -> widgets.Card:
+        urls, otp, expires = web
+        span = max(widgets.text_width(_("Web console")),
+                   widgets.text_width(_("One-time password")))
+        room = width - 2 * widgets.GUTTER - span - 2
+        if max(widgets.text_width(url) for url in urls) > room:
+            # Too long for the value column.
+            rows = [widgets.info(_("Web console"), "", span)]
+            rows += [widgets.line(("accent", url)) for url in urls]
+        else:
+            rows = [widgets.info(_("Web console"), ("accent", urls[0]), span)]
+            for url in urls[1:]:
+                rows.append(widgets.info("", ("accent", url), span))
+        if otp:
+            rows.append(widgets.info(_("One-time password"), [
+                ("title", webconsole.show_otp(otp)), "  ",
+                ("muted", _("works once, until %s") % time.strftime(
+                    "%H:%M", time.localtime(expires)))], span))
+        else:
+            rows.append(urwid.Divider())
+            rows.append(widgets.buttons(widgets.Button(
+                _("Show one-time password"), self._make_otp)))
+        return widgets.Card(rows, tight=True)
+
+    def _make_otp(self) -> None:
+        if not self.app.otp.make():
+            self.app.fail(_("Web console"), _(
+                "No one-time password could be made."))
+        self._shown = None
+        self.reload()
 
     def _steps(self) -> dict:
         """Check key -> (page that resolves it, label of the button)."""
@@ -84,13 +129,19 @@ class Overview(base.Page):
         state, address, admin = self._tiles()
         setup = self._setup_card((width - 2) // 2 if wide else width)
         system = self._system_card((width - 2) // 2 if wide else width)
+        web = self._shown[2]
         if wide:
-            return [widgets.card_row([state, address, admin], width, [4, 4, 7]),
+            rows = [widgets.card_row([state, address, admin], width, [4, 4, 7]),
                     widgets.card_row([setup, system], width)]
+            if web is not None:
+                rows.insert(1, self._web_card(web, width))
+            return rows
         # Where to reach the web interface is what an operator looks up
         # here; on a short terminal the other two tiles make way, as the
         # setup card says the same.
         rows = [admin, setup, system]
+        if web is not None:
+            rows.insert(1, self._web_card(web, width))
         if self.app.size()[1] >= _TALL:
             rows.insert(0, widgets.card_row([state, address], width))
         return rows
