@@ -12,7 +12,7 @@ from typing import Callable, Optional, Tuple
 
 import urwid
 
-from cui import localetime, status, util
+from cui import localetime, status, util, webconsole
 from cui.ui import chrome, dialogs, glyphs, logo, pages, pointer, widgets
 from cui.ui import theme as themes
 from cui.ui.pages import base
@@ -189,6 +189,8 @@ class App:
         self.is_root = os.geteuid() == 0
         # Started by systemd on a console rather than from a shell.
         self.is_service = os.getppid() == 1
+        # In the web console, whose login counts as root's.
+        self.web = webconsole.in_web_session()
         # Set when Ctrl-C reaches a command started with suspend().
         self.interrupted = False
         self.lockable = self._lockable()
@@ -457,6 +459,24 @@ class App:
 
     def suspend(self, action: Callable) -> None:
         """Leave the UI, run action on the plain terminal, and come back."""
+        # Tells the web console that a command runs.
+        busy = os.environ.get("CUI_WEB_BUSY") if self.web else None
+        if busy:
+            try:
+                with open(busy, "w", encoding="ascii"):
+                    pass
+            except OSError:
+                busy = None
+        try:
+            self._suspended(action)
+        finally:
+            if busy:
+                try:
+                    os.unlink(busy)
+                except OSError:
+                    pass
+
+    def _suspended(self, action: Callable) -> None:
         self.loop.stop()
         self.screen.tty_signal_keys(*self._signal_keys)
         if self.font is not None:
@@ -566,7 +586,9 @@ class App:
             hints = hints + [("Esc", _("Back"))]
         if self.locked and self.is_root:
             hints.append(("F2", _("Login")))
-        hints.append(("F5", _("Keyboard")))
+        if not self.web:
+            # A browser has its own keyboard layout.
+            hints.append(("F5", _("Keyboard")))
         if len(self.theme.names()) > 1:
             hints.append(("F1", _("Color")))
         if not self.is_service:
@@ -688,7 +710,7 @@ class App:
             self.cycle_theme()
         elif key == "f2" and self.locked and self.is_root:
             self.login()
-        elif key == "f5":
+        elif key == "f5" and not self.web:
             self.pick_keymap()
         elif key == "f10":
             if not self.is_service:
