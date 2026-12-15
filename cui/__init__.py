@@ -20,6 +20,8 @@ def create_application() -> Tuple[Optional[object], bool]:
         print(_("\tOPTIONS:"))
         print(_("\t\t--help: Show this message."))
         print(_("\t\t-v/--debug: Verbose/Debugging mode."))
+        from cui.web import PORT  # pylint: disable=import-outside-toplevel
+        print(_("\t\t--web: Run the web console (port %d).") % PORT)
         return None, True
     # Imported late so that --help works without a terminal.
     from cui.ui.app import App  # pylint: disable=import-outside-toplevel
@@ -35,6 +37,9 @@ def _log_warning(message, category, filename, lineno, _file=None, _line=None):
 
 def main_app():
     """Starts main application."""
+    if "--web" in sys.argv:
+        from cui.web import server  # pylint: disable=import-outside-toplevel
+        sys.exit(server.main())
     syslog.openlog("grommunio-cui")
     warnings.showwarning = _log_warning
     try:
