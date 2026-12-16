@@ -1,5 +1,5 @@
-unreleased
-==========
+2.0 (2026-12-16)
+================
 
 * Web console: the CUI in a browser over HTTPS on port 18443 (service
   ``grommunio-cui-web``, off by default). It asks for root's password, or for
