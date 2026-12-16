@@ -1,6 +1,9 @@
 unreleased
 ==========
 
+* Web console: the CUI in a browser over HTTPS on port 18443 (service
+  ``grommunio-cui-web``, off by default). It asks for root's password, or for
+  a one-time password while root has none (``grommunio-cui --web-otp``).
 * Only root can unlock the console or, where root's password is locked, the
   members of wheel, sudo and admin. Before, any system account could.
 * The console locks itself when root gets a password while it is open.

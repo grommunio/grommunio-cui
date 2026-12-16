@@ -91,6 +91,33 @@ draws ready-made characters only, and those are too coarse for it.
 Errors the CUI did not expect are written to the journal:
 ``journalctl -t grommunio-cui``.
 
+Web console
+===========
+
+The CUI can also be used in a web browser, at ``https://<server>:18443/``.
+This is off by default. Switch it on under *Tools, Web console*, where the
+port can also be opened in firewalld or ufw, or with
+``systemctl enable --now grommunio-cui-web.socket grommunio-cui-web.service``.
+
+Log in with root's password. While root has no usable one, a one-time password
+is needed instead: choose *Show one-time password* on the start page of the
+console or run ``grommunio-cui --web-otp`` as root. It works once and for 15
+minutes. Failed attempts are slowed down, and all logins go to the authpriv
+log.
+
+There is one session, which a new login takes over. It keeps running when the
+browser goes away or the service restarts. A login ends after 30 minutes
+without a browser or without activity, and after 12 hours. Running commands,
+such as an update, are left to finish, and the next login finds them. They can
+be ended under *Tools, Web console* on the console.
+
+The certificate is the one from grommunio-setup, or a self-signed one in
+``/var/lib/grommunio-cui/web`` until there is one. *Tools, Web console* shows
+its SHA-256 fingerprint. A new certificate is picked up without a restart.
+
+Ctrl-C in the browser copies a selection, or else goes to the console.
+Ctrl-Shift-C and Ctrl-Shift-V copy and paste.
+
 Getting Started
 ===============
 
