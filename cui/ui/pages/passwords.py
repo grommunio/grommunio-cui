@@ -80,7 +80,7 @@ class SystemPassword(_PasswordPage):
 
     def intro(self) -> str:
         return _("Password of the system user root. It protects this console "
-                 "and is used for SSH logins.")
+                 "and the web console.")
 
     def body(self) -> list:
         state = {"set": ("good", _("set")),
