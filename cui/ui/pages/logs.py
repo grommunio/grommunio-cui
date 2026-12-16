@@ -30,9 +30,10 @@ _STAMP_WIDTH = 14
 
 def load_units() -> List[Tuple[str, str]]:
     """Return (name, systemd unit) of the logs configured in grommunio-admin."""
-    if not Path(_ADMIN).exists():
-        return list(_FALLBACK)
+    units = []  # type: List[Tuple[str, str]]
     try:
+        if not Path(_ADMIN).exists():
+            raise FileNotFoundError(_ADMIN)
         out = subprocess.run(
             [_ADMIN, "config", "dump"], stdin=subprocess.DEVNULL,
             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
@@ -42,7 +43,11 @@ def load_units() -> List[Tuple[str, str]]:
                  if isinstance(entry, dict) and entry.get("source")]
     except Exception:  # pylint: disable=broad-except
         units = []
-    return units or list(_FALLBACK)
+    units = units or list(_FALLBACK)
+    from cui import webconsole  # pylint: disable=import-outside-toplevel
+    if webconsole.installed() and all(unit != webconsole.UNIT for _name, unit in units):
+        units.append(("web console", webconsole.UNIT))
+    return units
 
 
 def read_journal(unit: str, count: int) -> List[Tuple[int, str, str]]:
