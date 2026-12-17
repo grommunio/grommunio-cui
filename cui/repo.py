@@ -1,8 +1,10 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # SPDX-FileCopyrightText: 2026 grommunio GmbH
 """The grommunio package repository: read, verify and write its setup."""
+import os
 import re
 import subprocess
+import syslog
 from pathlib import Path
 from typing import Callable, Optional, Tuple
 
@@ -17,6 +19,8 @@ from cui.classes import parser
 _ = util.init_localization()
 
 KEY_URL = "https://download.grommunio.com/RPM-GPG-KEY-grommunio"
+# The subscription credentials as grommunio-admin and grommunio-repo keep them.
+LICENSE_CREDENTIALS = "/etc/grommunio-admin-common/license/credentials.txt"
 _BASEURL = re.compile(
     r"https?://([^:/@]*):?([^@/]*)@?download\.grommunio\.com/(community|supported)/")
 
@@ -101,6 +105,37 @@ def probe(channel: str, user: str = "", password: str = "") -> int:
         return 0
 
 
+def store_license_credentials(user: str, password: str) -> None:
+    """Keep the subscription credentials in LICENSE_CREDENTIALS, one line
+    "user:password" as grommunio-admin writes it, for grommunio-admin and
+    grommunio-repo. Nothing happens without grommunio-admin, which owns the
+    folder; an existing file keeps its owner and mode."""
+    folder = os.path.dirname(LICENSE_CREDENTIALS)
+    if not user or not os.path.isdir(folder):
+        return
+    if ":" in user + password:
+        syslog.syslog(syslog.LOG_WARNING, "Subscription credentials with a colon "
+                      "cannot be kept in %s" % LICENSE_CREDENTIALS)
+        return
+    text = "%s:%s" % (user, password)
+    try:
+        with open(LICENSE_CREDENTIALS, "r", encoding="utf-8") as handle:
+            if handle.read().strip() == text:
+                return
+    except OSError:
+        pass
+    try:
+        new = not os.path.exists(LICENSE_CREDENTIALS)
+        handle = os.open(LICENSE_CREDENTIALS, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o640)
+        with os.fdopen(handle, "w", encoding="utf-8") as stream:
+            stream.write(text)
+        if new:
+            owner = os.stat(folder)
+            os.chown(LICENSE_CREDENTIALS, owner.st_uid, owner.st_gid)
+    except OSError as exc:
+        syslog.syslog(syslog.LOG_WARNING, "Cannot write %s: %s" % (LICENSE_CREDENTIALS, exc))
+
+
 def credentials_valid(user: str, password: str) -> bool:
     """Ask the download server whether the subscription credentials work."""
     return probe("supported", user, password) == 200
@@ -139,6 +174,9 @@ def apply(channel: str, user: str = "", password: str = "",
     if answer != 200:
         return False, _("download.grommunio.com answered with HTTP status %d; "
                         "try again later.") % answer
+    if channel == "supported":
+        # The download server has just accepted them.
+        store_license_credentials(user, password)
     url = util.get_repo_url(user or None, password or None)
     if not url.startswith("http"):
         url = "https://%s" % url
