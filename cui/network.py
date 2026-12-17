@@ -194,13 +194,16 @@ def _v6_netmask_to_prefix(netmask: str) -> int:
         return 128
 
 
-def current_default_gateways() -> Dict[str, str]:
+def current_default_gateways(iface: str = "") -> Dict[str, str]:
     """Best-effort parse of `ip route` for the default gateways per family."""
     gws = {"v4": "", "v6": ""}
     for family, key in ((4, "v4"), (6, "v6")):
+        command = ["ip", f"-{family}", "route", "show", "default"]
+        if iface:
+            command += ["dev", iface]
         try:
             out = subprocess.run(
-                ["ip", f"-{family}", "route", "show", "default"],
+                command,
                 stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
                 check=False, timeout=5,
             ).stdout.decode()
@@ -267,10 +270,10 @@ def load_interface_config(iface: str) -> InterfaceConfig:
     # Gateways and DNS servers learned via DHCP are not shown as static values:
     # saving the form would otherwise pin the current lease into the file.
     if not cfg.gateway4 and not cfg.gateway6:
-        gws = current_default_gateways()
+        gws = current_default_gateways(iface)
         cfg.gateway4 = "" if cfg.dhcp4 else gws["v4"]
         cfg.gateway6 = "" if cfg.dhcp6 else gws["v6"]
-    if not cfg.dns and not (cfg.dhcp4 or cfg.dhcp6):
+    if not cfg.dns and not (cfg.dhcp4 or cfg.dhcp6) and (cfg.gateway4 or cfg.gateway6):
         cfg.dns = current_dns_servers()
     # Reflect kernel state: this is a bond device?
     if cfg.kind == "ethernet" and _is_bond_device(iface):
