@@ -81,7 +81,7 @@ def addresses() -> List[Tuple[str, str]]:
 
 
 def hostname() -> str:
-    return platform.uname().node
+    return socket.gethostname()
 
 
 def collect() -> List[Check]:
