@@ -2,16 +2,18 @@
 # SPDX-FileCopyrightText: 2021-2026 grommunio GmbH
 """The module contains all cui utilities/functions"""
 import cffi
+import gettext
 import grp
 import os
 import pwd
 import subprocess
 import time
+import unicodedata
 from pathlib import Path
 import locale
 import socket
 import shlex
-from typing import List, Tuple, Union, Iterable
+from typing import Iterable, List, Optional, Set, Tuple, Union
 from datetime import datetime
 import re
 
@@ -33,6 +35,57 @@ def local_locale_dir():
     return path if os.path.exists(os.path.join(path, "de/LC_MESSAGES/cui.mo")) else None
 
 
+# The code points the console font can show; None where any can be shown.
+_font = None  # type: Optional[Set[int]]
+
+
+def _catalog_fits() -> bool:
+    """Whether the console font has every letter of the catalog in use."""
+    if _font is None:
+        return True
+    name = locale.setlocale(locale.LC_MESSAGES)
+    if name in ("C", "POSIX") or name.startswith("C."):
+        return True
+    # gettext prefers the list in LANGUAGE to the locale.
+    languages = [lang for lang in os.environ.get("LANGUAGE", "").split(":") if lang]
+    catalog = gettext.translation("cui", local_locale_dir(),
+                                  languages=languages or [name], fallback=True)
+    texts = getattr(catalog, "_catalog", {})
+    return all(ord(char) in _font
+               for msgid, text in texts.items() if msgid and isinstance(text, str)
+               for char in text if char.isalpha())
+
+
+def message_language() -> str:
+    """Language of the messages shown, such as "tr"; empty for English."""
+    name = locale.setlocale(locale.LC_MESSAGES)
+    if name in ("C", "POSIX") or name.startswith("C."):
+        return ""
+    first = next((lang for lang in os.environ.get("LANGUAGE", "").split(":") if lang), name)
+    return re.split(r"[_.@]", first)[0]
+
+
+def upper(text: str) -> str:
+    """text in capitals by the rules of the language of the messages."""
+    language = message_language()
+    if language in ("tr", "az"):
+        text = text.replace("i", "\u0130")
+    text = text.upper()
+    if language == "el":
+        # Greek capitals go without accents.
+        text = unicodedata.normalize("NFC", "".join(
+            char for char in unicodedata.normalize("NFD", text) if char != "\u0301"))
+    return text
+
+
+def limit_to_font(font: Optional[Set[int]]) -> None:
+    """Translate only into languages whose letters font, the code points of
+    the console font, has; the others stay English. None lifts the limit."""
+    global _font  # pylint: disable=global-statement
+    _font = font
+    init_localization()
+
+
 def init_localization(language: Union[str, str, Iterable[Union[str, str]], None] = ''):
     """Initialize localisation"""
     try:
@@ -40,6 +93,9 @@ def init_localization(language: Union[str, str, Iterable[Union[str, str]], None]
     except locale.Error:
         # E.g. an SSH client that forwards a locale this system lacks.
         locale.setlocale(locale.LC_ALL, "C")
+    if not _catalog_fits():
+        # The letters would be blanks on the console.
+        locale.setlocale(locale.LC_MESSAGES, "C")
     try:
         locale.bindtextdomain('cui', local_locale_dir())
         locale.textdomain('cui')
@@ -225,8 +281,8 @@ def get_ip_list() -> List[str]:
 
 
 def get_last_login_time():
-    """Return last login time as string"""
-    last_login = ["Unknown"]
+    """Return last login time of root as string; empty if unknown."""
+    last_login = [""]
     bld = cffi.FFI()
 
     @bld.callback("int(void *, int, char **, char **)")
@@ -247,7 +303,7 @@ def get_last_login_time():
     except Exception:
         pass
 
-    last_login = "Unknown"
+    last_login = ""
     try:
         with subprocess.Popen(
             ["last", "-1", "--time-format", "iso", "--nohostname", "root"],
@@ -262,7 +318,7 @@ def get_last_login_time():
             if len(parts) > 2:
                 last_login = parts[2].strip()
     except OSError:
-        last_login = "Unknown"
+        last_login = ""
     return last_login
 
 

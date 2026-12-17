@@ -1,134 +1,140 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
+# Icelandic translation of grommunio-cui.
+# Copyright (C) 2026 grommunio GmbH
+# This file is distributed under the same license as the grommunio-cui package.
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: grommunio-cui 2.0\n"
 "Report-Msgid-Bugs-To: dev@grommunio.com\n"
-"POT-Creation-Date: 2026-12-10 16:16+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"POT-Creation-Date: 2026-12-17 15:03+0100\n"
+"PO-Revision-Date: 2026-12-17 15:09+0100\n"
+"Last-Translator: grommunio <dev@grommunio.com>\n"
+"Language-Team: Icelandic\n"
+"Language: is\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n % 10 != 1 || n % 100 == 11;\n"
 
 #: cui/__init__.py:20
 #, python-format
 msgid "Usage: %s [OPTIONS]"
-msgstr ""
+msgstr "Notkun: %s [ROFAR]"
 
 #: cui/__init__.py:21
 msgid "\tOPTIONS:"
-msgstr ""
+msgstr "\tROFAR:"
 
 #: cui/__init__.py:22
 msgid "\t\t--help: Show this message."
-msgstr ""
+msgstr "\t\t--help: Birta þessa hjálp."
 
 #: cui/__init__.py:23
 msgid "\t\t-v/--debug: Verbose/Debugging mode."
-msgstr ""
+msgstr "\t\t-v/--debug: Ítarlegur hamur/villuleitarhamur."
 
 #: cui/__init__.py:25
 #, python-format
 msgid "\t\t--web: Run the web console (port %d)."
-msgstr ""
+msgstr "\t\t--web: Keyra vefstjórnborðið (gátt %d)."
 
 #: cui/__init__.py:26
 msgid "\t\t--web-otp: Make a one-time password for the web console."
-msgstr ""
+msgstr "\t\t--web-otp: Búa til einnota lykilorð fyrir vefstjórnborðið."
 
 #: cui/__init__.py:44
 msgid "Only root can see the one-time password."
-msgstr ""
+msgstr "Aðeins root getur séð einnota lykilorðið."
 
 #: cui/__init__.py:48
 msgid "The web console is not running."
-msgstr ""
+msgstr "Vefstjórnborðið er ekki í gangi."
 
 #: cui/__init__.py:51 cui/ui/pages/web.py:150
 msgid "The web console asks for the password of root."
-msgstr ""
+msgstr "Vefstjórnborðið biður um lykilorð notandans root."
 
 #: cui/__init__.py:55 cui/ui/pages/overview.py:112 cui/ui/pages/web.py:222
 msgid "No one-time password could be made."
-msgstr ""
+msgstr "Ekki tókst að búa til einnota lykilorð."
 
 #: cui/__init__.py:57
 #, python-format
 msgid ""
 "One-time password for the web console: %(otp)s (works once, for 15 minutes)"
 msgstr ""
+"Einnota lykilorð fyrir vefstjórnborðið: %(otp)s (gildir einu sinni, í 15 "
+"mínútur)"
 
 #: cui/repo.py:116
 msgid ""
 "Software repository selection has not been updated. Something went wrong "
 "while importing key file."
 msgstr ""
+"Val á hugbúnaðarsafni var ekki uppfært. Eitthvað fór úrskeiðis við "
+"innflutning lyklaskrár."
 
 #: cui/repo.py:119
 msgid ""
 "The \"requests\" Python package is required to download the repository key "
 "but is not installed."
 msgstr ""
-"Python-pakkinn \"requests\" er nauðsynlegur til að sækja lykil "
+"Python-pakkinn „requests“ er nauðsynlegur til að sækja lykil "
 "hugbúnaðarsafnsins en hann er ekki uppsettur."
 
 #: cui/repo.py:128
 #, python-format
 msgid "The grommunio repository is already set up in %s. Change it there."
-msgstr ""
+msgstr "grommunio-hugbúnaðarsafnið er þegar sett upp í %s. Breyttu því þar."
 
 #: cui/repo.py:132
 msgid "download.grommunio.com cannot be reached."
-msgstr ""
+msgstr "Ekki næst samband við download.grommunio.com."
 
 #: cui/repo.py:134
 #, python-format
 msgid ""
 "grommunio publishes no packages for this version of the operating system "
 "(%s)."
-msgstr ""
+msgstr "grommunio gefur ekki út pakka fyrir þessa útgáfu stýrikerfisins (%s)."
 
 #: cui/repo.py:137
 msgid ""
 "Please check the credentials for \"supported\"-version or use \"community\"-"
 "version."
 msgstr ""
+"Athugaðu innskráningarupplýsingarnar fyrir „supported“-útgáfuna eða notaðu "
+"„community“-útgáfuna."
 
 #: cui/repo.py:140
 #, python-format
 msgid "download.grommunio.com answered with HTTP status %d; try again later."
 msgstr ""
+"download.grommunio.com svaraði með HTTP-stöðukóða %d; reyndu aftur síðar."
 
 #: cui/repo.py:165 cui/repo.py:194
 #, python-format
 msgid "Failed to write repo file %(path)s: %(err)s"
-msgstr ""
+msgstr "Ekki tókst að skrifa skrá hugbúnaðarsafnsins %(path)s: %(err)s"
 
 #: cui/repo.py:168
 msgid "The repo file has not been changed."
-msgstr ""
+msgstr "Skrá hugbúnaðarsafnsins var ekki breytt."
 
 #: cui/repo.py:171
 msgid ""
 "Fetching GPG-KEY file and refreshing repositories. This may take a while ..."
 msgstr ""
+"Sæki GPG-lykil og endurnýja hugbúnaðarsöfn. Þetta getur tekið smástund…"
 
 #: cui/repo.py:176
 #, python-format
 msgid "Could not download the grommunio GPG key from %s."
-msgstr ""
+msgstr "Ekki tókst að sækja GPG-lykil grommunio frá %s."
 
 #: cui/repo.py:184
 #, python-format
 msgid "Failed to write key file %(path)s: %(err)s"
-msgstr ""
+msgstr "Ekki tókst að skrifa lyklaskrána %(path)s: %(err)s"
 
 #: cui/repo.py:202
 #, python-format
@@ -136,35 +142,37 @@ msgid ""
 "The repository has been set up, but the package lists could not be refreshed "
 "(%s)."
 msgstr ""
+"Hugbúnaðarsafnið hefur verið sett upp, en ekki tókst að endurnýja "
+"pakkalistana (%s)."
 
 #: cui/repo.py:204
 msgid "Software repository selection has been updated."
-msgstr ""
+msgstr "Val á hugbúnaðarsafni hefur verið uppfært."
 
 #: cui/status.py:92 cui/status.py:95 cui/status.py:97
 #: cui/ui/pages/passwords.py:79
 msgid "System password"
-msgstr ""
+msgstr "Kerfislykilorð"
 
 #: cui/status.py:92 cui/ui/pages/passwords.py:86
 msgid "set"
-msgstr ""
+msgstr "stillt"
 
 #: cui/status.py:95 cui/ui/pages/passwords.py:87
 msgid "disabled"
-msgstr ""
+msgstr "óvirkt"
 
 #: cui/status.py:97 cui/ui/pages/passwords.py:88
 msgid "not set"
-msgstr ""
+msgstr "ekki stillt"
 
-#: cui/status.py:100 cui/ui/pages/net.py:31 cui/ui/pages/net.py:34
+#: cui/status.py:100 cui/ui/pages/net.py:36 cui/ui/pages/net.py:39
 msgid "Network"
-msgstr ""
+msgstr "Netkerfi"
 
 #: cui/status.py:101 cui/ui/pages/overview.py:166
 msgid "no address"
-msgstr ""
+msgstr "ekkert vistfang"
 
 #: cui/status.py:105 cui/ui/pages/hostname.py:38 cui/ui/pages/hostname.py:54
 #: cui/ui/pages/hostname.py:79
@@ -174,216 +182,216 @@ msgstr "Vélarheiti"
 #: cui/status.py:106
 #, python-format
 msgid "%s is not recommended"
-msgstr ""
+msgstr "%s er ekki ráðlagt"
 
 #: cui/status.py:109 cui/ui/pages/region.py:57
 msgid "Time synchronization"
-msgstr ""
+msgstr "Tímasamstilling"
 
 #: cui/status.py:110 cui/ui/pages/region.py:58
 msgid "synchronized"
-msgstr ""
+msgstr "samstillt"
 
 #: cui/status.py:110 cui/ui/pages/region.py:59
 msgid "not synchronized"
-msgstr ""
+msgstr "ekki samstillt"
 
 #: cui/status.py:113
 msgid "grommunio setup"
-msgstr ""
+msgstr "grommunio-uppsetning"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "completed"
-msgstr ""
+msgstr "lokið"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "not run yet"
-msgstr ""
+msgstr "ekki keyrt enn"
 
 #: cui/status.py:117
 msgid "Web server"
-msgstr ""
+msgstr "Vefþjónn"
 
 #: cui/status.py:118
 msgid "running"
-msgstr ""
+msgstr "í gangi"
 
 #: cui/status.py:118
 msgid "not running"
-msgstr ""
+msgstr "ekki í gangi"
 
 #: cui/status.py:121
 msgid "Administration tools"
-msgstr ""
+msgstr "Stjórnunartól"
 
 #: cui/status.py:122
 msgid "installed"
-msgstr ""
+msgstr "uppsett"
 
 #: cui/status.py:122
 msgid "not installed"
-msgstr ""
+msgstr "ekki uppsett"
 
 #: cui/ui/app.py:110
 msgid "The terminal is too small."
-msgstr ""
+msgstr "Útstöðin er of lítil."
 
-#: cui/ui/app.py:546
+#: cui/ui/app.py:547
 msgid "locked"
-msgstr ""
+msgstr "læst"
 
-#: cui/ui/app.py:548
+#: cui/ui/app.py:549
 msgid "read-only"
-msgstr ""
+msgstr "skrifvarið"
 
-#: cui/ui/app.py:582 cui/ui/dialogs.py:224
+#: cui/ui/app.py:583 cui/ui/dialogs.py:224
 msgid "Select"
-msgstr ""
+msgstr "Velja"
 
-#: cui/ui/app.py:583
+#: cui/ui/app.py:584
 msgid "Open"
-msgstr ""
+msgstr "Opna"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:87
+#: cui/ui/app.py:587 cui/ui/dialogs.py:87
 msgid "Next"
-msgstr ""
+msgstr "Næsta"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:36
+#: cui/ui/app.py:587 cui/ui/dialogs.py:36
 msgid "Confirm"
-msgstr ""
+msgstr "Staðfesta"
 
-#: cui/ui/app.py:587
+#: cui/ui/app.py:588
 msgid "Back"
-msgstr ""
+msgstr "Til baka"
 
-#: cui/ui/app.py:589 cui/ui/app.py:626 cui/ui/dialogs.py:160
+#: cui/ui/app.py:590 cui/ui/app.py:627 cui/ui/dialogs.py:160
 #: cui/ui/dialogs.py:166 cui/ui/pages/web.py:166
 msgid "Login"
-msgstr ""
+msgstr "Innskráning"
 
-#: cui/ui/app.py:592
+#: cui/ui/app.py:593
 msgid "Keyboard"
-msgstr ""
+msgstr "Lyklaborð"
 
-#: cui/ui/app.py:594
+#: cui/ui/app.py:595
 msgid "Color"
-msgstr ""
+msgstr "Litir"
 
-#: cui/ui/app.py:596 cui/ui/pages/tools.py:62
+#: cui/ui/app.py:597 cui/ui/pages/tools.py:62
 msgid "Exit"
-msgstr ""
+msgstr "Hætta"
 
-#: cui/ui/app.py:598 cui/ui/pages/web.py:245 cui/web/server.py:118
+#: cui/ui/app.py:599 cui/ui/pages/web.py:245 cui/web/server.py:118
 msgid "Log out"
-msgstr ""
+msgstr "Skrá út"
 
-#: cui/ui/app.py:622
+#: cui/ui/app.py:623
 msgid "This page needs root privileges. Start grommunio-cui as root."
-msgstr ""
+msgstr "Þessi síða krefst root-réttinda. Ræstu grommunio-cui sem root."
 
-#: cui/ui/app.py:625
+#: cui/ui/app.py:626
 msgid "Log in to view and change these settings."
-msgstr ""
+msgstr "Skráðu þig inn til að skoða og breyta þessum stillingum."
 
-#: cui/ui/app.py:630
+#: cui/ui/app.py:631
 msgid "This page could not be displayed."
-msgstr ""
+msgstr "Ekki tókst að birta þessa síðu."
 
-#: cui/ui/app.py:784
+#: cui/ui/app.py:785
 msgid "Unexpected error"
-msgstr ""
+msgstr "Óvænt villa"
 
-#: cui/ui/app.py:858
+#: cui/ui/app.py:859
 msgid "Logged out."
-msgstr ""
+msgstr "Útskráning tókst."
 
-#: cui/ui/app.py:877 cui/ui/app.py:887
+#: cui/ui/app.py:878 cui/ui/app.py:888
 msgid "Keyboard configuration"
 msgstr "Stillingar lyklaborðs"
 
-#: cui/ui/app.py:878
+#: cui/ui/app.py:879
 msgid "Could not enumerate keymaps (is localectl installed?)."
 msgstr "Ekki tókst að telja upp lyklaborðsvörp (er localectl uppsett?)."
 
-#: cui/ui/app.py:888
+#: cui/ui/app.py:889
 msgid "Failed to set the keyboard layout."
-msgstr ""
+msgstr "Ekki tókst að stilla lyklaborðsuppsetninguna."
 
-#: cui/ui/app.py:890
+#: cui/ui/app.py:891
 #, python-format
 msgid "Keyboard layout set to %s."
 msgstr "Lyklaborðsuppsetning stillt á %s."
 
-#: cui/ui/app.py:894
+#: cui/ui/app.py:895
 msgid "Setting keyboard layout"
-msgstr ""
+msgstr "Stilli lyklaborðsuppsetningu"
 
-#: cui/ui/app.py:898
+#: cui/ui/app.py:899
 msgid "Select keyboard layout"
-msgstr "Veldu lyklaborðsuppsetningu"
+msgstr "Velja lyklaborðsuppsetningu"
 
-#: cui/ui/app.py:905 cui/ui/pages/region.py:79
+#: cui/ui/app.py:906 cui/ui/pages/region.py:79
 msgid "Language configuration"
-msgstr ""
+msgstr "Stillingar tungumáls"
 
-#: cui/ui/app.py:906
+#: cui/ui/app.py:907
 msgid "Failed to set the system language."
-msgstr ""
+msgstr "Ekki tókst að stilla tungumál kerfisins."
 
-#: cui/ui/app.py:912
+#: cui/ui/app.py:913
 #, python-format
 msgid "System language set to %s."
-msgstr ""
+msgstr "Tungumál kerfisins stillt á %s."
 
-#: cui/ui/app.py:914
+#: cui/ui/app.py:915
 msgid "Setting system language"
-msgstr ""
+msgstr "Stilli tungumál kerfisins"
 
 #: cui/ui/dialogs.py:36 cui/ui/dialogs.py:70 cui/ui/dialogs.py:86
 #: cui/ui/dialogs.py:87 cui/ui/dialogs.py:161 cui/ui/dialogs.py:225
-#: cui/ui/pages/net.py:194 cui/ui/pages/net.py:284 cui/ui/pages/net.py:307
+#: cui/ui/pages/net.py:202 cui/ui/pages/net.py:292 cui/ui/pages/net.py:315
 msgid "Cancel"
-msgstr ""
+msgstr "Hætta við"
 
 #: cui/ui/dialogs.py:48 cui/ui/dialogs.py:58
 msgid "OK"
-msgstr ""
+msgstr "Í lagi"
 
 #: cui/ui/dialogs.py:150
 msgid "User"
-msgstr ""
+msgstr "Notandi"
 
 #: cui/ui/dialogs.py:151 cui/ui/pages/software.py:53
 msgid "Password"
-msgstr ""
+msgstr "Lykilorð"
 
 #: cui/ui/dialogs.py:155
 msgid "Log in to change settings."
-msgstr ""
+msgstr "Skráðu þig inn til að breyta stillingum."
 
 #: cui/ui/dialogs.py:185
 msgid "Checking credentials"
-msgstr ""
+msgstr "Athuga innskráningarupplýsingar"
 
 #: cui/ui/dialogs.py:190
 msgid "Logging in is not possible: python3-pamela is not installed."
-msgstr ""
+msgstr "Innskráning er ekki möguleg: python3-pamela er ekki uppsett."
 
 #: cui/ui/dialogs.py:202
 msgid "Incorrect credentials. Access denied!"
-msgstr ""
+msgstr "Rangar innskráningarupplýsingar. Aðgangi hafnað!"
 
 #: cui/ui/dialogs.py:225 cui/ui/dialogs.py:296
 msgid "Filter"
-msgstr ""
+msgstr "Sía"
 
 #: cui/ui/dialogs.py:225
 msgid "Apply"
-msgstr ""
+msgstr "Beita"
 
 #: cui/ui/dialogs.py:294
 msgid "No matches"
-msgstr ""
+msgstr "Engar samsvaranir"
 
 #: cui/ui/pages/hostname.py:20
 msgid "The hostname must not be empty."
@@ -415,11 +423,12 @@ msgstr ""
 #: cui/ui/pages/hostname.py:52
 msgid "No hostname has been set yet. The current name is temporary."
 msgstr ""
+"Ekkert vélarheiti hefur verið stillt enn. Núverandi heiti er tímabundið."
 
-#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:193 cui/ui/pages/net.py:306
+#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:201 cui/ui/pages/net.py:314
 #: cui/ui/pages/region.py:68 cui/ui/pages/software.py:57
 msgid "Save"
-msgstr ""
+msgstr "Vista"
 
 #: cui/ui/pages/hostname.py:71
 msgid "Failed to set the hostname."
@@ -432,417 +441,429 @@ msgstr "Vélarheiti stillt, en ekki tókst að uppfæra /etc/hosts."
 #: cui/ui/pages/hostname.py:81
 #, python-format
 msgid "Hostname set to %s."
-msgstr ""
+msgstr "Vélarheiti stillt á %s."
 
 #: cui/ui/pages/hostname.py:84
 msgid "Setting hostname"
-msgstr ""
+msgstr "Stilli vélarheiti"
 
 #: cui/ui/pages/__init__.py:22 cui/ui/pages/overview.py:223
 msgid "System"
-msgstr ""
+msgstr "Kerfi"
 
 #: cui/ui/pages/__init__.py:25
 msgid "Tools"
-msgstr ""
+msgstr "Verkfæri"
 
 #: cui/ui/pages/logs.py:164
 msgid "Logs"
-msgstr ""
+msgstr "Annálar"
 
 #: cui/ui/pages/logs.py:167
 msgid "Messages of the grommunio services since the last boot."
-msgstr ""
+msgstr "Skilaboð grommunio-þjónustanna frá síðustu ræsingu."
 
 #: cui/ui/pages/logs.py:174
 msgid "Service"
-msgstr ""
+msgstr "Þjónusta"
 
 #: cui/ui/pages/logs.py:174
 msgid "Lines"
-msgstr ""
+msgstr "Línur"
 
 #: cui/ui/pages/logs.py:174
 msgid "Reload"
-msgstr ""
+msgstr "Endurhlaða"
 
 #: cui/ui/pages/logs.py:194
 msgid "The Python module for the systemd journal is not installed."
-msgstr ""
+msgstr "Python-einingin fyrir systemd-annálinn er ekki uppsett."
 
 #: cui/ui/pages/logs.py:197 cui/ui/pages/software.py:100 cui/ui/pages/web.py:62
 #: cui/ui/pages/web.py:207 cui/ui/pages/web.py:217 cui/ui/pages/web.py:227
 msgid "One moment, please ..."
-msgstr ""
+msgstr "Augnablik…"
 
 #: cui/ui/pages/logs.py:220
 #, python-format
 msgid "%d lines"
-msgstr ""
+msgstr "Línur: %d"
 
 #: cui/ui/pages/logs.py:227
 msgid "No messages."
-msgstr ""
+msgstr "Engin skilaboð."
 
-#: cui/ui/pages/net.py:36 cui/ui/pages/net.py:132
+#: cui/ui/pages/net.py:41 cui/ui/pages/net.py:140
 msgid "Create bond device"
-msgstr ""
+msgstr "Búa til bond-tæki"
 
-#: cui/ui/pages/net.py:43
+#: cui/ui/pages/net.py:48
 msgid ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
 msgstr ""
+"Búa til nýtt bond-tæki. Veldu ham, MIIMON-bil og að minnsta kosti einn "
+"efnislegan meðlim."
 
-#: cui/ui/pages/net.py:46
+#: cui/ui/pages/net.py:51
 msgid "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
 msgstr ""
+"Eitt gildi í hverri línu. CIDR fyrir vistföng; „<mark> via <gátt>“ fyrir "
+"leiðir."
 
-#: cui/ui/pages/net.py:48
+#: cui/ui/pages/net.py:53
 msgid "Interfaces, addresses, routes and name servers."
-msgstr ""
+msgstr "Netviðmót, vistföng, leiðir og nafnaþjónar."
 
-#: cui/ui/pages/net.py:96
+#: cui/ui/pages/net.py:101 cui/ui/pages/net.py:118
 msgid "static"
-msgstr ""
+msgstr "fast"
 
-#: cui/ui/pages/net.py:117
-msgid "Interface"
-msgstr ""
-
-#: cui/ui/pages/net.py:117
-msgid "Type"
-msgstr ""
-
-#: cui/ui/pages/net.py:118 cui/ui/pages/web.py:72 cui/ui/pages/web.py:90
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:126 cui/ui/pages/web.py:72
+#: cui/ui/pages/web.py:90
 msgid "State"
-msgstr ""
+msgstr "Staða"
 
-#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:158
-msgid "Addresses"
-msgstr ""
-
-#: cui/ui/pages/net.py:119 cui/ui/pages/net.py:295
-msgid "Mode"
-msgstr ""
-
-#: cui/ui/pages/net.py:121
-msgid "No network interfaces found."
-msgstr ""
-
-#: cui/ui/pages/net.py:124
-msgid "no IPv4"
-msgstr ""
-
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "up"
-msgstr ""
+msgstr "uppi"
 
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "down"
-msgstr ""
+msgstr "niðri"
 
-#: cui/ui/pages/net.py:136
+#: cui/ui/pages/net.py:112 cui/ui/pages/net.py:114 cui/ui/pages/net.py:125
+msgid "Interface"
+msgstr "Viðmót"
+
+#: cui/ui/pages/net.py:116 cui/ui/pages/net.py:125
+msgid "Type"
+msgstr "Tegund"
+
+#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:127 cui/ui/pages/net.py:303
+msgid "Mode"
+msgstr "Hamur"
+
+#: cui/ui/pages/net.py:126 cui/ui/pages/net.py:166
+msgid "Addresses"
+msgstr "Vistföng"
+
+#: cui/ui/pages/net.py:129
+msgid "No network interfaces found."
+msgstr "Engin netviðmót fundust."
+
+#: cui/ui/pages/net.py:132
+msgid "no IPv4"
+msgstr "ekkert IPv4"
+
+#: cui/ui/pages/net.py:144
 msgid "Interfaces"
-msgstr ""
+msgstr "Netviðmót"
 
-#: cui/ui/pages/net.py:138
+#: cui/ui/pages/net.py:146
 msgid "Default gateway"
-msgstr ""
+msgstr "Sjálfgefin gátt"
 
-#: cui/ui/pages/net.py:140 cui/ui/pages/net.py:166
+#: cui/ui/pages/net.py:148 cui/ui/pages/net.py:174
 msgid "DNS servers"
-msgstr ""
+msgstr "DNS-þjónar"
 
-#: cui/ui/pages/net.py:142
+#: cui/ui/pages/net.py:150
 msgid "Backend"
-msgstr ""
+msgstr "Bakendi"
 
-#: cui/ui/pages/net.py:143
+#: cui/ui/pages/net.py:151
 msgid "Routes and name servers"
-msgstr ""
+msgstr "Leiðir og nafnaþjónar"
 
-#: cui/ui/pages/net.py:159
+#: cui/ui/pages/net.py:167 cui/ui/pages/net.py:222
 msgid "Gateway IPv4"
-msgstr ""
+msgstr "IPv4-gátt"
 
-#: cui/ui/pages/net.py:160
+#: cui/ui/pages/net.py:168 cui/ui/pages/net.py:223
 msgid "Gateway IPv6"
-msgstr ""
+msgstr "IPv6-gátt"
 
-#: cui/ui/pages/net.py:162
+#: cui/ui/pages/net.py:170
 msgid "Static routes"
-msgstr ""
+msgstr "Fastar leiðir"
 
-#: cui/ui/pages/net.py:175
+#: cui/ui/pages/net.py:183
 msgid "Device"
-msgstr ""
+msgstr "Tæki"
 
-#: cui/ui/pages/net.py:187
+#: cui/ui/pages/net.py:195
 #, python-format
 msgid "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
-msgstr ""
+msgstr "Bond-hamur: %(mode)s   MIIMON: %(miimon)d ms   Meðlimir: %(members)s"
 
-#: cui/ui/pages/net.py:190
+#: cui/ui/pages/net.py:198
 msgid "(none)"
-msgstr ""
+msgstr "(engir)"
 
-#: cui/ui/pages/net.py:210
+#: cui/ui/pages/net.py:218
 #, python-format
 msgid "Invalid address '%(addr)s': %(err)s"
-msgstr ""
-
-#: cui/ui/pages/net.py:219
-#, python-format
-msgid "Invalid %(label)s '%(gw)s': %(err)s"
-msgstr ""
+msgstr "Ógilt vistfang „%(addr)s“: %(err)s"
 
 #: cui/ui/pages/net.py:227
 #, python-format
-msgid "Invalid route '%(line)s': %(err)s"
-msgstr ""
+msgid "Invalid %(label)s '%(gw)s': %(err)s"
+msgstr "Ógilt gildi (%(label)s) „%(gw)s“: %(err)s"
 
-#: cui/ui/pages/net.py:237
+#: cui/ui/pages/net.py:235
+#, python-format
+msgid "Invalid route '%(line)s': %(err)s"
+msgstr "Ógild leið „%(line)s“: %(err)s"
+
+#: cui/ui/pages/net.py:245
 #, python-format
 msgid "Invalid DNS server '%(d)s': %(err)s"
-msgstr ""
+msgstr "Ógildur DNS-þjónn „%(d)s“: %(err)s"
 
-#: cui/ui/pages/net.py:266
+#: cui/ui/pages/net.py:274
 msgid "Network configuration"
-msgstr ""
+msgstr "Netstillingar"
 
-#: cui/ui/pages/net.py:267
+#: cui/ui/pages/net.py:275
 msgid "Failed to write the interface configuration."
-msgstr ""
+msgstr "Ekki tókst að skrifa stillingar netviðmótsins."
 
-#: cui/ui/pages/net.py:269
+#: cui/ui/pages/net.py:277
 #, python-format
 msgid "Interface %(iface)s saved."
-msgstr ""
+msgstr "Netviðmót %(iface)s vistað."
 
-#: cui/ui/pages/net.py:272 cui/ui/pages/net.py:347
+#: cui/ui/pages/net.py:280 cui/ui/pages/net.py:355
 msgid "Applying network configuration"
-msgstr ""
-
-#: cui/ui/pages/net.py:282
-msgid "No physical interfaces available for bonding."
-msgstr ""
+msgstr "Beiti netstillingum"
 
 #: cui/ui/pages/net.py:290
-msgid "Bond name"
-msgstr ""
+msgid "No physical interfaces available for bonding."
+msgstr "Engin efnisleg netviðmót eru tiltæk fyrir bond."
 
-#: cui/ui/pages/net.py:291
-msgid "MIIMON (ms)"
-msgstr ""
+#: cui/ui/pages/net.py:298
+msgid "Bond name"
+msgstr "Heiti bond-tækis"
 
 #: cui/ui/pages/net.py:299
-msgid "Members"
-msgstr ""
+msgid "MIIMON (ms)"
+msgstr "MIIMON (ms)"
 
-#: cui/ui/pages/net.py:317
-msgid "Bond name must look like 'bond0', 'bond1', ..."
-msgstr ""
+#: cui/ui/pages/net.py:307
+msgid "Members"
+msgstr "Meðlimir"
 
 #: cui/ui/pages/net.py:325
+msgid "Bond name must look like 'bond0', 'bond1', ..."
+msgstr "Heiti bond-tækis verður að vera á borð við „bond0“, „bond1“, …"
+
+#: cui/ui/pages/net.py:333
 msgid "MIIMON must be a positive integer (milliseconds)."
-msgstr ""
+msgstr "MIIMON verður að vera jákvæð heiltala (millisekúndur)."
 
-#: cui/ui/pages/net.py:331 cui/ui/pages/net.py:340
+#: cui/ui/pages/net.py:339 cui/ui/pages/net.py:348
 msgid "Bond creation"
-msgstr ""
+msgstr "Stofnun bond-tækis"
 
-#: cui/ui/pages/net.py:332
+#: cui/ui/pages/net.py:340
 msgid "Select at least one physical member."
-msgstr ""
+msgstr "Veldu að minnsta kosti einn efnislegan meðlim."
 
-#: cui/ui/pages/net.py:341
+#: cui/ui/pages/net.py:349
 msgid "Failed to create the bond device."
-msgstr ""
+msgstr "Ekki tókst að búa til bond-tækið."
 
-#: cui/ui/pages/net.py:343
+#: cui/ui/pages/net.py:351
 #, python-format
 msgid "Bond %(name)s created with %(count)d members."
-msgstr ""
+msgstr "Bond-tækið %(name)s var búið til. Fjöldi meðlima: %(count)d."
 
 #: cui/ui/pages/overview.py:50
 msgid "Overview"
-msgstr ""
+msgstr "Yfirlit"
 
 #: cui/ui/pages/overview.py:56
 msgid "There are still some tasks missing to run/use grommunio."
 msgstr ""
+"Enn á eftir að ljúka nokkrum verkefnum áður en hægt er að nota grommunio."
 
 #: cui/ui/pages/overview.py:57
 msgid "grommunio is set up on this system."
-msgstr ""
+msgstr "grommunio er uppsett á þessu kerfi."
 
 #: cui/ui/pages/overview.py:87 cui/ui/pages/overview.py:92
 #: cui/ui/pages/overview.py:95 cui/ui/pages/overview.py:111
 #: cui/ui/pages/web.py:29 cui/ui/pages/web.py:84 cui/ui/pages/web.py:130
 #: cui/ui/pages/web.py:194 cui/ui/pages/web.py:222
 msgid "Web console"
-msgstr ""
+msgstr "Vefstjórnborð"
 
 #: cui/ui/pages/overview.py:88 cui/ui/pages/overview.py:99
 #: cui/ui/pages/web.py:141 cui/ui/pages/web.py:146 cui/web/server.py:113
 msgid "One-time password"
-msgstr ""
+msgstr "Einnota lykilorð"
 
 #: cui/ui/pages/overview.py:101 cui/ui/pages/web.py:143
 #, python-format
 msgid "works once, until %s"
-msgstr ""
+msgstr "gildir einu sinni, til kl. %s"
 
 #: cui/ui/pages/overview.py:106 cui/ui/pages/web.py:160
 msgid "Show one-time password"
-msgstr ""
+msgstr "Sýna einnota lykilorð"
 
 #: cui/ui/pages/overview.py:119
 msgid "Set system password"
-msgstr ""
+msgstr "Stilla kerfislykilorð"
 
 #: cui/ui/pages/overview.py:120
 msgid "Configure network"
-msgstr ""
+msgstr "Stilla netkerfi"
 
 #: cui/ui/pages/overview.py:121
 msgid "Set hostname"
-msgstr ""
+msgstr "Stilla vélarheiti"
 
 #: cui/ui/pages/overview.py:122
 msgid "Run setup wizard"
-msgstr ""
+msgstr "Keyra uppsetningarálf"
 
 #: cui/ui/pages/overview.py:154
 msgid "Ready"
-msgstr ""
+msgstr "Tilbúið"
 
 #: cui/ui/pages/overview.py:156
 msgid "Action needed"
-msgstr ""
+msgstr "Aðgerða þörf"
 
 #: cui/ui/pages/overview.py:158
 msgid "Warning"
-msgstr ""
+msgstr "Viðvörun"
 
 #: cui/ui/pages/overview.py:159 cui/ui/pages/passwords.py:89
 #: cui/ui/pages/setup.py:43
 msgid "Status"
-msgstr ""
+msgstr "Staða"
 
 #: cui/ui/pages/overview.py:160
 #, python-format
 msgid "%(passed)d of %(all)d checks passed"
-msgstr ""
+msgstr "%(passed)d af %(all)d athugunum í lagi"
 
 #: cui/ui/pages/overview.py:165 cui/ui/pages/web.py:93 cui/ui/pages/web.py:96
 msgid "Address"
-msgstr ""
+msgstr "Vistfang"
 
 #: cui/ui/pages/overview.py:170
 msgid "Web interface"
-msgstr ""
+msgstr "Vefviðmót"
 
 #: cui/ui/pages/overview.py:172
 msgid "after setup"
-msgstr ""
+msgstr "eftir uppsetningu"
 
 #: cui/ui/pages/overview.py:174
 msgid "nginx is not running."
-msgstr ""
+msgstr "nginx er ekki í gangi."
 
 #: cui/ui/pages/overview.py:179
 msgid "Administration"
-msgstr ""
+msgstr "Stjórnun"
 
 #: cui/ui/pages/overview.py:202
 msgid "Setup"
-msgstr ""
+msgstr "Uppsetning"
 
 #: cui/ui/pages/overview.py:209
 msgid "Version"
-msgstr ""
+msgstr "Útgáfa"
 
 #: cui/ui/pages/overview.py:210
 msgid "Kernel"
-msgstr ""
+msgstr "Kjarni"
 
 #: cui/ui/pages/overview.py:211
 msgid "Processor"
-msgstr ""
+msgstr "Örgjörvi"
 
 #: cui/ui/pages/overview.py:212
 msgid "Memory"
-msgstr ""
+msgstr "Minni"
 
 #: cui/ui/pages/overview.py:213
 msgid "Load"
-msgstr ""
+msgstr "Álag"
 
 #: cui/ui/pages/overview.py:214
 msgid "Running since"
-msgstr ""
+msgstr "Í gangi síðan"
 
 #: cui/ui/pages/overview.py:215
 msgid "Last login"
-msgstr ""
+msgstr "Síðast skráð inn"
+
+#: cui/ui/pages/overview.py:215
+msgid "Unknown"
+msgstr "Óþekkt"
 
 #: cui/ui/pages/overview.py:228
 #, python-format
 msgid "%(used)s of %(total)s"
-msgstr ""
+msgstr "%(used)s af %(total)s"
 
 #: cui/ui/pages/passwords.py:28
 msgid "New password"
-msgstr ""
+msgstr "Nýtt lykilorð"
 
 #: cui/ui/pages/passwords.py:30
 msgid "Repeat password"
-msgstr ""
+msgstr "Endurtaka lykilorð"
 
 #: cui/ui/pages/passwords.py:36
 msgid "Change password"
-msgstr ""
+msgstr "Breyta lykilorði"
 
 #: cui/ui/pages/passwords.py:44
 msgid "The password must not be empty."
-msgstr ""
+msgstr "Lykilorðið má ekki vera tómt."
 
 #: cui/ui/pages/passwords.py:49
 msgid "The passwords do not match."
-msgstr ""
+msgstr "Lykilorðin stemma ekki."
 
 #: cui/ui/pages/passwords.py:58
 msgid "The password could not be changed."
-msgstr ""
+msgstr "Ekki tókst að breyta lykilorðinu."
 
 #: cui/ui/pages/passwords.py:69
 msgid "Changing password"
-msgstr ""
+msgstr "Breyti lykilorði"
 
 #: cui/ui/pages/passwords.py:82
 msgid ""
 "Password of the system user root. It protects this console and the web "
 "console."
 msgstr ""
+"Lykilorð kerfisnotandans root. Það verndar þetta stjórnborð og "
+"vefstjórnborðið."
 
 #: cui/ui/pages/passwords.py:96
 msgid "System password changed."
-msgstr ""
+msgstr "Kerfislykilorði breytt."
 
 #: cui/ui/pages/passwords.py:105
 msgid "Admin password"
-msgstr ""
+msgstr "Lykilorð stjórnanda"
 
 #: cui/ui/pages/passwords.py:108
 msgid ""
 "Password of the administrator account of the administration web interface."
-msgstr ""
+msgstr "Lykilorð stjórnandaaðgangsins að vefviðmóti stjórnunar."
 
 #: cui/ui/pages/passwords.py:114
 msgid "grommunio-admin is not installed."
-msgstr ""
+msgstr "grommunio-admin er ekki uppsett."
 
 #: cui/ui/pages/passwords.py:122
 #, python-format
@@ -850,107 +871,109 @@ msgid ""
 "grommunio-admin on this system is too old for this. Update the system under "
 "\"%s\" and try again."
 msgstr ""
+"grommunio-admin á þessu kerfi er of gamalt fyrir þetta. Uppfærðu kerfið "
+"undir „%s“ og reyndu aftur."
 
 #: cui/ui/pages/passwords.py:124 cui/ui/pages/software.py:26
 msgid "Repository & updates"
-msgstr ""
+msgstr "Safn og uppfærslur"
 
 #: cui/ui/pages/passwords.py:128
 msgid "Admin password changed."
-msgstr ""
+msgstr "Lykilorði stjórnanda breytt."
 
 #: cui/ui/pages/region.py:28
 msgid "Time & language"
-msgstr ""
+msgstr "Tími og tungumál"
 
 #: cui/ui/pages/region.py:31
 msgid "Language, keyboard layout, time zone and time servers."
-msgstr ""
+msgstr "Tungumál, lyklaborðsuppsetning, tímabelti og tímaþjónar."
 
 #: cui/ui/pages/region.py:48
 msgid "System language"
-msgstr ""
+msgstr "Tungumál kerfis"
 
 #: cui/ui/pages/region.py:50
 msgid "Keyboard layout"
-msgstr ""
+msgstr "Lyklaborðsuppsetning"
 
 #: cui/ui/pages/region.py:52
 msgid "Language"
-msgstr ""
+msgstr "Tungumál"
 
 #: cui/ui/pages/region.py:54
 msgid "Timezone"
-msgstr ""
+msgstr "Tímabelti"
 
 #: cui/ui/pages/region.py:56
 msgid "Current time"
-msgstr ""
+msgstr "Núverandi tími"
 
 #: cui/ui/pages/region.py:60
 msgid "Date and time"
-msgstr ""
+msgstr "Dagsetning og tími"
 
 #: cui/ui/pages/region.py:63
 msgid "Insert the NTP servers separated by <SPACE> char."
-msgstr ""
+msgstr "Sláðu inn NTP-þjónana aðskilda með bilum."
 
 #: cui/ui/pages/region.py:69 cui/ui/pages/region.py:125
 msgid "Time servers"
-msgstr ""
+msgstr "Tímaþjónar"
 
 #: cui/ui/pages/region.py:80
 msgid "Could not enumerate available locales (is localectl installed?)."
-msgstr ""
+msgstr "Ekki tókst að telja upp tiltækar staðfærslur (er localectl uppsett?)."
 
 #: cui/ui/pages/region.py:88
 msgid "Select system language"
-msgstr ""
+msgstr "Velja tungumál kerfis"
 
 #: cui/ui/pages/region.py:93 cui/ui/pages/region.py:103
 msgid "Timezone configuration"
-msgstr ""
+msgstr "Stillingar tímabeltis"
 
 #: cui/ui/pages/region.py:94
 msgid "Could not enumerate timezones (is timedatectl installed?)."
-msgstr ""
+msgstr "Ekki tókst að telja upp tímabelti (er timedatectl uppsett?)."
 
 #: cui/ui/pages/region.py:104
 msgid "Failed to set the system timezone."
-msgstr ""
+msgstr "Ekki tókst að stilla tímabelti kerfisins."
 
 #: cui/ui/pages/region.py:107
 #, python-format
 msgid "System timezone set to %s."
-msgstr ""
+msgstr "Tímabelti kerfisins stillt á %s."
 
 #: cui/ui/pages/region.py:110
 msgid "Setting timezone"
-msgstr ""
+msgstr "Stilli tímabelti"
 
 #: cui/ui/pages/region.py:114
 msgid "Select system timezone"
-msgstr ""
+msgstr "Velja tímabelti kerfis"
 
 #: cui/ui/pages/region.py:119
 msgid "Enter at least one time server."
-msgstr ""
+msgstr "Sláðu inn að minnsta kosti einn tímaþjón."
 
 #: cui/ui/pages/region.py:126
 msgid "The time servers could not be saved."
-msgstr ""
+msgstr "Ekki tókst að vista tímaþjónana."
 
 #: cui/ui/pages/region.py:128
 msgid "Time servers saved."
-msgstr ""
+msgstr "Tímaþjónar vistaðir."
 
 #: cui/ui/pages/region.py:132
 msgid "Saving time servers"
-msgstr ""
+msgstr "Vista tímaþjóna"
 
 #: cui/ui/pages/setup.py:33
 msgid "Setup wizard"
-msgstr ""
+msgstr "Uppsetningarálfur"
 
 #: cui/ui/pages/setup.py:36
 msgid ""
@@ -958,137 +981,139 @@ msgid ""
 "grommunio databases, TLS certificates, services and the administration web "
 "user interface."
 msgstr ""
+"Keyrir skriftuna grommunio-setup sem sér um fyrstu uppsetningu á "
+"gagnagrunnum grommunio, TLS-skilríkjum, þjónustum og vefviðmóti stjórnunar."
 
 #: cui/ui/pages/setup.py:46
 msgid "grommunio-setup is not installed."
-msgstr ""
+msgstr "grommunio-setup er ekki uppsett."
 
 #: cui/ui/pages/setup.py:48
 msgid "Run setup wizard again"
-msgstr ""
+msgstr "Keyra uppsetningarálf aftur"
 
 #: cui/ui/pages/setup.py:48
 msgid "Start setup wizard"
-msgstr ""
+msgstr "Ræsa uppsetningarálf"
 
 #: cui/ui/pages/software.py:29
 msgid "Source of the grommunio packages and system updates."
-msgstr ""
+msgstr "Uppruni grommunio-pakkanna og kerfisuppfærslna."
 
 #: cui/ui/pages/software.py:42
 msgid "Use \"community\" repository"
-msgstr ""
+msgstr "Nota „community“-safnið"
 
 #: cui/ui/pages/software.py:45
 msgid "Use \"supported\" repository"
-msgstr ""
+msgstr "Nota „supported“-safnið"
 
 #: cui/ui/pages/software.py:52
 msgid "Username"
-msgstr ""
+msgstr "Notandanafn"
 
 #: cui/ui/pages/software.py:59
 msgid "Repository"
-msgstr ""
+msgstr "Hugbúnaðarsafn"
 
 #: cui/ui/pages/software.py:62
 msgid ""
 "Executes the system package manager for the installation of newer component "
 "versions."
-msgstr ""
+msgstr "Keyrir pakkastjóra kerfisins til að setja upp nýrri útgáfur íhluta."
 
 #: cui/ui/pages/software.py:66
 msgid "Update the system"
-msgstr ""
+msgstr "Uppfæra kerfið"
 
 #: cui/ui/pages/software.py:67
 msgid "Updates"
-msgstr ""
+msgstr "Uppfærslur"
 
 #: cui/ui/pages/software.py:84
 msgid "Enter the username."
-msgstr ""
+msgstr "Sláðu inn notandanafnið."
 
 #: cui/ui/pages/software.py:86
 msgid "Enter the password."
-msgstr ""
+msgstr "Sláðu inn lykilorðið."
 
 #: cui/ui/pages/software.py:97
 msgid "Software repository selection"
-msgstr ""
+msgstr "Val á hugbúnaðarsafni"
 
 #: cui/ui/pages/software.py:109
 msgid "System update"
-msgstr ""
+msgstr "Kerfisuppfærsla"
 
 #: cui/ui/pages/software.py:110
 msgid "No supported package manager (zypper, dnf, apt-get) was found."
-msgstr ""
+msgstr "Enginn studdur pakkastjóri (zypper, dnf, apt-get) fannst."
 
 #: cui/ui/pages/software.py:115
 #, python-format
 msgid "Please wait while %s is invoked."
-msgstr ""
+msgstr "Bíddu á meðan %s er keyrt."
 
 #: cui/ui/pages/software.py:119
 msgid "The update has been cancelled."
-msgstr ""
+msgstr "Hætt var við uppfærsluna."
 
 #: cui/ui/pages/software.py:122
 msgid "Press ENTER to return to the CUI."
-msgstr ""
+msgstr "Ýttu á Enter til að fara aftur í CUI."
 
 #: cui/ui/pages/tools.py:21
 msgid "Terminal"
-msgstr ""
+msgstr "Útstöð"
 
 #: cui/ui/pages/tools.py:24
 msgid "Starts terminal for advanced system configuration."
-msgstr ""
+msgstr "Opnar útstöð fyrir ítarlegri kerfisstillingar."
 
 #: cui/ui/pages/tools.py:29 cui/ui/pages/tools.py:38
 msgid "To return to the CUI, issue the `exit` command."
-msgstr ""
+msgstr "Til að fara aftur í CUI skaltu gefa skipunina `exit`."
 
 #: cui/ui/pages/tools.py:32
 msgid "Open terminal"
-msgstr ""
+msgstr "Opna útstöð"
 
 #: cui/ui/pages/tools.py:53
 msgid "Power"
-msgstr ""
+msgstr "Endurræsa/slökkva"
 
 #: cui/ui/pages/tools.py:56
 msgid "Restart or power off this system."
-msgstr ""
+msgstr "Endurræsa eða slökkva á þessu kerfi."
 
 #: cui/ui/pages/tools.py:59 cui/ui/pages/tools.py:67
 msgid "Reboot"
-msgstr ""
+msgstr "Endurræsa"
 
 #: cui/ui/pages/tools.py:60 cui/ui/pages/tools.py:72 cui/ui/pages/tools.py:73
 msgid "Shutdown"
-msgstr ""
+msgstr "Slökkva"
 
 #: cui/ui/pages/tools.py:67
 msgid "The system will restart now."
-msgstr ""
+msgstr "Kerfið verður endurræst núna."
 
 #: cui/ui/pages/tools.py:72
 msgid "The system will shut down and power off."
-msgstr ""
+msgstr "Kerfið verður stöðvað og slökkt á því."
 
 #: cui/ui/pages/web.py:32
 msgid "This console in a web browser, over an encrypted connection."
-msgstr ""
+msgstr "Þetta stjórnborð í vafra, um dulkóðaða tengingu."
 
 #: cui/ui/pages/web.py:65
 msgid "The web console is not installed on this system."
-msgstr ""
+msgstr "Vefstjórnborðið er ekki uppsett á þessu kerfi."
 
 #: cui/ui/pages/web.py:72
 msgid "off"
-msgstr ""
+msgstr "slökkt"
 
 #: cui/ui/pages/web.py:75
 #, python-format
@@ -1096,154 +1121,174 @@ msgid ""
 "Once switched on, the web console starts with the system and listens on port "
 "%d."
 msgstr ""
+"Þegar kveikt hefur verið á vefstjórnborðinu ræsist það með kerfinu og "
+"hlustar á gátt %d."
 
 #: cui/ui/pages/web.py:79
 msgid "It is switched on but does not run; see Logs, grommunio-cui-web."
 msgstr ""
+"Kveikt er á því en það er ekki í gangi; sjá Annálar, grommunio-cui-web."
 
 #: cui/ui/pages/web.py:83
 msgid "Switch on"
-msgstr ""
+msgstr "Kveikja"
 
 #: cui/ui/pages/web.py:90
 msgid "on"
-msgstr ""
+msgstr "kveikt"
 
 #: cui/ui/pages/web.py:101 cui/ui/pages/web.py:212
 msgid "Firewall"
-msgstr ""
+msgstr "Eldveggur"
 
 #: cui/ui/pages/web.py:102
 #, python-format
 msgid "%(firewall)s blocks port %(port)d."
-msgstr ""
+msgstr "%(firewall)s lokar á gátt %(port)d."
 
 #: cui/ui/pages/web.py:105 cui/ui/pages/web.py:109
 msgid "Certificate"
-msgstr ""
+msgstr "Skilríki"
 
 #: cui/ui/pages/web.py:106
 msgid ""
 "self-signed: the browser warns about it. Compare the fingerprint it shows "
 "with this one:"
 msgstr ""
+"sjálfundirrituð: vafrinn varar við þeim. Berðu fingrafarið sem hann sýnir "
+"saman við þetta:"
 
 #: cui/ui/pages/web.py:110
 msgid ""
 "the certificate of grommunio (from the setup). If the browser warns about "
 "it, compare the fingerprint it shows with this one:"
 msgstr ""
+"skilríki grommunio (úr uppsetningunni). Ef vafrinn varar við þeim, berðu "
+"fingrafarið sem hann sýnir saman við þetta:"
 
 #: cui/ui/pages/web.py:117
 msgid "Session"
-msgstr ""
+msgstr "Seta"
 
 #: cui/ui/pages/web.py:118
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter."
 msgstr ""
+"Skipun sem var ræst í vefstjórnborðinu er enn í gangi (uppfærsla, "
+"uppsetningarálfurinn eða skel) eða bíður eftir Enter."
 
 #: cui/ui/pages/web.py:124
 msgid "Open port"
-msgstr ""
+msgstr "Opna gátt"
 
 #: cui/ui/pages/web.py:126 cui/ui/pages/web.py:231 cui/ui/pages/web.py:234
 msgid "End it"
-msgstr ""
+msgstr "Stöðva skipun"
 
 #: cui/ui/pages/web.py:127 cui/ui/pages/web.py:181
 msgid "Switch off"
-msgstr ""
+msgstr "Slökkva"
 
 #: cui/ui/pages/web.py:136
 msgid ""
 "root has no password yet, so the web console asks for a one-time password. "
 "Each one works once, for 15 minutes."
 msgstr ""
+"root er ekki enn með lykilorð, svo vefstjórnborðið biður um einnota "
+"lykilorð. Hvert þeirra gildir einu sinni, í 15 mínútur."
 
 #: cui/ui/pages/web.py:147
 msgid "shown here when you ask for one"
-msgstr ""
+msgstr "birtist hér þegar þú biður um það"
 
 #: cui/ui/pages/web.py:153 cui/ui/pages/web.py:156
 msgid "Logged in"
-msgstr ""
+msgstr "Innskráður"
 
 #: cui/ui/pages/web.py:153
 msgid "nobody"
-msgstr ""
+msgstr "enginn"
 
 #: cui/ui/pages/web.py:156
 #, python-format
 msgid "from %(address)s since %(time)s"
-msgstr ""
+msgstr "frá %(address)s síðan kl. %(time)s"
 
 #: cui/ui/pages/web.py:163 cui/ui/pages/web.py:242
 msgid "Log out web user"
-msgstr ""
+msgstr "Skrá vefnotanda út"
 
 #: cui/ui/pages/web.py:175
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter. Switching off ends it."
 msgstr ""
+"Skipun sem var ræst í vefstjórnborðinu er enn í gangi (uppfærsla, "
+"uppsetningarálfurinn eða skel) eða bíður eftir Enter. Ef slökkt er á "
+"vefstjórnborðinu stöðvast hún."
 
 #: cui/ui/pages/web.py:179
 msgid "The web console stops, and whoever is logged in to it is logged out."
 msgstr ""
+"Vefstjórnborðið stöðvast og hver sá sem er skráður inn í það er skráður út."
 
 #: cui/ui/pages/web.py:191
 msgid "The web console could not be switched on."
-msgstr ""
+msgstr "Ekki tókst að kveikja á vefstjórnborðinu."
 
 #: cui/ui/pages/web.py:193
 msgid "The web console could not be switched off."
-msgstr ""
+msgstr "Ekki tókst að slökkva á vefstjórnborðinu."
 
 #: cui/ui/pages/web.py:213
 msgid "The port could not be opened."
-msgstr ""
+msgstr "Ekki tókst að opna gáttina."
 
 #: cui/ui/pages/web.py:232
 msgid ""
 "Ends the command started in the web console, as if its terminal were closed. "
 "An update ended this way may leave the system half updated."
 msgstr ""
+"Stöðvar skipunina sem var ræst í vefstjórnborðinu, eins og útstöðinni hennar "
+"hefði verið lokað. Uppfærsla sem er stöðvuð á þennan hátt getur skilið "
+"kerfið eftir hálfuppfært."
 
 #: cui/ui/pages/web.py:239
 msgid "The web user has been logged out."
-msgstr ""
+msgstr "Vefnotandinn hefur verið skráður út."
 
 #: cui/ui/pages/web.py:243
 msgid ""
 "The browser has to log in again. Programs started from the web console, such "
 "as an update, are left to finish."
 msgstr ""
+"Vafrinn þarf að skrá sig inn aftur. Forrit sem voru ræst úr "
+"vefstjórnborðinu, til dæmis uppfærsla, fá að ljúka keyrslu."
 
-#: cui/util.py:190
+#: cui/util.py:246
 msgid "No name found"
-msgstr ""
+msgstr "Ekkert heiti fannst"
 
-#: cui/util.py:191 cui/util.py:200
+#: cui/util.py:247 cui/util.py:256
 msgid "No version detectable"
-msgstr ""
+msgstr "Ekki hægt að greina útgáfu"
 
 #: cui/web/server.py:103
 msgid "grommunio console"
-msgstr ""
+msgstr "grommunio-stjórnborð"
 
 #: cui/web/server.py:104 cui/web/server.py:105
 msgid "Log in"
-msgstr ""
+msgstr "Skrá inn"
 
 #: cui/web/server.py:106
 msgid "Log in with the password of the system user root."
-msgstr ""
+msgstr "Skráðu þig inn með lykilorði kerfisnotandans root."
 
 #: cui/web/server.py:107
 msgid "Password of root"
-msgstr ""
+msgstr "Lykilorð notandans root"
 
 #: cui/web/server.py:109
 msgid ""
@@ -1252,6 +1297,10 @@ msgid ""
 "password\" on the start page or under Tools, Web console; or run \"grommunio-"
 "cui --web-otp\" as root."
 msgstr ""
+"Kerfisnotandinn root er ekki enn með lykilorð, svo vefstjórnborðið biður um "
+"einnota lykilorð. Á stjórnborði þessa netþjóns skaltu velja „Sýna einnota "
+"lykilorð“ á upphafssíðunni eða undir Verkfæri, Vefstjórnborð; eða keyra "
+"„grommunio-cui --web-otp“ sem root."
 
 #: cui/web/server.py:115
 msgid ""
@@ -1259,88 +1308,74 @@ msgid ""
 "shows its fingerprint under Tools, Web console. Compare it with the one your "
 "browser shows before you log in."
 msgstr ""
+"Ef vafrinn þinn varaði við skilríkjunum: stjórnborð þessa netþjóns sýnir "
+"fingrafar þeirra undir Verkfæri, Vefstjórnborð. Berðu það saman við "
+"fingrafarið sem vafrinn þinn sýnir áður en þú skráir þig inn."
 
 #: cui/web/server.py:119
 msgid "The connection was lost. Connecting again ..."
-msgstr ""
+msgstr "Tengingin rofnaði. Tengist aftur…"
 
 #: cui/web/server.py:120
 msgid "If this persists, load the page again."
-msgstr ""
+msgstr "Ef þetta heldur áfram skaltu hlaða síðunni aftur."
 
 #: cui/web/server.py:121
 msgid "Load again"
-msgstr ""
+msgstr "Hlaða aftur"
 
 #: cui/web/server.py:122
 msgid "The console has been closed."
-msgstr ""
+msgstr "Stjórnborðinu hefur verið lokað."
 
 #: cui/web/server.py:123
 msgid "Start again"
-msgstr ""
+msgstr "Byrja aftur"
 
 #: cui/web/server.py:124
 msgid "The console has been opened in another window."
-msgstr ""
+msgstr "Stjórnborðið hefur verið opnað í öðrum glugga."
 
 #: cui/web/server.py:125
 msgid "Use it here"
-msgstr ""
+msgstr "Nota hér"
 
 #: cui/web/server.py:126
 msgid ""
 "A console started by an earlier version is still running a command. Finish "
 "it on the console of the server, or wait until it is done, then try again."
 msgstr ""
+"Stjórnborð sem eldri útgáfa ræsti er enn að keyra skipun. Ljúktu henni á "
+"stjórnborði netþjónsins eða bíddu þar til henni er lokið og reyndu svo aftur."
 
 #: cui/web/server.py:129
 msgid "The server cannot be reached."
-msgstr ""
+msgstr "Ekki næst samband við netþjóninn."
 
 #: cui/web/server.py:130
 msgid "Try again"
-msgstr ""
+msgstr "Reyna aftur"
 
 #: cui/web/server.py:131
 msgid "The password is not correct."
-msgstr ""
+msgstr "Lykilorðið er ekki rétt."
 
 #: cui/web/server.py:132
 msgid ""
 "The one-time password is not correct, has been used, or is older than 15 "
 "minutes."
 msgstr ""
+"Einnota lykilorðið er ekki rétt, hefur þegar verið notað eða er eldra en 15 "
+"mínútur."
 
 #: cui/web/server.py:134
 #, python-format
 msgid "Too many failed attempts. Try again in %d seconds."
-msgstr ""
+msgstr "Of margar misheppnaðar tilraunir. Reyndu aftur eftir %d sek."
 
 #: cui/web/server.py:135
 msgid ""
 "Logging in is not possible: python3-pamela is not installed on this server."
 msgstr ""
-
-#~ msgid ""
-#~ "Opens a dialog for selecting the console keyboard layout via localectl."
-#~ msgstr ""
-#~ "Opnar glugga til að velja lyklaborðsuppsetningu skjáhermis með localectl."
-
-#~ msgid "Change hostname"
-#~ msgstr "Breyta vélarheiti"
-
-#~ msgid "Opens a dialog for changing the system hostname via hostnamectl."
-#~ msgstr "Opnar glugga til að breyta vélarheiti kerfisins með hostnamectl."
-
-#~ msgid "Opening keyboard layout selection"
-#~ msgstr "Opna val á lyklaborðsuppsetningu"
-
-#~ msgid "Opening hostname configuration"
-#~ msgstr "Opna stillingar vélarheitis"
-
-#~ msgid "Hostname: "
-#~ msgstr "Vélarheiti: "
-
-#~ msgid "Configure hostname"
-#~ msgstr "Stilla vélarheiti"
+"Innskráning er ekki möguleg: python3-pamela er ekki uppsett á þessum "
+"netþjóni."

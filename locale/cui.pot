@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grommunio-cui 2.0\n"
 "Report-Msgid-Bugs-To: dev@grommunio.com\n"
-"POT-Creation-Date: 2026-12-10 16:16+0100\n"
+"POT-Creation-Date: 2026-12-17 15:03+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -156,7 +156,7 @@ msgstr ""
 msgid "not set"
 msgstr ""
 
-#: cui/status.py:100 cui/ui/pages/net.py:31 cui/ui/pages/net.py:34
+#: cui/status.py:100 cui/ui/pages/net.py:36 cui/ui/pages/net.py:39
 msgid "Network"
 msgstr ""
 
@@ -226,120 +226,120 @@ msgstr ""
 msgid "The terminal is too small."
 msgstr ""
 
-#: cui/ui/app.py:546
+#: cui/ui/app.py:547
 msgid "locked"
 msgstr ""
 
-#: cui/ui/app.py:548
+#: cui/ui/app.py:549
 msgid "read-only"
 msgstr ""
 
-#: cui/ui/app.py:582 cui/ui/dialogs.py:224
+#: cui/ui/app.py:583 cui/ui/dialogs.py:224
 msgid "Select"
 msgstr ""
 
-#: cui/ui/app.py:583
+#: cui/ui/app.py:584
 msgid "Open"
 msgstr ""
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:87
+#: cui/ui/app.py:587 cui/ui/dialogs.py:87
 msgid "Next"
 msgstr ""
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:36
+#: cui/ui/app.py:587 cui/ui/dialogs.py:36
 msgid "Confirm"
 msgstr ""
 
-#: cui/ui/app.py:587
+#: cui/ui/app.py:588
 msgid "Back"
 msgstr ""
 
-#: cui/ui/app.py:589 cui/ui/app.py:626 cui/ui/dialogs.py:160
+#: cui/ui/app.py:590 cui/ui/app.py:627 cui/ui/dialogs.py:160
 #: cui/ui/dialogs.py:166 cui/ui/pages/web.py:166
 msgid "Login"
 msgstr ""
 
-#: cui/ui/app.py:592
+#: cui/ui/app.py:593
 msgid "Keyboard"
 msgstr ""
 
-#: cui/ui/app.py:594
+#: cui/ui/app.py:595
 msgid "Color"
 msgstr ""
 
-#: cui/ui/app.py:596 cui/ui/pages/tools.py:62
+#: cui/ui/app.py:597 cui/ui/pages/tools.py:62
 msgid "Exit"
 msgstr ""
 
-#: cui/ui/app.py:598 cui/ui/pages/web.py:245 cui/web/server.py:118
+#: cui/ui/app.py:599 cui/ui/pages/web.py:245 cui/web/server.py:118
 msgid "Log out"
 msgstr ""
 
-#: cui/ui/app.py:622
+#: cui/ui/app.py:623
 msgid "This page needs root privileges. Start grommunio-cui as root."
 msgstr ""
 
-#: cui/ui/app.py:625
+#: cui/ui/app.py:626
 msgid "Log in to view and change these settings."
 msgstr ""
 
-#: cui/ui/app.py:630
+#: cui/ui/app.py:631
 msgid "This page could not be displayed."
 msgstr ""
 
-#: cui/ui/app.py:784
+#: cui/ui/app.py:785
 msgid "Unexpected error"
 msgstr ""
 
-#: cui/ui/app.py:858
+#: cui/ui/app.py:859
 msgid "Logged out."
 msgstr ""
 
-#: cui/ui/app.py:877 cui/ui/app.py:887
+#: cui/ui/app.py:878 cui/ui/app.py:888
 msgid "Keyboard configuration"
 msgstr ""
 
-#: cui/ui/app.py:878
+#: cui/ui/app.py:879
 msgid "Could not enumerate keymaps (is localectl installed?)."
 msgstr ""
 
-#: cui/ui/app.py:888
+#: cui/ui/app.py:889
 msgid "Failed to set the keyboard layout."
 msgstr ""
 
-#: cui/ui/app.py:890
+#: cui/ui/app.py:891
 #, python-format
 msgid "Keyboard layout set to %s."
 msgstr ""
 
-#: cui/ui/app.py:894
+#: cui/ui/app.py:895
 msgid "Setting keyboard layout"
 msgstr ""
 
-#: cui/ui/app.py:898
+#: cui/ui/app.py:899
 msgid "Select keyboard layout"
 msgstr ""
 
-#: cui/ui/app.py:905 cui/ui/pages/region.py:79
+#: cui/ui/app.py:906 cui/ui/pages/region.py:79
 msgid "Language configuration"
 msgstr ""
 
-#: cui/ui/app.py:906
+#: cui/ui/app.py:907
 msgid "Failed to set the system language."
 msgstr ""
 
-#: cui/ui/app.py:912
+#: cui/ui/app.py:913
 #, python-format
 msgid "System language set to %s."
 msgstr ""
 
-#: cui/ui/app.py:914
+#: cui/ui/app.py:915
 msgid "Setting system language"
 msgstr ""
 
 #: cui/ui/dialogs.py:36 cui/ui/dialogs.py:70 cui/ui/dialogs.py:86
 #: cui/ui/dialogs.py:87 cui/ui/dialogs.py:161 cui/ui/dialogs.py:225
-#: cui/ui/pages/net.py:194 cui/ui/pages/net.py:284 cui/ui/pages/net.py:307
+#: cui/ui/pages/net.py:202 cui/ui/pages/net.py:292 cui/ui/pages/net.py:315
 msgid "Cancel"
 msgstr ""
 
@@ -410,7 +410,7 @@ msgstr ""
 msgid "No hostname has been set yet. The current name is temporary."
 msgstr ""
 
-#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:193 cui/ui/pages/net.py:306
+#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:201 cui/ui/pages/net.py:314
 #: cui/ui/pages/region.py:68 cui/ui/pages/software.py:57
 msgid "Save"
 msgstr ""
@@ -478,183 +478,184 @@ msgstr ""
 msgid "No messages."
 msgstr ""
 
-#: cui/ui/pages/net.py:36 cui/ui/pages/net.py:132
+#: cui/ui/pages/net.py:41 cui/ui/pages/net.py:140
 msgid "Create bond device"
 msgstr ""
 
-#: cui/ui/pages/net.py:43
+#: cui/ui/pages/net.py:48
 msgid ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
 msgstr ""
 
-#: cui/ui/pages/net.py:46
+#: cui/ui/pages/net.py:51
 msgid "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
 msgstr ""
 
-#: cui/ui/pages/net.py:48
+#: cui/ui/pages/net.py:53
 msgid "Interfaces, addresses, routes and name servers."
 msgstr ""
 
-#: cui/ui/pages/net.py:96
+#: cui/ui/pages/net.py:101 cui/ui/pages/net.py:118
 msgid "static"
 msgstr ""
 
-#: cui/ui/pages/net.py:117
-msgid "Interface"
-msgstr ""
-
-#: cui/ui/pages/net.py:117
-msgid "Type"
-msgstr ""
-
-#: cui/ui/pages/net.py:118 cui/ui/pages/web.py:72 cui/ui/pages/web.py:90
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:126 cui/ui/pages/web.py:72
+#: cui/ui/pages/web.py:90
 msgid "State"
 msgstr ""
 
-#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:158
-msgid "Addresses"
-msgstr ""
-
-#: cui/ui/pages/net.py:119 cui/ui/pages/net.py:295
-msgid "Mode"
-msgstr ""
-
-#: cui/ui/pages/net.py:121
-msgid "No network interfaces found."
-msgstr ""
-
-#: cui/ui/pages/net.py:124
-msgid "no IPv4"
-msgstr ""
-
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "up"
 msgstr ""
 
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "down"
 msgstr ""
 
-#: cui/ui/pages/net.py:136
+#: cui/ui/pages/net.py:112 cui/ui/pages/net.py:114 cui/ui/pages/net.py:125
+msgid "Interface"
+msgstr ""
+
+#: cui/ui/pages/net.py:116 cui/ui/pages/net.py:125
+msgid "Type"
+msgstr ""
+
+#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:127 cui/ui/pages/net.py:303
+msgid "Mode"
+msgstr ""
+
+#: cui/ui/pages/net.py:126 cui/ui/pages/net.py:166
+msgid "Addresses"
+msgstr ""
+
+#: cui/ui/pages/net.py:129
+msgid "No network interfaces found."
+msgstr ""
+
+#: cui/ui/pages/net.py:132
+msgid "no IPv4"
+msgstr ""
+
+#: cui/ui/pages/net.py:144
 msgid "Interfaces"
 msgstr ""
 
-#: cui/ui/pages/net.py:138
+#: cui/ui/pages/net.py:146
 msgid "Default gateway"
 msgstr ""
 
-#: cui/ui/pages/net.py:140 cui/ui/pages/net.py:166
+#: cui/ui/pages/net.py:148 cui/ui/pages/net.py:174
 msgid "DNS servers"
 msgstr ""
 
-#: cui/ui/pages/net.py:142
+#: cui/ui/pages/net.py:150
 msgid "Backend"
 msgstr ""
 
-#: cui/ui/pages/net.py:143
+#: cui/ui/pages/net.py:151
 msgid "Routes and name servers"
 msgstr ""
 
-#: cui/ui/pages/net.py:159
+#: cui/ui/pages/net.py:167 cui/ui/pages/net.py:222
 msgid "Gateway IPv4"
 msgstr ""
 
-#: cui/ui/pages/net.py:160
+#: cui/ui/pages/net.py:168 cui/ui/pages/net.py:223
 msgid "Gateway IPv6"
 msgstr ""
 
-#: cui/ui/pages/net.py:162
+#: cui/ui/pages/net.py:170
 msgid "Static routes"
 msgstr ""
 
-#: cui/ui/pages/net.py:175
+#: cui/ui/pages/net.py:183
 msgid "Device"
 msgstr ""
 
-#: cui/ui/pages/net.py:187
+#: cui/ui/pages/net.py:195
 #, python-format
 msgid "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
 msgstr ""
 
-#: cui/ui/pages/net.py:190
+#: cui/ui/pages/net.py:198
 msgid "(none)"
 msgstr ""
 
-#: cui/ui/pages/net.py:210
+#: cui/ui/pages/net.py:218
 #, python-format
 msgid "Invalid address '%(addr)s': %(err)s"
 msgstr ""
 
-#: cui/ui/pages/net.py:219
+#: cui/ui/pages/net.py:227
 #, python-format
 msgid "Invalid %(label)s '%(gw)s': %(err)s"
 msgstr ""
 
-#: cui/ui/pages/net.py:227
+#: cui/ui/pages/net.py:235
 #, python-format
 msgid "Invalid route '%(line)s': %(err)s"
 msgstr ""
 
-#: cui/ui/pages/net.py:237
+#: cui/ui/pages/net.py:245
 #, python-format
 msgid "Invalid DNS server '%(d)s': %(err)s"
 msgstr ""
 
-#: cui/ui/pages/net.py:266
+#: cui/ui/pages/net.py:274
 msgid "Network configuration"
 msgstr ""
 
-#: cui/ui/pages/net.py:267
+#: cui/ui/pages/net.py:275
 msgid "Failed to write the interface configuration."
 msgstr ""
 
-#: cui/ui/pages/net.py:269
+#: cui/ui/pages/net.py:277
 #, python-format
 msgid "Interface %(iface)s saved."
 msgstr ""
 
-#: cui/ui/pages/net.py:272 cui/ui/pages/net.py:347
+#: cui/ui/pages/net.py:280 cui/ui/pages/net.py:355
 msgid "Applying network configuration"
 msgstr ""
 
-#: cui/ui/pages/net.py:282
+#: cui/ui/pages/net.py:290
 msgid "No physical interfaces available for bonding."
 msgstr ""
 
-#: cui/ui/pages/net.py:290
+#: cui/ui/pages/net.py:298
 msgid "Bond name"
 msgstr ""
 
-#: cui/ui/pages/net.py:291
+#: cui/ui/pages/net.py:299
 msgid "MIIMON (ms)"
 msgstr ""
 
-#: cui/ui/pages/net.py:299
+#: cui/ui/pages/net.py:307
 msgid "Members"
 msgstr ""
 
-#: cui/ui/pages/net.py:317
+#: cui/ui/pages/net.py:325
 msgid "Bond name must look like 'bond0', 'bond1', ..."
 msgstr ""
 
-#: cui/ui/pages/net.py:325
+#: cui/ui/pages/net.py:333
 msgid "MIIMON must be a positive integer (milliseconds)."
 msgstr ""
 
-#: cui/ui/pages/net.py:331 cui/ui/pages/net.py:340
+#: cui/ui/pages/net.py:339 cui/ui/pages/net.py:348
 msgid "Bond creation"
 msgstr ""
 
-#: cui/ui/pages/net.py:332
+#: cui/ui/pages/net.py:340
 msgid "Select at least one physical member."
 msgstr ""
 
-#: cui/ui/pages/net.py:341
+#: cui/ui/pages/net.py:349
 msgid "Failed to create the bond device."
 msgstr ""
 
-#: cui/ui/pages/net.py:343
+#: cui/ui/pages/net.py:351
 #, python-format
 msgid "Bond %(name)s created with %(count)d members."
 msgstr ""
@@ -780,6 +781,10 @@ msgstr ""
 
 #: cui/ui/pages/overview.py:215
 msgid "Last login"
+msgstr ""
+
+#: cui/ui/pages/overview.py:215
+msgid "Unknown"
 msgstr ""
 
 #: cui/ui/pages/overview.py:228
@@ -1215,11 +1220,11 @@ msgid ""
 "as an update, are left to finish."
 msgstr ""
 
-#: cui/util.py:190
+#: cui/util.py:246
 msgid "No name found"
 msgstr ""
 
-#: cui/util.py:191 cui/util.py:200
+#: cui/util.py:247 cui/util.py:256
 msgid "No version detectable"
 msgstr ""
 

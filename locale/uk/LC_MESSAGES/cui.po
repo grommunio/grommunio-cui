@@ -1,15 +1,13 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# Ukrainian translation of grommunio-cui.
+# Copyright (C) 2026 grommunio GmbH
+# This file is distributed under the same license as the grommunio-cui package.
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: grommunio-cui 2.0\n"
 "Report-Msgid-Bugs-To: dev@grommunio.com\n"
-"POT-Creation-Date: 2026-12-10 16:16+0100\n"
-"PO-Revision-Date: 2025-08-08 10:02+0000\n"
-"Last-Translator: Максим Горпиніч <gorpinicmaksim5@gmail.com>\n"
+"POT-Creation-Date: 2026-12-17 15:03+0100\n"
+"PO-Revision-Date: 2026-12-17 15:09+0100\n"
+"Last-Translator: grommunio <dev@grommunio.com>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/grommunio/"
 "grommunio-cui/uk/>\n"
 "Language: uk\n"
@@ -21,102 +19,104 @@ msgstr ""
 "X-Generator: Weblate 5.13-dev\n"
 
 #: cui/__init__.py:20
-#, fuzzy, python-format
+#, python-format
 msgid "Usage: %s [OPTIONS]"
-msgstr "Використання: {%s} [ОПЦІЇ]"
+msgstr "Використання: %s [ПАРАМЕТРИ]"
 
 #: cui/__init__.py:21
 msgid "\tOPTIONS:"
-msgstr "\tВАРІАНТИ:"
+msgstr "\tПАРАМЕТРИ:"
 
 #: cui/__init__.py:22
 msgid "\t\t--help: Show this message."
-msgstr "\t\t--Довідка: Показати це повідомлення."
+msgstr "\t\t--help: Показати цю довідку."
 
 #: cui/__init__.py:23
 msgid "\t\t-v/--debug: Verbose/Debugging mode."
-msgstr "\t\t-v/--налагодження: Докладний/налагоджувальний режим."
+msgstr "\t\t-v/--debug: Докладний режим/режим налагодження."
 
 #: cui/__init__.py:25
 #, python-format
 msgid "\t\t--web: Run the web console (port %d)."
-msgstr ""
+msgstr "\t\t--web: Запустити веб-консоль (порт %d)."
 
 #: cui/__init__.py:26
 msgid "\t\t--web-otp: Make a one-time password for the web console."
-msgstr ""
+msgstr "\t\t--web-otp: Створити одноразовий пароль для веб-консолі."
 
 #: cui/__init__.py:44
 msgid "Only root can see the one-time password."
-msgstr ""
+msgstr "Одноразовий пароль може бачити лише root."
 
 #: cui/__init__.py:48
 msgid "The web console is not running."
-msgstr ""
+msgstr "Веб-консоль не запущено."
 
 #: cui/__init__.py:51 cui/ui/pages/web.py:150
 msgid "The web console asks for the password of root."
-msgstr ""
+msgstr "Веб-консоль запитує пароль root."
 
 #: cui/__init__.py:55 cui/ui/pages/overview.py:112 cui/ui/pages/web.py:222
 msgid "No one-time password could be made."
-msgstr ""
+msgstr "Не вдалося створити одноразовий пароль."
 
 #: cui/__init__.py:57
 #, python-format
 msgid ""
 "One-time password for the web console: %(otp)s (works once, for 15 minutes)"
 msgstr ""
+"Одноразовий пароль для веб-консолі: %(otp)s (діє один раз, протягом 15 "
+"хвилин)"
 
 #: cui/repo.py:116
 msgid ""
 "Software repository selection has not been updated. Something went wrong "
 "while importing key file."
 msgstr ""
-"Вибір репозиторію програмного забезпечення не оновлено. Під час імпорту "
-"ключового файлу сталася помилка."
+"Вибір репозиторію не збережено. Під час імпорту файлу ключа сталася помилка."
 
 #: cui/repo.py:119
 msgid ""
 "The \"requests\" Python package is required to download the repository key "
 "but is not installed."
 msgstr ""
-"Для завантаження ключа репозиторію потрібен пакет Python \"requests\", але "
+"Для завантаження ключа репозиторію потрібен пакет Python «requests», але "
 "його не встановлено."
 
 #: cui/repo.py:128
 #, python-format
 msgid "The grommunio repository is already set up in %s. Change it there."
-msgstr ""
+msgstr "Репозиторій grommunio вже налаштовано в %s. Змініть його там."
 
 #: cui/repo.py:132
 msgid "download.grommunio.com cannot be reached."
-msgstr ""
+msgstr "Сервер download.grommunio.com недоступний."
 
 #: cui/repo.py:134
 #, python-format
 msgid ""
 "grommunio publishes no packages for this version of the operating system "
 "(%s)."
-msgstr ""
+msgstr "Для цієї версії операційної системи (%s) пакетів grommunio немає."
 
 #: cui/repo.py:137
 msgid ""
 "Please check the credentials for \"supported\"-version or use \"community\"-"
 "version."
 msgstr ""
-"Будь ласка, перевірте облікові дані для версії \"supported\" або "
-"скористайтеся версією \"community\"."
+"Перевірте облікові дані для версії «supported» або скористайтеся версією "
+"«community»."
 
 #: cui/repo.py:140
 #, python-format
 msgid "download.grommunio.com answered with HTTP status %d; try again later."
 msgstr ""
+"Сервер download.grommunio.com відповів кодом HTTP %d; спробуйте пізніше."
 
 #: cui/repo.py:165 cui/repo.py:194
 #, python-format
 msgid "Failed to write repo file %(path)s: %(err)s"
-msgstr ""
+msgstr "Не вдалося записати файл репозиторію %(path)s: %(err)s"
 
 #: cui/repo.py:168
 msgid "The repo file has not been changed."
@@ -126,54 +126,53 @@ msgstr "Файл репозиторію не змінено."
 msgid ""
 "Fetching GPG-KEY file and refreshing repositories. This may take a while ..."
 msgstr ""
-"Отримання файлу GPG-KEY та оновлення репозиторіїв. Це може зайняти деякий "
-"час..."
+"Отримання ключа GPG та оновлення репозиторіїв. Це може тривати деякий час…"
 
 #: cui/repo.py:176
 #, python-format
 msgid "Could not download the grommunio GPG key from %s."
-msgstr ""
+msgstr "Не вдалося завантажити ключ GPG grommunio з адреси %s."
 
 #: cui/repo.py:184
 #, python-format
 msgid "Failed to write key file %(path)s: %(err)s"
-msgstr ""
+msgstr "Не вдалося записати файл ключа %(path)s: %(err)s"
 
 #: cui/repo.py:202
 #, python-format
 msgid ""
 "The repository has been set up, but the package lists could not be refreshed "
 "(%s)."
-msgstr ""
+msgstr "Репозиторій налаштовано, але оновити списки пакетів не вдалося (%s)."
 
 #: cui/repo.py:204
 msgid "Software repository selection has been updated."
-msgstr "Вибір репозиторію програмного забезпечення оновлено."
+msgstr "Вибір репозиторію збережено."
 
 #: cui/status.py:92 cui/status.py:95 cui/status.py:97
 #: cui/ui/pages/passwords.py:79
 msgid "System password"
-msgstr ""
+msgstr "Системний пароль"
 
 #: cui/status.py:92 cui/ui/pages/passwords.py:86
 msgid "set"
-msgstr ""
+msgstr "задано"
 
 #: cui/status.py:95 cui/ui/pages/passwords.py:87
 msgid "disabled"
-msgstr ""
+msgstr "вимкнено"
 
 #: cui/status.py:97 cui/ui/pages/passwords.py:88
 msgid "not set"
-msgstr ""
+msgstr "не задано"
 
-#: cui/status.py:100 cui/ui/pages/net.py:31 cui/ui/pages/net.py:34
+#: cui/status.py:100 cui/ui/pages/net.py:36 cui/ui/pages/net.py:39
 msgid "Network"
-msgstr ""
+msgstr "Мережа"
 
 #: cui/status.py:101 cui/ui/pages/overview.py:166
 msgid "no address"
-msgstr ""
+msgstr "немає адреси"
 
 #: cui/status.py:105 cui/ui/pages/hostname.py:38 cui/ui/pages/hostname.py:54
 #: cui/ui/pages/hostname.py:79
@@ -183,175 +182,177 @@ msgstr "Ім'я хоста"
 #: cui/status.py:106
 #, python-format
 msgid "%s is not recommended"
-msgstr ""
+msgstr "%s — не рекомендовано"
 
 #: cui/status.py:109 cui/ui/pages/region.py:57
 msgid "Time synchronization"
-msgstr ""
+msgstr "Синхронізація часу"
 
 #: cui/status.py:110 cui/ui/pages/region.py:58
 msgid "synchronized"
-msgstr ""
+msgstr "синхронізовано"
 
 #: cui/status.py:110 cui/ui/pages/region.py:59
 msgid "not synchronized"
-msgstr ""
+msgstr "не синхронізовано"
 
 #: cui/status.py:113
 msgid "grommunio setup"
-msgstr ""
+msgstr "Налаштування grommunio"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "completed"
-msgstr ""
+msgstr "виконано"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "not run yet"
-msgstr ""
+msgstr "ще не запущено"
 
 #: cui/status.py:117
 msgid "Web server"
-msgstr ""
+msgstr "Веб-сервер"
 
 #: cui/status.py:118
 msgid "running"
-msgstr ""
+msgstr "працює"
 
 #: cui/status.py:118
 msgid "not running"
-msgstr ""
+msgstr "не працює"
 
 #: cui/status.py:121
 msgid "Administration tools"
-msgstr ""
+msgstr "Засоби адміністрування"
 
 #: cui/status.py:122
 msgid "installed"
-msgstr ""
+msgstr "встановлено"
 
 #: cui/status.py:122
 msgid "not installed"
-msgstr ""
+msgstr "не встановлено"
 
 #: cui/ui/app.py:110
 msgid "The terminal is too small."
-msgstr ""
+msgstr "Вікно термінала замале."
 
-#: cui/ui/app.py:546
+#: cui/ui/app.py:547
 msgid "locked"
-msgstr ""
+msgstr "заблоковано"
 
-#: cui/ui/app.py:548
+#: cui/ui/app.py:549
 msgid "read-only"
-msgstr ""
+msgstr "лише читання"
 
-#: cui/ui/app.py:582 cui/ui/dialogs.py:224
+#: cui/ui/app.py:583 cui/ui/dialogs.py:224
 msgid "Select"
-msgstr ""
+msgstr "Вибрати"
 
-#: cui/ui/app.py:583
+#: cui/ui/app.py:584
 msgid "Open"
-msgstr ""
+msgstr "Відкрити"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:87
+#: cui/ui/app.py:587 cui/ui/dialogs.py:87
 msgid "Next"
-msgstr ""
+msgstr "Далі"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:36
+#: cui/ui/app.py:587 cui/ui/dialogs.py:36
 msgid "Confirm"
-msgstr ""
+msgstr "Підтвердити"
 
-#: cui/ui/app.py:587
+#: cui/ui/app.py:588
 msgid "Back"
-msgstr ""
+msgstr "Назад"
 
-#: cui/ui/app.py:589 cui/ui/app.py:626 cui/ui/dialogs.py:160
+#: cui/ui/app.py:590 cui/ui/app.py:627 cui/ui/dialogs.py:160
 #: cui/ui/dialogs.py:166 cui/ui/pages/web.py:166
 msgid "Login"
 msgstr "Вхід"
 
-#: cui/ui/app.py:592
+#: cui/ui/app.py:593
 msgid "Keyboard"
 msgstr "Клавіатура"
 
-#: cui/ui/app.py:594
+#: cui/ui/app.py:595
 msgid "Color"
 msgstr "Колір"
 
-#: cui/ui/app.py:596 cui/ui/pages/tools.py:62
+#: cui/ui/app.py:597 cui/ui/pages/tools.py:62
 msgid "Exit"
 msgstr "Вихід"
 
-#: cui/ui/app.py:598 cui/ui/pages/web.py:245 cui/web/server.py:118
+#: cui/ui/app.py:599 cui/ui/pages/web.py:245 cui/web/server.py:118
 msgid "Log out"
-msgstr ""
+msgstr "Вийти"
 
-#: cui/ui/app.py:622
+#: cui/ui/app.py:623
 msgid "This page needs root privileges. Start grommunio-cui as root."
 msgstr ""
+"Для цієї сторінки потрібні права root. Запустіть grommunio-cui від імені "
+"root."
 
-#: cui/ui/app.py:625
+#: cui/ui/app.py:626
 msgid "Log in to view and change these settings."
-msgstr ""
+msgstr "Увійдіть, щоб переглядати та змінювати ці налаштування."
 
-#: cui/ui/app.py:630
+#: cui/ui/app.py:631
 msgid "This page could not be displayed."
-msgstr ""
+msgstr "Не вдалося показати цю сторінку."
 
-#: cui/ui/app.py:784
+#: cui/ui/app.py:785
 msgid "Unexpected error"
-msgstr ""
+msgstr "Неочікувана помилка"
 
-#: cui/ui/app.py:858
+#: cui/ui/app.py:859
 msgid "Logged out."
-msgstr ""
+msgstr "Ви вийшли із системи."
 
-#: cui/ui/app.py:877 cui/ui/app.py:887
+#: cui/ui/app.py:878 cui/ui/app.py:888
 msgid "Keyboard configuration"
-msgstr "Конфігурація клавіатури"
+msgstr "Налаштування клавіатури"
 
-#: cui/ui/app.py:878
+#: cui/ui/app.py:879
 msgid "Could not enumerate keymaps (is localectl installed?)."
 msgstr ""
 "Не вдалося отримати перелік розкладок клавіатури (чи встановлено localectl?)."
 
-#: cui/ui/app.py:888
+#: cui/ui/app.py:889
 msgid "Failed to set the keyboard layout."
-msgstr ""
+msgstr "Не вдалося встановити розкладку клавіатури."
 
-#: cui/ui/app.py:890
+#: cui/ui/app.py:891
 #, python-format
 msgid "Keyboard layout set to %s."
-msgstr "Розкладку клавіатури встановлено: %s."
+msgstr "Встановлено розкладку клавіатури %s."
 
-#: cui/ui/app.py:894
+#: cui/ui/app.py:895
 msgid "Setting keyboard layout"
-msgstr ""
+msgstr "Встановлення розкладки клавіатури"
 
-#: cui/ui/app.py:898
+#: cui/ui/app.py:899
 msgid "Select keyboard layout"
-msgstr "Виберіть розкладку клавіатури"
+msgstr "Вибір розкладки клавіатури"
 
-#: cui/ui/app.py:905 cui/ui/pages/region.py:79
+#: cui/ui/app.py:906 cui/ui/pages/region.py:79
 msgid "Language configuration"
-msgstr "Конфігурація мови"
+msgstr "Налаштування мови"
 
-#: cui/ui/app.py:906
+#: cui/ui/app.py:907
 msgid "Failed to set the system language."
-msgstr ""
+msgstr "Не вдалося встановити мову системи."
 
-#: cui/ui/app.py:912
+#: cui/ui/app.py:913
 #, python-format
 msgid "System language set to %s."
-msgstr ""
+msgstr "Встановлено мову системи %s."
 
-#: cui/ui/app.py:914
+#: cui/ui/app.py:915
 msgid "Setting system language"
-msgstr ""
+msgstr "Встановлення мови системи"
 
 #: cui/ui/dialogs.py:36 cui/ui/dialogs.py:70 cui/ui/dialogs.py:86
 #: cui/ui/dialogs.py:87 cui/ui/dialogs.py:161 cui/ui/dialogs.py:225
-#: cui/ui/pages/net.py:194 cui/ui/pages/net.py:284 cui/ui/pages/net.py:307
+#: cui/ui/pages/net.py:202 cui/ui/pages/net.py:292 cui/ui/pages/net.py:315
 msgid "Cancel"
 msgstr "Скасувати"
 
@@ -361,23 +362,23 @@ msgstr "Гаразд"
 
 #: cui/ui/dialogs.py:150
 msgid "User"
-msgstr ""
+msgstr "Користувач"
 
 #: cui/ui/dialogs.py:151 cui/ui/pages/software.py:53
 msgid "Password"
-msgstr ""
+msgstr "Пароль"
 
 #: cui/ui/dialogs.py:155
 msgid "Log in to change settings."
-msgstr ""
+msgstr "Увійдіть, щоб змінювати налаштування."
 
 #: cui/ui/dialogs.py:185
 msgid "Checking credentials"
-msgstr ""
+msgstr "Перевірка облікових даних"
 
 #: cui/ui/dialogs.py:190
 msgid "Logging in is not possible: python3-pamela is not installed."
-msgstr ""
+msgstr "Вхід неможливий: python3-pamela не встановлено."
 
 #: cui/ui/dialogs.py:202
 msgid "Incorrect credentials. Access denied!"
@@ -385,7 +386,7 @@ msgstr "Неправильні облікові дані. Доступ забо�
 
 #: cui/ui/dialogs.py:225 cui/ui/dialogs.py:296
 msgid "Filter"
-msgstr ""
+msgstr "Фільтр"
 
 #: cui/ui/dialogs.py:225
 msgid "Apply"
@@ -393,7 +394,7 @@ msgstr "Застосувати"
 
 #: cui/ui/dialogs.py:294
 msgid "No matches"
-msgstr ""
+msgstr "Нічого не знайдено"
 
 #: cui/ui/pages/hostname.py:20
 msgid "The hostname must not be empty."
@@ -401,18 +402,18 @@ msgstr "Ім'я хоста не може бути порожнім."
 
 #: cui/ui/pages/hostname.py:22
 msgid "The hostname must not exceed 253 characters."
-msgstr "Ім'я хоста не може перевищувати 253 символи."
+msgstr "Ім'я хоста не може бути довшим за 253 символи."
 
 #: cui/ui/pages/hostname.py:25
 msgid "Each hostname label must be 1 to 63 characters long."
-msgstr "Кожна мітка імені хоста повинна містити від 1 до 63 символів."
+msgstr "Кожна частина імені хоста повинна мати від 1 до 63 символів."
 
 #: cui/ui/pages/hostname.py:27
 msgid ""
 "Hostname labels may only contain letters, digits and hyphens, and must not "
 "start or end with a hyphen."
 msgstr ""
-"Мітки імені хоста можуть містити лише літери, цифри та дефіси і не повинні "
+"Частини імені хоста можуть містити лише літери, цифри та дефіси й не можуть "
 "починатися або закінчуватися дефісом."
 
 #: cui/ui/pages/hostname.py:41
@@ -422,9 +423,9 @@ msgstr "Введіть ім'я хоста системи. Дозволено л�
 
 #: cui/ui/pages/hostname.py:52
 msgid "No hostname has been set yet. The current name is temporary."
-msgstr ""
+msgstr "Ім'я хоста ще не задано. Поточне ім'я тимчасове."
 
-#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:193 cui/ui/pages/net.py:306
+#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:201 cui/ui/pages/net.py:314
 #: cui/ui/pages/region.py:68 cui/ui/pages/software.py:57
 msgid "Save"
 msgstr "Зберегти"
@@ -435,24 +436,24 @@ msgstr "Не вдалося встановити ім'я хоста."
 
 #: cui/ui/pages/hostname.py:74
 msgid "Hostname set, but /etc/hosts could not be updated."
-msgstr "Ім'я хоста встановлено, але не вдалося оновити /etc/hosts."
+msgstr "Ім'я хоста встановлено, але оновити /etc/hosts не вдалося."
 
 #: cui/ui/pages/hostname.py:81
 #, python-format
 msgid "Hostname set to %s."
-msgstr ""
+msgstr "Встановлено ім'я хоста %s."
 
 #: cui/ui/pages/hostname.py:84
 msgid "Setting hostname"
-msgstr ""
+msgstr "Встановлення імені хоста"
 
 #: cui/ui/pages/__init__.py:22 cui/ui/pages/overview.py:223
 msgid "System"
-msgstr ""
+msgstr "Система"
 
 #: cui/ui/pages/__init__.py:25
 msgid "Tools"
-msgstr ""
+msgstr "Інструменти"
 
 #: cui/ui/pages/logs.py:164
 msgid "Logs"
@@ -460,303 +461,306 @@ msgstr "Журнали"
 
 #: cui/ui/pages/logs.py:167
 msgid "Messages of the grommunio services since the last boot."
-msgstr ""
+msgstr "Повідомлення служб grommunio від останнього завантаження."
 
 #: cui/ui/pages/logs.py:174
 msgid "Service"
-msgstr ""
+msgstr "Служба"
 
 #: cui/ui/pages/logs.py:174
 msgid "Lines"
-msgstr ""
+msgstr "Рядки"
 
 #: cui/ui/pages/logs.py:174
 msgid "Reload"
-msgstr ""
+msgstr "Оновити"
 
 #: cui/ui/pages/logs.py:194
 msgid "The Python module for the systemd journal is not installed."
-msgstr ""
+msgstr "Модуль Python для журналу systemd не встановлено."
 
 #: cui/ui/pages/logs.py:197 cui/ui/pages/software.py:100 cui/ui/pages/web.py:62
 #: cui/ui/pages/web.py:207 cui/ui/pages/web.py:217 cui/ui/pages/web.py:227
 msgid "One moment, please ..."
-msgstr "Одну хвилинку, будь ласка..."
+msgstr "Зачекайте…"
 
 #: cui/ui/pages/logs.py:220
 #, python-format
 msgid "%d lines"
-msgstr ""
+msgstr "Рядків: %d"
 
 #: cui/ui/pages/logs.py:227
 msgid "No messages."
-msgstr ""
+msgstr "Повідомлень немає."
 
-#: cui/ui/pages/net.py:36 cui/ui/pages/net.py:132
+#: cui/ui/pages/net.py:41 cui/ui/pages/net.py:140
 msgid "Create bond device"
-msgstr ""
+msgstr "Створити bond-інтерфейс"
 
-#: cui/ui/pages/net.py:43
+#: cui/ui/pages/net.py:48
 msgid ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
 msgstr ""
+"Створення нового bond-інтерфейсу. Виберіть режим, інтервал MIIMON і "
+"щонайменше один фізичний інтерфейс."
 
-#: cui/ui/pages/net.py:46
+#: cui/ui/pages/net.py:51
 msgid "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
 msgstr ""
+"Одне значення на рядок. Адреси у форматі CIDR; маршрути у вигляді «<мережа> "
+"via <шлюз>»."
 
-#: cui/ui/pages/net.py:48
+#: cui/ui/pages/net.py:53
 msgid "Interfaces, addresses, routes and name servers."
-msgstr ""
+msgstr "Інтерфейси, адреси, маршрути та DNS-сервери."
 
-#: cui/ui/pages/net.py:96
+#: cui/ui/pages/net.py:101 cui/ui/pages/net.py:118
 msgid "static"
-msgstr ""
+msgstr "статичний"
 
-#: cui/ui/pages/net.py:117
-msgid "Interface"
-msgstr ""
-
-#: cui/ui/pages/net.py:117
-msgid "Type"
-msgstr ""
-
-#: cui/ui/pages/net.py:118 cui/ui/pages/web.py:72 cui/ui/pages/web.py:90
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:126 cui/ui/pages/web.py:72
+#: cui/ui/pages/web.py:90
 msgid "State"
-msgstr ""
+msgstr "Стан"
 
-#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:158
-msgid "Addresses"
-msgstr ""
-
-#: cui/ui/pages/net.py:119 cui/ui/pages/net.py:295
-msgid "Mode"
-msgstr ""
-
-#: cui/ui/pages/net.py:121
-msgid "No network interfaces found."
-msgstr ""
-
-#: cui/ui/pages/net.py:124
-msgid "no IPv4"
-msgstr ""
-
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "up"
-msgstr ""
+msgstr "активний"
 
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "down"
-msgstr ""
+msgstr "неактивний"
 
-#: cui/ui/pages/net.py:136
+#: cui/ui/pages/net.py:112 cui/ui/pages/net.py:114 cui/ui/pages/net.py:125
+msgid "Interface"
+msgstr "Інтерфейс"
+
+#: cui/ui/pages/net.py:116 cui/ui/pages/net.py:125
+msgid "Type"
+msgstr "Тип"
+
+#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:127 cui/ui/pages/net.py:303
+msgid "Mode"
+msgstr "Режим"
+
+#: cui/ui/pages/net.py:126 cui/ui/pages/net.py:166
+msgid "Addresses"
+msgstr "Адреси"
+
+#: cui/ui/pages/net.py:129
+msgid "No network interfaces found."
+msgstr "Мережевих інтерфейсів не знайдено."
+
+#: cui/ui/pages/net.py:132
+msgid "no IPv4"
+msgstr "немає IPv4"
+
+#: cui/ui/pages/net.py:144
 msgid "Interfaces"
-msgstr ""
+msgstr "Інтерфейси"
 
-#: cui/ui/pages/net.py:138
+#: cui/ui/pages/net.py:146
 msgid "Default gateway"
-msgstr ""
+msgstr "Типовий шлюз"
 
-#: cui/ui/pages/net.py:140 cui/ui/pages/net.py:166
+#: cui/ui/pages/net.py:148 cui/ui/pages/net.py:174
 msgid "DNS servers"
-msgstr ""
+msgstr "DNS-сервери"
 
-#: cui/ui/pages/net.py:142
+#: cui/ui/pages/net.py:150
 msgid "Backend"
-msgstr ""
+msgstr "Бекенд"
 
-#: cui/ui/pages/net.py:143
+#: cui/ui/pages/net.py:151
 msgid "Routes and name servers"
-msgstr ""
+msgstr "Маршрути та DNS-сервери"
 
-#: cui/ui/pages/net.py:159
+#: cui/ui/pages/net.py:167 cui/ui/pages/net.py:222
 msgid "Gateway IPv4"
-msgstr ""
+msgstr "Шлюз IPv4"
 
-#: cui/ui/pages/net.py:160
+#: cui/ui/pages/net.py:168 cui/ui/pages/net.py:223
 msgid "Gateway IPv6"
-msgstr ""
+msgstr "Шлюз IPv6"
 
-#: cui/ui/pages/net.py:162
+#: cui/ui/pages/net.py:170
 msgid "Static routes"
-msgstr ""
+msgstr "Статичні маршрути"
 
-#: cui/ui/pages/net.py:175
+#: cui/ui/pages/net.py:183
 msgid "Device"
-msgstr ""
+msgstr "Пристрій"
 
-#: cui/ui/pages/net.py:187
+#: cui/ui/pages/net.py:195
 #, python-format
 msgid "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
-msgstr ""
+msgstr "Режим bond: %(mode)s   MIIMON: %(miimon)d мс   Учасники: %(members)s"
 
-#: cui/ui/pages/net.py:190
+#: cui/ui/pages/net.py:198
 msgid "(none)"
-msgstr ""
+msgstr "(немає)"
 
-#: cui/ui/pages/net.py:210
+#: cui/ui/pages/net.py:218
 #, python-format
 msgid "Invalid address '%(addr)s': %(err)s"
-msgstr ""
-
-#: cui/ui/pages/net.py:219
-#, python-format
-msgid "Invalid %(label)s '%(gw)s': %(err)s"
-msgstr ""
+msgstr "Недійсна адреса «%(addr)s»: %(err)s"
 
 #: cui/ui/pages/net.py:227
 #, python-format
-msgid "Invalid route '%(line)s': %(err)s"
-msgstr ""
+msgid "Invalid %(label)s '%(gw)s': %(err)s"
+msgstr "%(label)s: недійсне значення «%(gw)s»: %(err)s"
 
-#: cui/ui/pages/net.py:237
+#: cui/ui/pages/net.py:235
+#, python-format
+msgid "Invalid route '%(line)s': %(err)s"
+msgstr "Недійсний маршрут «%(line)s»: %(err)s"
+
+#: cui/ui/pages/net.py:245
 #, python-format
 msgid "Invalid DNS server '%(d)s': %(err)s"
-msgstr ""
+msgstr "Недійсний DNS-сервер «%(d)s»: %(err)s"
 
-#: cui/ui/pages/net.py:266
-#, fuzzy
+#: cui/ui/pages/net.py:274
 msgid "Network configuration"
-msgstr "Конфігурація мережевого інтерфейсу"
+msgstr "Налаштування мережі"
 
-#: cui/ui/pages/net.py:267
-#, fuzzy
+#: cui/ui/pages/net.py:275
 msgid "Failed to write the interface configuration."
-msgstr "Конфігурація мережевого інтерфейсу"
+msgstr "Не вдалося записати конфігурацію інтерфейсу."
 
-#: cui/ui/pages/net.py:269
+#: cui/ui/pages/net.py:277
 #, python-format
 msgid "Interface %(iface)s saved."
-msgstr ""
+msgstr "Налаштування інтерфейсу %(iface)s збережено."
 
-#: cui/ui/pages/net.py:272 cui/ui/pages/net.py:347
+#: cui/ui/pages/net.py:280 cui/ui/pages/net.py:355
 msgid "Applying network configuration"
-msgstr ""
-
-#: cui/ui/pages/net.py:282
-msgid "No physical interfaces available for bonding."
-msgstr ""
+msgstr "Застосування налаштувань мережі"
 
 #: cui/ui/pages/net.py:290
-msgid "Bond name"
-msgstr ""
+msgid "No physical interfaces available for bonding."
+msgstr "Немає фізичних інтерфейсів, які можна об'єднати в bond."
 
-#: cui/ui/pages/net.py:291
-msgid "MIIMON (ms)"
-msgstr ""
+#: cui/ui/pages/net.py:298
+msgid "Bond name"
+msgstr "Ім'я bond-інтерфейсу"
 
 #: cui/ui/pages/net.py:299
-msgid "Members"
-msgstr ""
+msgid "MIIMON (ms)"
+msgstr "MIIMON (мс)"
 
-#: cui/ui/pages/net.py:317
-msgid "Bond name must look like 'bond0', 'bond1', ..."
-msgstr ""
+#: cui/ui/pages/net.py:307
+msgid "Members"
+msgstr "Учасники"
 
 #: cui/ui/pages/net.py:325
+msgid "Bond name must look like 'bond0', 'bond1', ..."
+msgstr "Ім'я bond-інтерфейсу має бути у вигляді «bond0», «bond1», …"
+
+#: cui/ui/pages/net.py:333
 msgid "MIIMON must be a positive integer (milliseconds)."
-msgstr ""
+msgstr "Значення MIIMON має бути додатним цілим числом (у мілісекундах)."
 
-#: cui/ui/pages/net.py:331 cui/ui/pages/net.py:340
+#: cui/ui/pages/net.py:339 cui/ui/pages/net.py:348
 msgid "Bond creation"
-msgstr ""
+msgstr "Створення bond-інтерфейсу"
 
-#: cui/ui/pages/net.py:332
+#: cui/ui/pages/net.py:340
 msgid "Select at least one physical member."
-msgstr ""
+msgstr "Виберіть щонайменше один фізичний інтерфейс."
 
-#: cui/ui/pages/net.py:341
+#: cui/ui/pages/net.py:349
 msgid "Failed to create the bond device."
-msgstr ""
+msgstr "Не вдалося створити bond-інтерфейс."
 
-#: cui/ui/pages/net.py:343
+#: cui/ui/pages/net.py:351
 #, python-format
 msgid "Bond %(name)s created with %(count)d members."
-msgstr ""
+msgstr "Bond-інтерфейс %(name)s створено, учасників: %(count)d."
 
 #: cui/ui/pages/overview.py:50
 msgid "Overview"
-msgstr ""
+msgstr "Огляд"
 
 #: cui/ui/pages/overview.py:56
 msgid "There are still some tasks missing to run/use grommunio."
-msgstr "Все ще бракує деяких завдань для запуску/використання grommunio."
+msgstr "Щоб grommunio запрацював, потрібно виконати ще кілька кроків."
 
 #: cui/ui/pages/overview.py:57
 msgid "grommunio is set up on this system."
-msgstr ""
+msgstr "У цій системі grommunio налаштовано."
 
 #: cui/ui/pages/overview.py:87 cui/ui/pages/overview.py:92
 #: cui/ui/pages/overview.py:95 cui/ui/pages/overview.py:111
 #: cui/ui/pages/web.py:29 cui/ui/pages/web.py:84 cui/ui/pages/web.py:130
 #: cui/ui/pages/web.py:194 cui/ui/pages/web.py:222
 msgid "Web console"
-msgstr ""
+msgstr "Веб-консоль"
 
 #: cui/ui/pages/overview.py:88 cui/ui/pages/overview.py:99
 #: cui/ui/pages/web.py:141 cui/ui/pages/web.py:146 cui/web/server.py:113
 msgid "One-time password"
-msgstr ""
+msgstr "Одноразовий пароль"
 
 #: cui/ui/pages/overview.py:101 cui/ui/pages/web.py:143
 #, python-format
 msgid "works once, until %s"
-msgstr ""
+msgstr "діє один раз, до %s"
 
 #: cui/ui/pages/overview.py:106 cui/ui/pages/web.py:160
 msgid "Show one-time password"
-msgstr ""
+msgstr "Показати одноразовий пароль"
 
 #: cui/ui/pages/overview.py:119
 msgid "Set system password"
-msgstr ""
+msgstr "Задати системний пароль"
 
 #: cui/ui/pages/overview.py:120
 msgid "Configure network"
-msgstr ""
+msgstr "Налаштувати мережу"
 
 #: cui/ui/pages/overview.py:121
 msgid "Set hostname"
-msgstr ""
+msgstr "Задати ім'я хоста"
 
 #: cui/ui/pages/overview.py:122
 msgid "Run setup wizard"
-msgstr ""
+msgstr "Почати налаштування"
 
 #: cui/ui/pages/overview.py:154
 msgid "Ready"
-msgstr ""
+msgstr "Готово"
 
 #: cui/ui/pages/overview.py:156
 msgid "Action needed"
-msgstr ""
+msgstr "Потрібні дії"
 
 #: cui/ui/pages/overview.py:158
 msgid "Warning"
-msgstr ""
+msgstr "Попередження"
 
 #: cui/ui/pages/overview.py:159 cui/ui/pages/passwords.py:89
 #: cui/ui/pages/setup.py:43
 msgid "Status"
-msgstr ""
+msgstr "Статус"
 
 #: cui/ui/pages/overview.py:160
 #, python-format
 msgid "%(passed)d of %(all)d checks passed"
-msgstr ""
+msgstr "Пройдено перевірок: %(passed)d з %(all)d"
 
 #: cui/ui/pages/overview.py:165 cui/ui/pages/web.py:93 cui/ui/pages/web.py:96
 msgid "Address"
-msgstr ""
+msgstr "Адреса"
 
 #: cui/ui/pages/overview.py:170
 msgid "Web interface"
-msgstr ""
+msgstr "Веб-інтерфейс"
 
 #: cui/ui/pages/overview.py:172
 msgid "after setup"
-msgstr ""
+msgstr "після налаштування"
 
 #: cui/ui/pages/overview.py:174
 msgid "nginx is not running."
@@ -764,95 +768,101 @@ msgstr "nginx не працює."
 
 #: cui/ui/pages/overview.py:179
 msgid "Administration"
-msgstr ""
+msgstr "Адміністрування"
 
 #: cui/ui/pages/overview.py:202
 msgid "Setup"
-msgstr ""
+msgstr "Налаштування"
 
 #: cui/ui/pages/overview.py:209
 msgid "Version"
-msgstr ""
+msgstr "Версія"
 
 #: cui/ui/pages/overview.py:210
 msgid "Kernel"
-msgstr ""
+msgstr "Ядро"
 
 #: cui/ui/pages/overview.py:211
 msgid "Processor"
-msgstr ""
+msgstr "Процесор"
 
 #: cui/ui/pages/overview.py:212
 msgid "Memory"
-msgstr ""
+msgstr "Пам'ять"
 
 #: cui/ui/pages/overview.py:213
 msgid "Load"
-msgstr ""
+msgstr "Навантаження"
 
 #: cui/ui/pages/overview.py:214
 msgid "Running since"
-msgstr ""
+msgstr "Працює з"
 
 #: cui/ui/pages/overview.py:215
 msgid "Last login"
-msgstr ""
+msgstr "Останній вхід"
+
+#: cui/ui/pages/overview.py:215
+msgid "Unknown"
+msgstr "Невідомо"
 
 #: cui/ui/pages/overview.py:228
 #, python-format
 msgid "%(used)s of %(total)s"
-msgstr ""
+msgstr "%(used)s з %(total)s"
 
 #: cui/ui/pages/passwords.py:28
 msgid "New password"
-msgstr ""
+msgstr "Новий пароль"
 
 #: cui/ui/pages/passwords.py:30
 msgid "Repeat password"
-msgstr ""
+msgstr "Повторіть пароль"
 
 #: cui/ui/pages/passwords.py:36
 msgid "Change password"
-msgstr ""
+msgstr "Змінити пароль"
 
 #: cui/ui/pages/passwords.py:44
 msgid "The password must not be empty."
-msgstr ""
+msgstr "Пароль не може бути порожнім."
 
 #: cui/ui/pages/passwords.py:49
 msgid "The passwords do not match."
-msgstr ""
+msgstr "Паролі не збігаються."
 
 #: cui/ui/pages/passwords.py:58
 msgid "The password could not be changed."
-msgstr ""
+msgstr "Не вдалося змінити пароль."
 
 #: cui/ui/pages/passwords.py:69
 msgid "Changing password"
-msgstr ""
+msgstr "Зміна пароля"
 
 #: cui/ui/pages/passwords.py:82
 msgid ""
 "Password of the system user root. It protects this console and the web "
 "console."
 msgstr ""
+"Пароль системного користувача root. Він захищає цю консоль і веб-консоль."
 
 #: cui/ui/pages/passwords.py:96
 msgid "System password changed."
-msgstr ""
+msgstr "Системний пароль змінено."
 
 #: cui/ui/pages/passwords.py:105
 msgid "Admin password"
-msgstr ""
+msgstr "Пароль адміністратора"
 
 #: cui/ui/pages/passwords.py:108
 msgid ""
 "Password of the administrator account of the administration web interface."
 msgstr ""
+"Пароль облікового запису адміністратора у веб-інтерфейсі адміністрування."
 
 #: cui/ui/pages/passwords.py:114
 msgid "grommunio-admin is not installed."
-msgstr ""
+msgstr "grommunio-admin не встановлено."
 
 #: cui/ui/pages/passwords.py:122
 #, python-format
@@ -860,30 +870,32 @@ msgid ""
 "grommunio-admin on this system is too old for this. Update the system under "
 "\"%s\" and try again."
 msgstr ""
+"Версія grommunio-admin у цій системі надто стара для цієї функції. Оновіть "
+"систему в розділі «%s» і спробуйте ще раз."
 
 #: cui/ui/pages/passwords.py:124 cui/ui/pages/software.py:26
 msgid "Repository & updates"
-msgstr ""
+msgstr "Пакети та оновлення"
 
 #: cui/ui/pages/passwords.py:128
 msgid "Admin password changed."
-msgstr ""
+msgstr "Пароль адміністратора змінено."
 
 #: cui/ui/pages/region.py:28
 msgid "Time & language"
-msgstr ""
+msgstr "Час і мова"
 
 #: cui/ui/pages/region.py:31
 msgid "Language, keyboard layout, time zone and time servers."
-msgstr ""
+msgstr "Мова, розкладка клавіатури, часовий пояс і сервери часу."
 
 #: cui/ui/pages/region.py:48
 msgid "System language"
-msgstr ""
+msgstr "Мова системи"
 
 #: cui/ui/pages/region.py:50
 msgid "Keyboard layout"
-msgstr ""
+msgstr "Розкладка клавіатури"
 
 #: cui/ui/pages/region.py:52
 msgid "Language"
@@ -895,69 +907,70 @@ msgstr "Часовий пояс"
 
 #: cui/ui/pages/region.py:56
 msgid "Current time"
-msgstr ""
+msgstr "Поточний час"
 
 #: cui/ui/pages/region.py:60
 msgid "Date and time"
-msgstr ""
+msgstr "Дата й час"
 
 #: cui/ui/pages/region.py:63
-#, fuzzy
 msgid "Insert the NTP servers separated by <SPACE> char."
-msgstr "Вставте NTP-сервери, розділені символом <ПРОБІЛ>."
+msgstr "Введіть NTP-сервери через пробіл."
 
 #: cui/ui/pages/region.py:69 cui/ui/pages/region.py:125
 msgid "Time servers"
-msgstr ""
+msgstr "Сервери часу"
 
 #: cui/ui/pages/region.py:80
 msgid "Could not enumerate available locales (is localectl installed?)."
 msgstr ""
+"Не вдалося отримати перелік доступних локалей (чи встановлено localectl?)."
 
 #: cui/ui/pages/region.py:88
 msgid "Select system language"
-msgstr ""
+msgstr "Вибір мови системи"
 
 #: cui/ui/pages/region.py:93 cui/ui/pages/region.py:103
 msgid "Timezone configuration"
-msgstr "Конфігурація часового поясу"
+msgstr "Налаштування часового поясу"
 
 #: cui/ui/pages/region.py:94
 msgid "Could not enumerate timezones (is timedatectl installed?)."
 msgstr ""
+"Не вдалося отримати перелік часових поясів (чи встановлено timedatectl?)."
 
 #: cui/ui/pages/region.py:104
 msgid "Failed to set the system timezone."
-msgstr ""
+msgstr "Не вдалося встановити часовий пояс системи."
 
 #: cui/ui/pages/region.py:107
 #, python-format
 msgid "System timezone set to %s."
-msgstr ""
+msgstr "Встановлено часовий пояс системи %s."
 
 #: cui/ui/pages/region.py:110
 msgid "Setting timezone"
-msgstr ""
+msgstr "Встановлення часового поясу"
 
 #: cui/ui/pages/region.py:114
 msgid "Select system timezone"
-msgstr ""
+msgstr "Вибір часового поясу системи"
 
 #: cui/ui/pages/region.py:119
 msgid "Enter at least one time server."
-msgstr ""
+msgstr "Укажіть щонайменше один сервер часу."
 
 #: cui/ui/pages/region.py:126
 msgid "The time servers could not be saved."
-msgstr ""
+msgstr "Не вдалося зберегти сервери часу."
 
 #: cui/ui/pages/region.py:128
 msgid "Time servers saved."
-msgstr ""
+msgstr "Сервери часу збережено."
 
 #: cui/ui/pages/region.py:132
 msgid "Saving time servers"
-msgstr ""
+msgstr "Збереження серверів часу"
 
 #: cui/ui/pages/setup.py:33
 msgid "Setup wizard"
@@ -969,70 +982,68 @@ msgid ""
 "grommunio databases, TLS certificates, services and the administration web "
 "user interface."
 msgstr ""
-"Виконує скрипт grommunio-setup для початкового налаштування баз даних "
-"grommunio, сертифікатів TLS, служб та веб-інтерфейсу адміністрування "
-"користувача."
+"Запускає скрипт grommunio-setup для початкового налаштування баз даних "
+"grommunio, сертифікатів TLS, служб і веб-інтерфейсу адміністрування."
 
 #: cui/ui/pages/setup.py:46
-#, fuzzy
 msgid "grommunio-setup is not installed."
-msgstr "Команду grommunio-setup ще не запущено."
+msgstr "grommunio-setup не встановлено."
 
 #: cui/ui/pages/setup.py:48
 msgid "Run setup wizard again"
-msgstr ""
+msgstr "Налаштувати знову"
 
 #: cui/ui/pages/setup.py:48
 msgid "Start setup wizard"
-msgstr ""
+msgstr "Почати налаштування"
 
 #: cui/ui/pages/software.py:29
 msgid "Source of the grommunio packages and system updates."
-msgstr ""
+msgstr "Джерело пакетів grommunio та оновлень системи."
 
 #: cui/ui/pages/software.py:42
 msgid "Use \"community\" repository"
-msgstr "Використовуйте репозиторій \"спільноти\""
+msgstr "Використовувати репозиторій «community»"
 
 #: cui/ui/pages/software.py:45
 msgid "Use \"supported\" repository"
-msgstr "Використовуйте \"підтримуваний\" репозиторій"
+msgstr "Використовувати репозиторій «supported»"
 
 #: cui/ui/pages/software.py:52
 msgid "Username"
-msgstr ""
+msgstr "Ім'я користувача"
 
 #: cui/ui/pages/software.py:59
 msgid "Repository"
-msgstr ""
+msgstr "Репозиторій"
 
 #: cui/ui/pages/software.py:62
 msgid ""
 "Executes the system package manager for the installation of newer component "
 "versions."
 msgstr ""
-"Виконує системний менеджер пакетів для встановлення новіших версій "
+"Запускає системний менеджер пакетів для встановлення новіших версій "
 "компонентів."
 
 #: cui/ui/pages/software.py:66
 msgid "Update the system"
-msgstr "Оновіть систему"
+msgstr "Оновити систему"
 
 #: cui/ui/pages/software.py:67
 msgid "Updates"
-msgstr ""
+msgstr "Оновлення"
 
 #: cui/ui/pages/software.py:84
 msgid "Enter the username."
-msgstr ""
+msgstr "Введіть ім'я користувача."
 
 #: cui/ui/pages/software.py:86
 msgid "Enter the password."
-msgstr ""
+msgstr "Введіть пароль."
 
 #: cui/ui/pages/software.py:97
 msgid "Software repository selection"
-msgstr "Вибір репозиторію програмного забезпечення"
+msgstr "Вибір репозиторію"
 
 #: cui/ui/pages/software.py:109
 msgid "System update"
@@ -1040,20 +1051,20 @@ msgstr "Оновлення системи"
 
 #: cui/ui/pages/software.py:110
 msgid "No supported package manager (zypper, dnf, apt-get) was found."
-msgstr ""
+msgstr "Не знайдено підтримуваного менеджера пакетів (zypper, dnf, apt-get)."
 
 #: cui/ui/pages/software.py:115
-#, fuzzy, python-format
+#, python-format
 msgid "Please wait while %s is invoked."
-msgstr "Будь ласка, зачекайте, поки виконується `yast2 %s`."
+msgstr "Зачекайте, виконується %s."
 
 #: cui/ui/pages/software.py:119
 msgid "The update has been cancelled."
-msgstr ""
+msgstr "Оновлення скасовано."
 
 #: cui/ui/pages/software.py:122
 msgid "Press ENTER to return to the CUI."
-msgstr ""
+msgstr "Натисніть Enter, щоб повернутися до CUI."
 
 #: cui/ui/pages/tools.py:21
 msgid "Terminal"
@@ -1061,7 +1072,7 @@ msgstr "Термінал"
 
 #: cui/ui/pages/tools.py:24
 msgid "Starts terminal for advanced system configuration."
-msgstr "Запускає термінал для розширеної конфігурації системи."
+msgstr "Відкриває термінал для розширеного налаштування системи."
 
 #: cui/ui/pages/tools.py:29 cui/ui/pages/tools.py:38
 msgid "To return to the CUI, issue the `exit` command."
@@ -1069,43 +1080,43 @@ msgstr "Щоб повернутися до CUI, виконайте команд�
 
 #: cui/ui/pages/tools.py:32
 msgid "Open terminal"
-msgstr ""
+msgstr "Відкрити термінал"
 
 #: cui/ui/pages/tools.py:53
 msgid "Power"
-msgstr ""
+msgstr "Живлення"
 
 #: cui/ui/pages/tools.py:56
 msgid "Restart or power off this system."
-msgstr ""
+msgstr "Перезавантаження або вимкнення цієї системи."
 
 #: cui/ui/pages/tools.py:59 cui/ui/pages/tools.py:67
 msgid "Reboot"
-msgstr "Перезавантаження"
+msgstr "Перезавантажити"
 
 #: cui/ui/pages/tools.py:60 cui/ui/pages/tools.py:72 cui/ui/pages/tools.py:73
 msgid "Shutdown"
-msgstr "Вимкнення"
+msgstr "Завершити роботу"
 
 #: cui/ui/pages/tools.py:67
 msgid "The system will restart now."
-msgstr ""
+msgstr "Систему зараз буде перезавантажено."
 
 #: cui/ui/pages/tools.py:72
 msgid "The system will shut down and power off."
-msgstr ""
+msgstr "Система завершить роботу й вимкнеться."
 
 #: cui/ui/pages/web.py:32
 msgid "This console in a web browser, over an encrypted connection."
-msgstr ""
+msgstr "Ця консоль у веб-браузері, через зашифроване з'єднання."
 
 #: cui/ui/pages/web.py:65
 msgid "The web console is not installed on this system."
-msgstr ""
+msgstr "Веб-консоль не встановлено в цій системі."
 
 #: cui/ui/pages/web.py:72
 msgid "off"
-msgstr ""
+msgstr "вимкнено"
 
 #: cui/ui/pages/web.py:75
 #, python-format
@@ -1113,154 +1124,173 @@ msgid ""
 "Once switched on, the web console starts with the system and listens on port "
 "%d."
 msgstr ""
+"Після ввімкнення веб-консоль запускається разом із системою та приймає "
+"з'єднання на порту %d."
 
 #: cui/ui/pages/web.py:79
 msgid "It is switched on but does not run; see Logs, grommunio-cui-web."
 msgstr ""
+"Веб-консоль увімкнено, але вона не працює; див. «Журнали», grommunio-cui-web."
 
 #: cui/ui/pages/web.py:83
 msgid "Switch on"
-msgstr ""
+msgstr "Увімкнути"
 
 #: cui/ui/pages/web.py:90
 msgid "on"
-msgstr ""
+msgstr "увімкнено"
 
 #: cui/ui/pages/web.py:101 cui/ui/pages/web.py:212
 msgid "Firewall"
-msgstr ""
+msgstr "Брандмауер"
 
 #: cui/ui/pages/web.py:102
 #, python-format
 msgid "%(firewall)s blocks port %(port)d."
-msgstr ""
+msgstr "%(firewall)s блокує порт %(port)d."
 
 #: cui/ui/pages/web.py:105 cui/ui/pages/web.py:109
 msgid "Certificate"
-msgstr ""
+msgstr "Сертифікат"
 
 #: cui/ui/pages/web.py:106
 msgid ""
 "self-signed: the browser warns about it. Compare the fingerprint it shows "
 "with this one:"
 msgstr ""
+"самопідписаний: браузер попередить про це. Порівняйте відбиток, який він "
+"покаже, з цим:"
 
 #: cui/ui/pages/web.py:110
 msgid ""
 "the certificate of grommunio (from the setup). If the browser warns about "
 "it, compare the fingerprint it shows with this one:"
 msgstr ""
+"сертифікат grommunio (створений під час налаштування). Якщо браузер "
+"попередить про нього, порівняйте показаний ним відбиток із цим:"
 
 #: cui/ui/pages/web.py:117
 msgid "Session"
-msgstr ""
+msgstr "Сеанс"
 
 #: cui/ui/pages/web.py:118
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter."
 msgstr ""
+"Команда, запущена у веб-консолі (оновлення, майстер налаштування або "
+"оболонка), ще виконується або чекає натискання Enter."
 
 #: cui/ui/pages/web.py:124
 msgid "Open port"
-msgstr ""
+msgstr "Відкрити порт"
 
 #: cui/ui/pages/web.py:126 cui/ui/pages/web.py:231 cui/ui/pages/web.py:234
 msgid "End it"
-msgstr ""
+msgstr "Завершити"
 
 #: cui/ui/pages/web.py:127 cui/ui/pages/web.py:181
 msgid "Switch off"
-msgstr ""
+msgstr "Вимкнути"
 
 #: cui/ui/pages/web.py:136
 msgid ""
 "root has no password yet, so the web console asks for a one-time password. "
 "Each one works once, for 15 minutes."
 msgstr ""
+"Користувач root ще не має пароля, тому веб-консоль запитує одноразовий "
+"пароль. Кожен діє один раз, протягом 15 хвилин."
 
 #: cui/ui/pages/web.py:147
 msgid "shown here when you ask for one"
-msgstr ""
+msgstr "з'явиться тут на ваш запит"
 
 #: cui/ui/pages/web.py:153 cui/ui/pages/web.py:156
 msgid "Logged in"
-msgstr ""
+msgstr "У системі"
 
 #: cui/ui/pages/web.py:153
 msgid "nobody"
-msgstr ""
+msgstr "нікого"
 
 #: cui/ui/pages/web.py:156
 #, python-format
 msgid "from %(address)s since %(time)s"
-msgstr ""
+msgstr "з адреси %(address)s, вхід о %(time)s"
 
 #: cui/ui/pages/web.py:163 cui/ui/pages/web.py:242
 msgid "Log out web user"
-msgstr ""
+msgstr "Від'єднати веб-користувача"
 
 #: cui/ui/pages/web.py:175
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter. Switching off ends it."
 msgstr ""
+"Команда, запущена у веб-консолі (оновлення, майстер налаштування або "
+"оболонка), ще виконується або чекає натискання Enter. Вимкнення її завершить."
 
 #: cui/ui/pages/web.py:179
 msgid "The web console stops, and whoever is logged in to it is logged out."
 msgstr ""
+"Веб-консоль зупиниться, а користувача, який у неї ввійшов, буде від'єднано."
 
 #: cui/ui/pages/web.py:191
 msgid "The web console could not be switched on."
-msgstr ""
+msgstr "Не вдалося увімкнути веб-консоль."
 
 #: cui/ui/pages/web.py:193
 msgid "The web console could not be switched off."
-msgstr ""
+msgstr "Не вдалося вимкнути веб-консоль."
 
 #: cui/ui/pages/web.py:213
 msgid "The port could not be opened."
-msgstr ""
+msgstr "Не вдалося відкрити порт."
 
 #: cui/ui/pages/web.py:232
 msgid ""
 "Ends the command started in the web console, as if its terminal were closed. "
 "An update ended this way may leave the system half updated."
 msgstr ""
+"Завершує команду, запущену у веб-консолі, так, ніби її термінал закрили. "
+"Оновлення, перерване в такий спосіб, може залишити систему оновленою лише "
+"частково."
 
 #: cui/ui/pages/web.py:239
 msgid "The web user has been logged out."
-msgstr ""
+msgstr "Веб-користувача від'єднано."
 
 #: cui/ui/pages/web.py:243
 msgid ""
 "The browser has to log in again. Programs started from the web console, such "
 "as an update, are left to finish."
 msgstr ""
+"Браузерові доведеться ввійти знову. Програми, запущені з веб-консолі, "
+"наприклад оновлення, працюватимуть до завершення."
 
-#: cui/util.py:190
+#: cui/util.py:246
 msgid "No name found"
 msgstr "Ім'я не знайдено"
 
-#: cui/util.py:191 cui/util.py:200
+#: cui/util.py:247 cui/util.py:256
 msgid "No version detectable"
-msgstr "Версію не виявлено"
+msgstr "Версію не визначено"
 
 #: cui/web/server.py:103
 msgid "grommunio console"
-msgstr ""
+msgstr "Консоль grommunio"
 
 #: cui/web/server.py:104 cui/web/server.py:105
 msgid "Log in"
-msgstr ""
+msgstr "Увійти"
 
 #: cui/web/server.py:106
 msgid "Log in with the password of the system user root."
-msgstr ""
+msgstr "Увійдіть за допомогою пароля системного користувача root."
 
 #: cui/web/server.py:107
 msgid "Password of root"
-msgstr ""
+msgstr "Пароль root"
 
 #: cui/web/server.py:109
 msgid ""
@@ -1269,6 +1299,10 @@ msgid ""
 "password\" on the start page or under Tools, Web console; or run \"grommunio-"
 "cui --web-otp\" as root."
 msgstr ""
+"Системний користувач root ще не має пароля, тому веб-консоль запитує "
+"одноразовий пароль. На консолі цього сервера виберіть «Показати одноразовий "
+"пароль» на початковій сторінці або в розділі «Інструменти», «Веб-консоль»; "
+"або виконайте «grommunio-cui --web-otp» від імені root."
 
 #: cui/web/server.py:115
 msgid ""
@@ -1276,389 +1310,72 @@ msgid ""
 "shows its fingerprint under Tools, Web console. Compare it with the one your "
 "browser shows before you log in."
 msgstr ""
+"Якщо браузер попередив про сертифікат: консоль цього сервера показує його "
+"відбиток у розділі «Інструменти», «Веб-консоль». Порівняйте його з "
+"відбитком, який показує браузер, перш ніж входити."
 
 #: cui/web/server.py:119
 msgid "The connection was lost. Connecting again ..."
-msgstr ""
+msgstr "З'єднання втрачено. Повторне підключення…"
 
 #: cui/web/server.py:120
 msgid "If this persists, load the page again."
-msgstr ""
+msgstr "Якщо проблема не зникне, оновіть сторінку."
 
 #: cui/web/server.py:121
 msgid "Load again"
-msgstr ""
+msgstr "Оновити"
 
 #: cui/web/server.py:122
 msgid "The console has been closed."
-msgstr ""
+msgstr "Консоль закрито."
 
 #: cui/web/server.py:123
 msgid "Start again"
-msgstr ""
+msgstr "Запустити знову"
 
 #: cui/web/server.py:124
 msgid "The console has been opened in another window."
-msgstr ""
+msgstr "Консоль відкрито в іншому вікні."
 
 #: cui/web/server.py:125
 msgid "Use it here"
-msgstr ""
+msgstr "Відкрити тут"
 
 #: cui/web/server.py:126
 msgid ""
 "A console started by an earlier version is still running a command. Finish "
 "it on the console of the server, or wait until it is done, then try again."
 msgstr ""
+"Консоль, запущена попередньою версією, ще виконує команду. Завершіть її на "
+"консолі сервера або дочекайтеся, поки вона закінчиться, а потім спробуйте ще "
+"раз."
 
 #: cui/web/server.py:129
 msgid "The server cannot be reached."
-msgstr ""
+msgstr "Сервер недоступний."
 
 #: cui/web/server.py:130
 msgid "Try again"
-msgstr ""
+msgstr "Повторити"
 
 #: cui/web/server.py:131
 msgid "The password is not correct."
-msgstr ""
+msgstr "Неправильний пароль."
 
 #: cui/web/server.py:132
 msgid ""
 "The one-time password is not correct, has been used, or is older than 15 "
 "minutes."
 msgstr ""
+"Одноразовий пароль неправильний, уже використаний або старший за 15 хвилин."
 
 #: cui/web/server.py:134
 #, python-format
 msgid "Too many failed attempts. Try again in %d seconds."
-msgstr ""
+msgstr "Забагато невдалих спроб. Повторіть спробу через %d с."
 
 #: cui/web/server.py:135
 msgid ""
 "Logging in is not possible: python3-pamela is not installed on this server."
-msgstr ""
-
-#~ msgid "System password is not set."
-#~ msgstr "Системний пароль не встановлено."
-
-#~ msgid "Network configuration is missing."
-#~ msgstr "Відсутня конфігурація мережі."
-
-#~ msgid "grommunio-setup has not been run yet."
-#~ msgstr "Команду grommunio-setup ще не запущено."
-
-#~ msgid "timesyncd configuration is missing."
-#~ msgstr "Відсутня конфігурація timesyncd."
-
-#~ msgid " Average load: "
-#~ msgstr " Середнє навантаження: "
-
-#, python-brace-format
-#~ msgid "Memory {used} used of {total} ({available} free)"
-#~ msgstr "Використано пам'яті {used} з {total} (вільно {available})"
-
-#~ msgid "For further configuration, these URLs can be used:"
-#~ msgstr "Для подальшого налаштування можна використовувати ці URL-адреси:"
-
-#~ msgid "It is generally NOT recommended to use localhost as hostname."
-#~ msgstr "Зазвичай НЕ рекомендується використовувати localhost як ім'я хоста."
-
-#~ msgid "Boot Time: "
-#~ msgstr "Час завантаження: "
-
-#, fuzzy, python-format
-#~ msgid "Last login time: %s"
-#~ msgstr "Останній час входу: {%s}"
-
-#, fuzzy, python-format
-#~ msgid "Current language / PPID: %(lang)s / %(ppid)d"
-#~ msgstr "Поточна мова / PPID: {locale.getlocale()[0]} / {os.getppid()}"
-
-#~ msgid "Oops!"
-#~ msgstr "Ой!"
-
-#~ msgid "There should be nothing."
-#~ msgstr "Нічого не повинно бути."
-
-#~ msgid "Change admin-web password"
-#~ msgstr "Зміна пароля адміністратора веб-сайту"
-
-#~ msgid "grommunio console user interface"
-#~ msgstr "інтерфейс користувача консолі Grommunio"
-
-#, fuzzy, python-brace-format
-#~ msgid ""
-#~ "Active keyboard layout: {kbd}; color set: {colormode}{authorized_options}."
-#~ msgstr "Активна розкладка клавіатури: {kbd}; набір кольорів: {colormode}."
-
-#~ msgid "If you need help, press the 'L' key to view logs."
-#~ msgstr ""
-#~ "Якщо вам потрібна допомога, натисніть клавішу «L», щоб переглянути "
-#~ "журнали."
-
-#~ msgid "Main Menu"
-#~ msgstr "Головне меню"
-
-#~ msgid "Here you can do the main actions"
-#~ msgstr "Тут ви можете виконати основні дії"
-
-#~ msgid ""
-#~ "Opens a dialog for selecting the console keyboard layout via localectl."
-#~ msgstr ""
-#~ "Відкриває діалогове вікно для вибору розкладки клавіатури консолі за "
-#~ "допомогою localectl."
-
-#~ msgid "Change system password"
-#~ msgstr "Зміна системного пароля'"
-
-#~ msgid "Password change"
-#~ msgstr "Зміна пароля"
-
-#~ msgid ""
-#~ "Opens a dialog for changing the password of the system root user. When a "
-#~ "password is set, you can login via ssh and rerun grommunio-cui."
-#~ msgstr ""
-#~ "Відкриває діалогове вікно для зміни пароля системного користувача root. "
-#~ "Після встановлення пароля ви можете увійти через ssh та повторно "
-#~ "запустити grommunio-cui."
-
-#~ msgid "Network interface configuration"
-#~ msgstr "Конфігурація мережевого інтерфейсу"
-
-#~ msgid "Configuration of network"
-#~ msgstr "Конфігурація мережі"
-
-#~ msgid "Change hostname"
-#~ msgstr "Змінити ім'я хоста"
-
-#~ msgid "Opens a dialog for changing the system hostname via hostnamectl."
-#~ msgstr ""
-#~ "Відкриває діалогове вікно для зміни імені хоста системи за допомогою "
-#~ "hostnamectl."
-
-#, fuzzy
-#~ msgid "Opens a dialog for selecting the system timezone via timedatectl."
-#~ msgstr ""
-#~ "Відкриває діалогове вікно для зміни пароля, що використовується веб-"
-#~ "інтерфейсом адміністрування."
-
-#~ msgid "timesyncd configuration"
-#~ msgstr "конфігурація синхронізації часу"
-
-#~ msgid "timesyncd"
-#~ msgstr "синхронізація часу"
-
-#~ msgid ""
-#~ "Opens a simple configurator for configuring systemd-timesyncd as a "
-#~ "lightweight NTP client for time synchronization."
-#~ msgstr ""
-#~ "Відкриває простий конфігуратор для налаштування systemd-timesyncd як "
-#~ "легкого NTP-клієнта для синхронізації часу."
-
-#~ msgid "Select software repositories"
-#~ msgstr "Виберіть репозиторії програмного забезпечення"
-
-#~ msgid "Software repositories selection"
-#~ msgstr "Вибір репозиторіїв програмного забезпечення"
-
-#~ msgid "Opens dialog for choosing software repositories."
-#~ msgstr ""
-#~ "Відкриває діалогове вікно для вибору репозиторіїв програмного "
-#~ "забезпечення."
-
-#~ msgid "grommunio setup wizard"
-#~ msgstr "майстер налаштування grommunio"
-
-#~ msgid ""
-#~ "Opens a dialog for changing the password used by the administration web "
-#~ "interface."
-#~ msgstr ""
-#~ "Відкриває діалогове вікно для зміни пароля, що використовується веб-"
-#~ "інтерфейсом адміністрування."
-
-#~ msgid "Reboot system."
-#~ msgstr "Перезавантажте систему."
-
-#~ msgid "Shutdown system."
-#~ msgstr "Система вимкнення."
-
-#~ msgid "Shuts down the system and powers off."
-#~ msgstr "Вимикає систему та живлення."
-
-#~ msgid "Exit CUI"
-#~ msgstr "Вихід із CUI"
-
-#~ msgid "Idle"
-#~ msgstr "Холостий хід"
-
-#~ msgid "Username: "
-#~ msgstr "Ім'я користувача: "
-
-#~ msgid "Password: "
-#~ msgstr "Пароль: "
-
-#~ msgid "Close"
-#~ msgstr "Закрити"
-
-#~ msgid "Add"
-#~ msgstr "Додати"
-
-#~ msgid "Edit"
-#~ msgstr "Редагувати"
-
-#~ msgid "Details"
-#~ msgstr "Деталі"
-
-#~ msgid "NOTHING"
-#~ msgstr "НІЧОГО"
-
-#~ msgid "was successful"
-#~ msgstr "був успішним"
-
-#~ msgid "failed due to mismatching password values"
-#~ msgstr "не вдалося через невідповідність значень пароля"
-
-#~ msgid "failed"
-#~ msgstr "невдало"
-
-#, fuzzy, python-format
-#~ msgid "System password reset %s!"
-#~ msgstr "Скидання системного пароля"
-
-#~ msgid "System password reset"
-#~ msgstr "Скидання системного пароля"
-
-#, fuzzy
-#~ msgid "cancel"
-#~ msgstr "Скасувати"
-
-#, fuzzy, python-format
-#~ msgid "Admin password reset %s!"
-#~ msgstr "Скидання пароля адміністратора"
-
-#~ msgid "Admin password reset"
-#~ msgstr "Скидання пароля адміністратора"
-
-#, fuzzy, python-format
-#~ msgid "Timesyncd configuration change %s!"
-#~ msgstr "Зміна конфігурації Timesyncd {success_msg}!"
-
-#~ msgid "Timesyncd Configuration"
-#~ msgstr "Конфігурація синхронізації часу"
-
-#~ msgid "Are you sure?\n"
-#~ msgstr "Ви впевнені?\n"
-
-#~ msgid "After pressing OK, "
-#~ msgstr "Після натискання кнопки «ОК», "
-
-#~ msgid "the system will reboot."
-#~ msgstr "система перезавантажиться."
-
-#~ msgid "the system will shut down and power off."
-#~ msgstr "система вимкнеться та вимкнеться."
-
-#~ msgid "You need root privileges to use another user."
-#~ msgstr "Для використання іншого користувача потрібні root-права."
-
-#, python-format
-#~ msgid "checking user %s with pass "
-#~ msgstr "перевірка користувача %s за допомогою пароля "
-
-#~ msgid ", <F4> for Main-Menu"
-#~ msgstr ", <F4> для головного меню"
-
-#~ msgid "Password verification"
-#~ msgstr "Перевірка пароля"
-
-#, python-format
-#~ msgid "Login wrong! (%s)"
-#~ msgstr "Неправильний вхід! (%s)"
-
-#~ msgid "UNKNOWN LABEL"
-#~ msgstr "НЕВІДОМА ЕТИКЕТКА"
-
-#, fuzzy
-#~ msgid "Opening language selection"
-#~ msgstr "Відкриття вибору репозиторію"
-
-#~ msgid "Opening keyboard layout selection"
-#~ msgstr "Відкриття вибору розкладки клавіатури"
-
-#, fuzzy
-#~ msgid "Opening timezone selection"
-#~ msgstr "Відкриття вибору репозиторію"
-
-#~ msgid "Opening hostname configuration"
-#~ msgstr "Відкриття конфігурації імені хоста"
-
-#~ msgid "Hostname: "
-#~ msgstr "Ім'я хоста: "
-
-#~ msgid "Configure hostname"
-#~ msgstr "Налаштувати ім'я хоста"
-
-#, fuzzy
-#~ msgid "Opening network configuration"
-#~ msgstr "Відкриття конфігурації клавіатури"
-
-#, fuzzy
-#~ msgid "Network interfaces"
-#~ msgstr "Конфігурація мережевого інтерфейсу"
-
-#, fuzzy
-#~ msgid "Bond name: "
-#~ msgstr "Час завантаження: "
-
-#~ msgid ""
-#~ "If this is not that what you expected to see, you probably have "
-#~ "insufficient permissions."
-#~ msgstr ""
-#~ "Якщо це не те, чого ви очікували, у вас, ймовірно, недостатньо дозволів."
-
-#~ msgid "Changing system password"
-#~ msgstr "Зміна системного пароля"
-
-#~ msgid "System Password Change"
-#~ msgstr "Зміна системного пароля"
-
-#~ msgid "Enter the new system password:"
-#~ msgstr "Введіть новий системний пароль:"
-
-#, python-format
-#~ msgid ""
-#~ "Use the arrow keys to switch between logfiles. <LEFT> and <RIGHT> switch "
-#~ "the logfile, while <+> and <-> changes the line count to view. (%s)"
-#~ msgstr ""
-#~ "Використовуйте клавіші зі стрілками для перемикання між файлами журналів. "
-#~ "<ВЛІВО> та <ВПРАВО> перемикають файл журналу, а <+> та <-> змінюють "
-#~ "кількість рядків для перегляду. (%s)"
-
-#, python-format
-#~ msgid "Log file viewer has to open file {%s} ..."
-#~ msgstr "Програма перегляду файлів журналу має відкрити файл {%s} ..."
-
-#~ msgid "admin-web Password Change"
-#~ msgstr "Зміна пароля admin-web"
-
-#~ msgid "Enter the new admin-web password:"
-#~ msgstr "Введіть новий пароль адміністратора веб-сайту:"
-
-#~ msgid "Opening timesyncd configuration"
-#~ msgstr "Відкриття конфігурації timesyncd"
-
-#~ msgid "Opening repository selection"
-#~ msgstr "Відкриття вибору репозиторію"
-
-#~ msgid "Login successful"
-#~ msgstr "Вхід успішний"
-
-#~ msgid "Returning to main screen."
-#~ msgstr "Повернення до головного екрана."
-
-#~ msgid "Opening keyboard configuration"
-#~ msgstr "Відкриття конфігурації клавіатури"
-
-#~ msgid "Input expected"
-#~ msgstr "Очікується вхідний сигнал"
+msgstr "Вхід неможливий: на цьому сервері не встановлено python3-pamela."

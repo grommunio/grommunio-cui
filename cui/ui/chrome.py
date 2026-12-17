@@ -5,6 +5,7 @@ from typing import Callable, Dict, List, Optional
 
 import urwid
 
+from cui import util
 from cui.ui import theme, widgets
 
 
@@ -67,7 +68,7 @@ class Sidebar(urwid.WidgetWrap):
         rows = []  # type: List[urwid.Widget]
         for label, pages in groups:
             rows.append(urwid.Divider())
-            rows.append(self._line(urwid.Text(("muted", label.upper()), wrap="clip")))
+            rows.append(self._line(urwid.Text(("muted", util.upper(label)), wrap="clip")))
             if not compact:
                 rows.append(urwid.Divider())
             for page in pages:

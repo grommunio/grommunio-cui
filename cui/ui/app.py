@@ -209,6 +209,7 @@ class App:
         self._modal_size = None
         self.theme = themes.Theme.detect()
         themes.set_active(self.theme)
+        util.limit_to_font(self.theme.charset)
         self.font = None  # type: Optional[glyphs.ConsoleFont]
         self.art = None  # type: Optional[list]
         self._art_rows = 0  # rows the terminal needs for the logo
