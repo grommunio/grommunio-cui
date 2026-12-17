@@ -113,6 +113,9 @@
     const state = answer.data;
     text = Object.assign({}, FALLBACK, state.text || {});
     document.documentElement.lang = state.lang || 'en';
+    // Arabic runs right to left on the page; the console stays as it is.
+    const direction = ['ar', 'fa', 'he', 'ur'].indexOf(state.lang) >= 0 ? 'rtl' : 'ltr';
+    ['bar', 'login', 'notice'].forEach(id => { $(id).dir = direction; });
     document.title = t('title') + ' – ' + state.host;
     $('host').textContent = state.host;
     $('logout').textContent = t('logout');

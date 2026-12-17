@@ -22,7 +22,7 @@ _TALL = 36
 def _tile(caption: str, value, note) -> widgets.Card:
     """Small card with a caption, one prominent value and a note."""
     # An address must stay readable in full, so value and note may wrap.
-    rows = [widgets.line(("muted", caption.upper())),
+    rows = [widgets.line(("muted", util.upper(caption))),
             widgets.line([urwid.Text(value)])]
     if not widgets.compact():
         rows.append(urwid.Divider())
@@ -212,7 +212,7 @@ class Overview(base.Page):
             (_("Memory"), self._memory),
             (_("Load"), self._load),
             (_("Running since"), facts["boot"]),
-            (_("Last login"), facts["login"]),
+            (_("Last login"), facts["login"] or _("Unknown")),
         )
         span = max(widgets.text_width(name) for name, _value in lines)
         # Columns the values have; the memory bar adapts to them.

@@ -8,7 +8,7 @@ datadir = ${prefix}/share
 pkglibexecdir = ${libexecdir}/${PACKAGE_NAME}
 unitdir = /usr/lib/systemd/system
 
-locales = de en
+locales = $(patsubst locale/%/LC_MESSAGES/cui.po,%,$(sort $(wildcard locale/*/LC_MESSAGES/cui.po)))
 mo_files = $(patsubst %,locale/%/LC_MESSAGES/cui.mo,${locales})
 
 all: ${mo_files}

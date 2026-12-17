@@ -337,6 +337,11 @@ class Theme:
         return cls(mode, "dark", level, charset, bright)
 
     @property
+    def charset(self) -> Optional[Set[int]]:
+        """The code points the console font has; None if any can be shown."""
+        return self._charset
+
+    @property
     def colors(self) -> int:
         """Number of colors to announce to urwid."""
         return {"true": 2 ** 24, "256": 256, "mono": 1}.get(self.mode, 16)

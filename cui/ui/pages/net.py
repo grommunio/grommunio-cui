@@ -13,6 +13,11 @@ from cui.ui.pages import base
 _ = util.init_localization()
 
 
+def _fit(least: int, most: int, *words: str) -> int:
+    """Width of a table column for words, within least and most."""
+    return max(least, min(most, max(widgets.text_width(word) for word in words)))
+
+
 def _lines(text: str) -> List[str]:
     return [line.strip() for line in text.splitlines() if line.strip()]
 
@@ -102,12 +107,15 @@ class Network(base.Page):
         when the terminal is narrow.
         """
         room = self.app.content_width() - 2 * widgets.GUTTER
+        states = (_("State"), _("up"), _("down"))
         if room < 58:
-            return [(12, name), (6, link), addresses]
-        cells = [(14, name)]
+            return [(_fit(12, 14, _("Interface")), name), (_fit(6, 10, *states), link),
+                    addresses]
+        cells = [(_fit(14, 16, _("Interface")), name)]
         if room >= 70:
-            cells.append((10, kind))
-        return cells + [(8, link), addresses, (10, mode)]
+            cells.append((_fit(10, 12, _("Type")), kind))
+        return cells + [(_fit(8, 12, *states), link), addresses,
+                        (_fit(10, 12, _("Mode"), _("static")), mode)]
 
     def _list_rows(self) -> list:
         rows = []
@@ -211,8 +219,8 @@ class Network(base.Page):
                     "addr": address, "err": problem})
                 return
         gateways = []
-        for label, field in (("gateway v4", self._gateway4),
-                             ("gateway v6", self._gateway6)):
+        for label, field in ((_("Gateway IPv4"), self._gateway4),
+                             (_("Gateway IPv6"), self._gateway6)):
             gateway = field.value.strip()
             problem = network.validate_ip(gateway) if gateway else None
             if problem:
