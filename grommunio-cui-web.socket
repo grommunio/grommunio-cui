@@ -1,0 +1,10 @@
+[Unit]
+Description=grommunio-cui web console port (18443)
+
+[Socket]
+# Held by systemd, as any program could take the unprivileged port.
+ListenStream=18443
+BindIPv6Only=both
+
+[Install]
+WantedBy=sockets.target

@@ -1,7 +1,60 @@
-unreleased
-==========
+2.0 (2026-12-16)
+================
 
-* Cross-distribution support: openSUSE Leap 15.6/16.0, SLES 15, Debian 13,
+* Web console: the CUI in a browser over HTTPS on port 18443 (service
+  ``grommunio-cui-web``, off by default). It asks for root's password, or for
+  a one-time password while root has none (``grommunio-cui --web-otp``).
+* Only root can unlock the console or, where root's password is locked, the
+  members of wheel, sudo and admin. Before, any system account could.
+* The console locks itself when root gets a password while it is open.
+* Ctrl-C no longer makes the CUI kill a command it runs. While "Update the
+  system" refreshes the repositories, it cancels the update.
+* Keys and clicks no longer reach the UI while the terminal is too small to
+  show it.
+* Keys typed ahead of a command (update, terminal, setup wizard) are dropped.
+* The ``grommunio-cui`` command passes its arguments on (``--help``, ``-v``).
+* Fixed a crash when text pasted into a list picker matches nothing.
+* The UI follows a resize of the terminal while a dialog is open or a command
+  runs.
+* The overview wraps long values instead of cutting them off.
+* The logs page always shows the selected service.
+* The mouse wheel no longer opens pages from the sidebar.
+* Long notifications are shortened instead of blanking the footer.
+* Confirmations of things that cannot be undone show what Enter does.
+* Errors during the start of the CUI are written to the journal.
+* A locked root password is shown as "disabled" rather than "set".
+* The CUI starts without python3-pamela, though nobody can log in then.
+* The repository page checks that there are packages for the system before it
+  writes anything.
+* The repository page no longer adds a second apt entry next to an existing
+  ``grommunio.sources``, which apt refused.
+* Translations are no longer loaded from the current directory.
+* The overview shows the version of Debian and Ubuntu, not the code name.
+* Redesigned user interface. A start page with the setup status, the next
+  open step and the URLs of the administration web interface replaces the
+  information screen; a sidebar replaces the main menu. Settings open next
+  to the sidebar instead of in stacked dialogs, validation errors are shown
+  at the input, and slow operations no longer freeze the screen.
+* Colors follow the grommunio brand: the Linux console gets its color slots
+  redefined while the CUI runs, terminals with 24-bit or 256 colors get the
+  nearest match. A light color set is available with F1.
+* Tab and Shift+Tab walk through all inputs and buttons of a form. Long
+  lists (language, keyboard layout, time zone) are filtered by typing.
+* The mouse works on the Linux console without gpm: the CUI reads mice and
+  the pointing devices of virtual machines itself and draws the pointer.
+* Warnings of Python libraries go to the journal instead of the screen.
+* The logo is drawn at the resolution of the screen on the Linux console,
+  with glyphs of its own in the console font for the time the CUI runs.
+* The credentials of the "supported" repository are only asked for when that
+  repository is selected, and the password is no longer displayed.
+* On the console F10 logs out again. Started from a root shell the CUI no
+  longer asks for the root password.
+* Unexpected errors are written to the journal (``journalctl -t
+  grommunio-cui``) and no longer end the CUI.
+* If the admin password cannot be changed, the dialog says why: what
+  grommunio-admin reported, or that the installed admin-api is too old for
+  ``--password-stdin`` and the system needs an update.
+* Cross-distribution support: openSUSE Leap 16.0, SLES 15, Debian 13,
   Ubuntu 24.04/26.04, RHEL 10. Distribution is detected at runtime from
   ``/etc/os-release`` and all operations dispatch to the right backend.
 * New ``cui.distro`` module abstracts package manager, network backend,

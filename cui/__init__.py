@@ -2,68 +2,83 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # SPDX-FileCopyrightText: 2021-2026 grommunio GmbH
 """The main module of grommunio-cui."""
+import os
 import sys
-from typing import Tuple, Union
-# from pudb.remote import set_trace
-import urwid
-from cui import classes
-from cui.classes.gwidgets import GText, GEdit
-from cui import util, parameter
-from cui import distro, localetime, network  # noqa: F401  pulled in for `cui.distro` etc.
-import cui.classes.parser
-from cui.classes.application import Header, MainFrame, GScreen, ButtonStore
-from cui.classes.handler import ApplicationHandler
-from cui.classes.scroll import ScrollBar, Scrollable
-from cui.classes.button import GButton, GBoxButton
-from cui.classes.interface import BaseApplication, WidgetDrawer
-from cui.symbol import PRODUCTION, MAIN, MAIN_MENU, TERMINAL, LOGIN, REBOOT, SHUTDOWN, \
-    UNSUPPORTED, PASSWORD, MESSAGE_BOX, INPUT_BOX, LOG_VIEWER, ADMIN_WEB_PW, TIMESYNCD, \
-    KEYBOARD_SWITCH, REPO_SELECTION
+import syslog
+import traceback
+import warnings
+from typing import Optional, Tuple
 
-try:
-    import asyncio
-except ImportError:
-    import trollius as asyncio
+from cui import util
 
 _ = util.init_localization()
 
 
-class Application(ApplicationHandler):
-    """Placeholder class for future extensions"""
-
-
-def create_application() -> Tuple[Union[Application, None], bool]:
+def create_application() -> Tuple[Optional[object], bool]:
     """Creates and returns the main application"""
-    urwid.set_encoding("utf-8")
-    production = True
     if "--help" in sys.argv:
         print(_("Usage: %s [OPTIONS]") % sys.argv[0])
         print(_("\tOPTIONS:"))
         print(_("\t\t--help: Show this message."))
         print(_("\t\t-v/--debug: Verbose/Debugging mode."))
-        return None, PRODUCTION
-    app = Application()
-    if "-v" in sys.argv:
-        app.set_debug(True)
-    else:
-        app.set_debug(False)
-
-    app.view.gscreen.quiet = True
-
-    if "--hidden-login" in sys.argv:
-        production = False
-
-    return app, production
+        from cui.web import PORT  # pylint: disable=import-outside-toplevel
+        print(_("\t\t--web: Run the web console (port %d).") % PORT)
+        print(_("\t\t--web-otp: Make a one-time password for the web console."))
+        return None, True
+    # Imported late so that --help works without a terminal.
+    from cui.ui.app import App  # pylint: disable=import-outside-toplevel
+    return App(debug="-v" in sys.argv or "--debug" in sys.argv), True
 
 
-def main_app(immediate_restart: bool = False):
+def _log_warning(message, category, filename, lineno, _file=None, _line=None):
+    """Send a warning to the journal; on the terminal it would be scribbled
+    across the user interface."""
+    syslog.syslog(syslog.LOG_WARNING, "%s:%s: %s: %s" % (
+        filename, lineno, category.__name__, message))
+
+
+def _web_otp() -> int:
+    """Print the one-time password of the web console."""
+    from cui import webconsole  # pylint: disable=import-outside-toplevel
+    if os.geteuid() != 0:
+        print(_("Only root can see the one-time password."), file=sys.stderr)
+        return 1
+    state = webconsole.state()
+    if state is None:
+        print(_("The web console is not running."), file=sys.stderr)
+        return 1
+    if state.mode != "otp":
+        print(_("The web console asks for the password of root."))
+        return 0
+    otp = webconsole.make_otp()
+    if not otp:
+        print(_("No one-time password could be made."), file=sys.stderr)
+        return 1
+    print(_("One-time password for the web console: %(otp)s (works once, for 15 "
+            "minutes)") % {"otp": webconsole.show_otp(otp)})
+    return 0
+
+
+def main_app():
     """Starts main application."""
-    # application, PRODUCTION = create_application()
-    application = create_application()[0]
-    # application.set_debug(True)
-    # application.gscreen.quiet = False
-    # # PRODUCTION = False
-    application.start(immediate_restart)
+    if "--web" in sys.argv:
+        from cui.web import server  # pylint: disable=import-outside-toplevel
+        sys.exit(server.main())
+    if "--web-otp" in sys.argv:
+        sys.exit(_web_otp())
+    syslog.openlog("grommunio-cui")
+    warnings.showwarning = _log_warning
+    try:
+        application = create_application()[0]
+        if application is None:
+            return
+        application.start()
+    except BaseException as exc:
+        # The restart of the service wipes the traceback off the console.
+        if not isinstance(exc, (SystemExit, KeyboardInterrupt)):
+            for line in traceback.format_exc().splitlines():
+                syslog.syslog(syslog.LOG_ERR, line)
+        raise
     print("\n\x1b[J")
 
 

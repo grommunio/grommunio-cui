@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- SPDX-FileCopyrightText: 2026 grommunio GmbH -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>grommunio console</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/xterm/xterm.css">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header id="bar" hidden>
+  <span class="brand" aria-hidden="true">&#x25BC;</span>
+  <span id="host"></span>
+  <span class="grow"></span>
+  <button id="logout" type="button"></button>
+</header>
+<main id="login" hidden>
+  <form id="form" class="card" autocomplete="off" novalidate>
+    <h1><span class="brand" aria-hidden="true">&#x25BC;</span> <span id="login-title"></span></h1>
+    <p id="login-host" class="muted"></p>
+    <p id="login-intro"></p>
+    <input id="user" name="username" type="text" value="root" autocomplete="username" hidden>
+    <label id="secret-label" for="secret"></label>
+    <input id="secret" name="secret" type="password" spellcheck="false" required>
+    <p id="error" class="error" role="alert"></p>
+    <button id="submit" type="submit"></button>
+    <p id="login-note" class="muted small" hidden></p>
+  </form>
+</main>
+<div id="term" hidden></div>
+<div id="notice" role="dialog" aria-modal="true" aria-labelledby="notice-text" hidden>
+  <div class="card">
+    <p id="notice-text"></p>
+    <div class="buttons">
+      <button id="notice-other" type="button" class="secondary" hidden></button>
+      <button id="notice-button" type="button" hidden></button>
+    </div>
+  </div>
+</div>
+<script src="/static/xterm/xterm.js"></script>
+<script src="/static/xterm/addon-fit.js"></script>
+<script src="/static/xterm/addon-webgl.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

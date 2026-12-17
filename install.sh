@@ -6,7 +6,7 @@
 # drops a wrapper script in /usr/local/bin so cui can be invoked as
 # `grommunio-cui` for development.
 #
-# Tested on: openSUSE Leap 15.6/16.0, Debian 13, Ubuntu 24.04/26.04, RHEL 10.
+# Tested on: openSUSE Leap 16.0, Debian 13, Ubuntu 24.04/26.04, RHEL 10.
 
 set -euo pipefail
 
