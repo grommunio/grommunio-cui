@@ -1,15 +1,13 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# Danish translation of grommunio-cui.
+# Copyright (C) 2026 grommunio GmbH
+# This file is distributed under the same license as the grommunio-cui package.
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: grommunio-cui 2.0\n"
 "Report-Msgid-Bugs-To: dev@grommunio.com\n"
-"POT-Creation-Date: 2026-12-10 16:16+0100\n"
-"PO-Revision-Date: 2022-12-10 17:04+0000\n"
-"Last-Translator: Mike Williams <mike.williams@grammm.com>\n"
+"POT-Creation-Date: 2026-12-17 15:03+0100\n"
+"PO-Revision-Date: 2026-12-17 15:09+0100\n"
+"Last-Translator: grommunio <dev@grommunio.com>\n"
 "Language-Team: Danish <https://hosted.weblate.org/projects/grommunio/"
 "grommunio-cui/da/>\n"
 "Language: da\n"
@@ -22,73 +20,75 @@ msgstr ""
 #: cui/__init__.py:20
 #, python-format
 msgid "Usage: %s [OPTIONS]"
-msgstr ""
+msgstr "Brug: %s [TILVALG]"
 
 #: cui/__init__.py:21
 msgid "\tOPTIONS:"
-msgstr ""
+msgstr "\tTILVALG:"
 
 #: cui/__init__.py:22
 msgid "\t\t--help: Show this message."
-msgstr ""
+msgstr "\t\t--help: Vis denne meddelelse."
 
 #: cui/__init__.py:23
 msgid "\t\t-v/--debug: Verbose/Debugging mode."
-msgstr ""
+msgstr "\t\t-v/--debug: Detaljeret output/fejlsøgningstilstand."
 
 #: cui/__init__.py:25
 #, python-format
 msgid "\t\t--web: Run the web console (port %d)."
-msgstr ""
+msgstr "\t\t--web: Kør webkonsollen (port %d)."
 
 #: cui/__init__.py:26
 msgid "\t\t--web-otp: Make a one-time password for the web console."
-msgstr ""
+msgstr "\t\t--web-otp: Opret en engangskode til webkonsollen."
 
 #: cui/__init__.py:44
 msgid "Only root can see the one-time password."
-msgstr ""
+msgstr "Kun root kan se engangskoden."
 
 #: cui/__init__.py:48
 msgid "The web console is not running."
-msgstr ""
+msgstr "Webkonsollen kører ikke."
 
 #: cui/__init__.py:51 cui/ui/pages/web.py:150
 msgid "The web console asks for the password of root."
-msgstr ""
+msgstr "Webkonsollen beder om adgangskoden til root."
 
 #: cui/__init__.py:55 cui/ui/pages/overview.py:112 cui/ui/pages/web.py:222
 msgid "No one-time password could be made."
-msgstr ""
+msgstr "Der kunne ikke oprettes en engangskode."
 
 #: cui/__init__.py:57
 #, python-format
 msgid ""
 "One-time password for the web console: %(otp)s (works once, for 15 minutes)"
-msgstr ""
+msgstr "Engangskode til webkonsollen: %(otp)s (gælder én gang, i 15 minutter)"
 
 #: cui/repo.py:116
 msgid ""
 "Software repository selection has not been updated. Something went wrong "
 "while importing key file."
 msgstr ""
+"Valget af pakkearkiv er ikke blevet opdateret. Der opstod en fejl under "
+"import af nøglefilen."
 
 #: cui/repo.py:119
 msgid ""
 "The \"requests\" Python package is required to download the repository key "
 "but is not installed."
 msgstr ""
-"Python-pakken \"requests\" er nødvendig for at hente repository-nøglen, men "
+"Python-pakken »requests« er nødvendig for at hente pakkearkivets nøgle, men "
 "den er ikke installeret."
 
 #: cui/repo.py:128
 #, python-format
 msgid "The grommunio repository is already set up in %s. Change it there."
-msgstr ""
+msgstr "grommunio-pakkearkivet er allerede sat op i %s. Foretag ændringen dér."
 
 #: cui/repo.py:132
 msgid "download.grommunio.com cannot be reached."
-msgstr ""
+msgstr "download.grommunio.com kan ikke nås."
 
 #: cui/repo.py:134
 #, python-format
@@ -96,77 +96,82 @@ msgid ""
 "grommunio publishes no packages for this version of the operating system "
 "(%s)."
 msgstr ""
+"grommunio udgiver ingen pakker til denne version af styresystemet (%s)."
 
 #: cui/repo.py:137
 msgid ""
 "Please check the credentials for \"supported\"-version or use \"community\"-"
 "version."
 msgstr ""
+"Kontrollér loginoplysningerne til »supported«-versionen, eller brug "
+"»community«-versionen."
 
 #: cui/repo.py:140
 #, python-format
 msgid "download.grommunio.com answered with HTTP status %d; try again later."
-msgstr ""
+msgstr "download.grommunio.com svarede med HTTP-status %d; prøv igen senere."
 
 #: cui/repo.py:165 cui/repo.py:194
 #, python-format
 msgid "Failed to write repo file %(path)s: %(err)s"
-msgstr ""
+msgstr "Kunne ikke skrive pakkearkivfilen %(path)s: %(err)s"
 
 #: cui/repo.py:168
 msgid "The repo file has not been changed."
-msgstr ""
+msgstr "Pakkearkivfilen er ikke blevet ændret."
 
 #: cui/repo.py:171
 msgid ""
 "Fetching GPG-KEY file and refreshing repositories. This may take a while ..."
 msgstr ""
+"Henter GPG-nøglefilen og opdaterer pakkearkiverne. Det kan tage et stykke "
+"tid …"
 
 #: cui/repo.py:176
 #, python-format
 msgid "Could not download the grommunio GPG key from %s."
-msgstr ""
+msgstr "Kunne ikke hente grommunios GPG-nøgle fra %s."
 
 #: cui/repo.py:184
 #, python-format
 msgid "Failed to write key file %(path)s: %(err)s"
-msgstr ""
+msgstr "Kunne ikke skrive nøglefilen %(path)s: %(err)s"
 
 #: cui/repo.py:202
 #, python-format
 msgid ""
 "The repository has been set up, but the package lists could not be refreshed "
 "(%s)."
-msgstr ""
+msgstr "Pakkearkivet er sat op, men pakkelisterne kunne ikke opdateres (%s)."
 
 #: cui/repo.py:204
 msgid "Software repository selection has been updated."
-msgstr ""
+msgstr "Valget af pakkearkiv er blevet opdateret."
 
 #: cui/status.py:92 cui/status.py:95 cui/status.py:97
 #: cui/ui/pages/passwords.py:79
 msgid "System password"
-msgstr ""
+msgstr "Systemadgangskode"
 
 #: cui/status.py:92 cui/ui/pages/passwords.py:86
 msgid "set"
-msgstr ""
+msgstr "angivet"
 
 #: cui/status.py:95 cui/ui/pages/passwords.py:87
 msgid "disabled"
-msgstr ""
+msgstr "deaktiveret"
 
 #: cui/status.py:97 cui/ui/pages/passwords.py:88
 msgid "not set"
-msgstr ""
+msgstr "ikke angivet"
 
-#: cui/status.py:100 cui/ui/pages/net.py:31 cui/ui/pages/net.py:34
+#: cui/status.py:100 cui/ui/pages/net.py:36 cui/ui/pages/net.py:39
 msgid "Network"
-msgstr ""
+msgstr "Netværk"
 
 #: cui/status.py:101 cui/ui/pages/overview.py:166
 msgid "no address"
-msgstr ""
+msgstr "ingen adresse"
 
 #: cui/status.py:105 cui/ui/pages/hostname.py:38 cui/ui/pages/hostname.py:54
 #: cui/ui/pages/hostname.py:79
@@ -176,216 +181,217 @@ msgstr "Værtsnavn"
 #: cui/status.py:106
 #, python-format
 msgid "%s is not recommended"
-msgstr ""
+msgstr "%s anbefales ikke"
 
 #: cui/status.py:109 cui/ui/pages/region.py:57
 msgid "Time synchronization"
-msgstr ""
+msgstr "Tidssynkronisering"
 
 #: cui/status.py:110 cui/ui/pages/region.py:58
 msgid "synchronized"
-msgstr ""
+msgstr "synkroniseret"
 
 #: cui/status.py:110 cui/ui/pages/region.py:59
 msgid "not synchronized"
-msgstr ""
+msgstr "ikke synkroniseret"
 
 #: cui/status.py:113
 msgid "grommunio setup"
-msgstr ""
+msgstr "grommunio-opsætning"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "completed"
-msgstr ""
+msgstr "fuldført"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "not run yet"
-msgstr ""
+msgstr "ikke kørt endnu"
 
 #: cui/status.py:117
 msgid "Web server"
-msgstr ""
+msgstr "Webserver"
 
 #: cui/status.py:118
 msgid "running"
-msgstr ""
+msgstr "kører"
 
 #: cui/status.py:118
 msgid "not running"
-msgstr ""
+msgstr "kører ikke"
 
 #: cui/status.py:121
 msgid "Administration tools"
-msgstr ""
+msgstr "Admin-værktøjer"
 
 #: cui/status.py:122
 msgid "installed"
-msgstr ""
+msgstr "installeret"
 
 #: cui/status.py:122
 msgid "not installed"
-msgstr ""
+msgstr "ikke installeret"
 
 #: cui/ui/app.py:110
 msgid "The terminal is too small."
-msgstr ""
+msgstr "Terminalen er for lille."
 
-#: cui/ui/app.py:546
+#: cui/ui/app.py:547
 msgid "locked"
-msgstr ""
+msgstr "låst"
 
-#: cui/ui/app.py:548
+#: cui/ui/app.py:549
 msgid "read-only"
-msgstr ""
+msgstr "skrivebeskyttet"
 
-#: cui/ui/app.py:582 cui/ui/dialogs.py:224
+#: cui/ui/app.py:583 cui/ui/dialogs.py:224
 msgid "Select"
-msgstr ""
+msgstr "Vælg"
 
-#: cui/ui/app.py:583
+#: cui/ui/app.py:584
 msgid "Open"
-msgstr ""
+msgstr "Åbn"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:87
+#: cui/ui/app.py:587 cui/ui/dialogs.py:87
 msgid "Next"
-msgstr ""
+msgstr "Næste"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:36
+#: cui/ui/app.py:587 cui/ui/dialogs.py:36
 msgid "Confirm"
-msgstr ""
+msgstr "Bekræft"
 
-#: cui/ui/app.py:587
+#: cui/ui/app.py:588
 msgid "Back"
-msgstr ""
+msgstr "Tilbage"
 
-#: cui/ui/app.py:589 cui/ui/app.py:626 cui/ui/dialogs.py:160
+#: cui/ui/app.py:590 cui/ui/app.py:627 cui/ui/dialogs.py:160
 #: cui/ui/dialogs.py:166 cui/ui/pages/web.py:166
 msgid "Login"
-msgstr ""
+msgstr "Log ind"
 
-#: cui/ui/app.py:592
+#: cui/ui/app.py:593
 msgid "Keyboard"
-msgstr ""
+msgstr "Tastatur"
 
-#: cui/ui/app.py:594
+#: cui/ui/app.py:595
 msgid "Color"
-msgstr ""
+msgstr "Farve"
 
-#: cui/ui/app.py:596 cui/ui/pages/tools.py:62
+#: cui/ui/app.py:597 cui/ui/pages/tools.py:62
 msgid "Exit"
-msgstr ""
+msgstr "Afslut"
 
-#: cui/ui/app.py:598 cui/ui/pages/web.py:245 cui/web/server.py:118
+#: cui/ui/app.py:599 cui/ui/pages/web.py:245 cui/web/server.py:118
 msgid "Log out"
-msgstr ""
+msgstr "Log ud"
 
-#: cui/ui/app.py:622
+#: cui/ui/app.py:623
 msgid "This page needs root privileges. Start grommunio-cui as root."
-msgstr ""
+msgstr "Denne side kræver root-rettigheder. Start grommunio-cui som root."
 
-#: cui/ui/app.py:625
+#: cui/ui/app.py:626
 msgid "Log in to view and change these settings."
-msgstr ""
+msgstr "Log ind for at se og ændre disse indstillinger."
 
-#: cui/ui/app.py:630
+#: cui/ui/app.py:631
 msgid "This page could not be displayed."
-msgstr ""
+msgstr "Denne side kunne ikke vises."
 
-#: cui/ui/app.py:784
+#: cui/ui/app.py:785
 msgid "Unexpected error"
-msgstr ""
+msgstr "Uventet fejl"
 
-#: cui/ui/app.py:858
+#: cui/ui/app.py:859
 msgid "Logged out."
-msgstr ""
+msgstr "Logget ud."
 
-#: cui/ui/app.py:877 cui/ui/app.py:887
+#: cui/ui/app.py:878 cui/ui/app.py:888
 msgid "Keyboard configuration"
 msgstr "Tastaturkonfiguration"
 
-#: cui/ui/app.py:878
+#: cui/ui/app.py:879
 msgid "Could not enumerate keymaps (is localectl installed?)."
-msgstr "Kunne ikke opliste tastaturlayouts (er localectl installeret?)."
-
-#: cui/ui/app.py:888
-msgid "Failed to set the keyboard layout."
 msgstr ""
+"Kunne ikke hente listen over tastaturlayouts (er localectl installeret?)."
 
-#: cui/ui/app.py:890
+#: cui/ui/app.py:889
+msgid "Failed to set the keyboard layout."
+msgstr "Kunne ikke indstille tastaturlayoutet."
+
+#: cui/ui/app.py:891
 #, python-format
 msgid "Keyboard layout set to %s."
-msgstr "Tastaturlayout sat til %s."
+msgstr "Tastaturlayoutet er indstillet til %s."
 
-#: cui/ui/app.py:894
+#: cui/ui/app.py:895
 msgid "Setting keyboard layout"
-msgstr ""
+msgstr "Indstiller tastaturlayout"
 
-#: cui/ui/app.py:898
+#: cui/ui/app.py:899
 msgid "Select keyboard layout"
 msgstr "Vælg tastaturlayout"
 
-#: cui/ui/app.py:905 cui/ui/pages/region.py:79
+#: cui/ui/app.py:906 cui/ui/pages/region.py:79
 msgid "Language configuration"
-msgstr ""
+msgstr "Sprogkonfiguration"
 
-#: cui/ui/app.py:906
+#: cui/ui/app.py:907
 msgid "Failed to set the system language."
-msgstr ""
+msgstr "Kunne ikke indstille systemsproget."
 
-#: cui/ui/app.py:912
+#: cui/ui/app.py:913
 #, python-format
 msgid "System language set to %s."
-msgstr ""
+msgstr "Systemsproget er indstillet til %s."
 
-#: cui/ui/app.py:914
+#: cui/ui/app.py:915
 msgid "Setting system language"
-msgstr ""
+msgstr "Indstiller systemsprog"
 
 #: cui/ui/dialogs.py:36 cui/ui/dialogs.py:70 cui/ui/dialogs.py:86
 #: cui/ui/dialogs.py:87 cui/ui/dialogs.py:161 cui/ui/dialogs.py:225
-#: cui/ui/pages/net.py:194 cui/ui/pages/net.py:284 cui/ui/pages/net.py:307
+#: cui/ui/pages/net.py:202 cui/ui/pages/net.py:292 cui/ui/pages/net.py:315
 msgid "Cancel"
-msgstr ""
+msgstr "Annuller"
 
 #: cui/ui/dialogs.py:48 cui/ui/dialogs.py:58
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: cui/ui/dialogs.py:150
 msgid "User"
-msgstr ""
+msgstr "Bruger"
 
 #: cui/ui/dialogs.py:151 cui/ui/pages/software.py:53
 msgid "Password"
-msgstr ""
+msgstr "Adgangskode"
 
 #: cui/ui/dialogs.py:155
 msgid "Log in to change settings."
-msgstr ""
+msgstr "Log ind for at ændre indstillinger."
 
 #: cui/ui/dialogs.py:185
 msgid "Checking credentials"
-msgstr ""
+msgstr "Kontrollerer loginoplysninger"
 
 #: cui/ui/dialogs.py:190
 msgid "Logging in is not possible: python3-pamela is not installed."
-msgstr ""
+msgstr "Det er ikke muligt at logge ind: python3-pamela er ikke installeret."
 
 #: cui/ui/dialogs.py:202
 msgid "Incorrect credentials. Access denied!"
-msgstr ""
+msgstr "Forkerte loginoplysninger. Adgang nægtet!"
 
 #: cui/ui/dialogs.py:225 cui/ui/dialogs.py:296
 msgid "Filter"
-msgstr ""
+msgstr "Filter"
 
 #: cui/ui/dialogs.py:225
 msgid "Apply"
-msgstr ""
+msgstr "Anvend"
 
 #: cui/ui/dialogs.py:294
 msgid "No matches"
-msgstr ""
+msgstr "Ingen resultater"
 
 #: cui/ui/pages/hostname.py:20
 msgid "The hostname must not be empty."
@@ -417,434 +423,446 @@ msgstr ""
 #: cui/ui/pages/hostname.py:52
 msgid "No hostname has been set yet. The current name is temporary."
 msgstr ""
+"Der er endnu ikke angivet et værtsnavn. Det nuværende navn er midlertidigt."
 
-#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:193 cui/ui/pages/net.py:306
+#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:201 cui/ui/pages/net.py:314
 #: cui/ui/pages/region.py:68 cui/ui/pages/software.py:57
 msgid "Save"
-msgstr ""
+msgstr "Gem"
 
 #: cui/ui/pages/hostname.py:71
 msgid "Failed to set the hostname."
-msgstr "Kunne ikke sætte værtsnavnet."
+msgstr "Kunne ikke indstille værtsnavnet."
 
 #: cui/ui/pages/hostname.py:74
 msgid "Hostname set, but /etc/hosts could not be updated."
-msgstr "Værtsnavnet er sat, men /etc/hosts kunne ikke opdateres."
+msgstr "Værtsnavnet er indstillet, men /etc/hosts kunne ikke opdateres."
 
 #: cui/ui/pages/hostname.py:81
 #, python-format
 msgid "Hostname set to %s."
-msgstr ""
+msgstr "Værtsnavnet er indstillet til %s."
 
 #: cui/ui/pages/hostname.py:84
 msgid "Setting hostname"
-msgstr ""
+msgstr "Indstiller værtsnavn"
 
 #: cui/ui/pages/__init__.py:22 cui/ui/pages/overview.py:223
 msgid "System"
-msgstr ""
+msgstr "System"
 
 #: cui/ui/pages/__init__.py:25
 msgid "Tools"
-msgstr ""
+msgstr "Værktøjer"
 
 #: cui/ui/pages/logs.py:164
 msgid "Logs"
-msgstr ""
+msgstr "Logfiler"
 
 #: cui/ui/pages/logs.py:167
 msgid "Messages of the grommunio services since the last boot."
-msgstr ""
+msgstr "Meddelelser fra grommunio-tjenesterne siden sidste opstart."
 
 #: cui/ui/pages/logs.py:174
 msgid "Service"
-msgstr ""
+msgstr "Tjeneste"
 
 #: cui/ui/pages/logs.py:174
 msgid "Lines"
-msgstr ""
+msgstr "Linjer"
 
 #: cui/ui/pages/logs.py:174
 msgid "Reload"
-msgstr ""
+msgstr "Genindlæs"
 
 #: cui/ui/pages/logs.py:194
 msgid "The Python module for the systemd journal is not installed."
-msgstr ""
+msgstr "Python-modulet til systemd-journalen er ikke installeret."
 
 #: cui/ui/pages/logs.py:197 cui/ui/pages/software.py:100 cui/ui/pages/web.py:62
 #: cui/ui/pages/web.py:207 cui/ui/pages/web.py:217 cui/ui/pages/web.py:227
 msgid "One moment, please ..."
-msgstr ""
+msgstr "Et øjeblik …"
 
 #: cui/ui/pages/logs.py:220
 #, python-format
 msgid "%d lines"
-msgstr ""
+msgstr "Linjer: %d"
 
 #: cui/ui/pages/logs.py:227
 msgid "No messages."
-msgstr ""
+msgstr "Ingen meddelelser."
 
-#: cui/ui/pages/net.py:36 cui/ui/pages/net.py:132
+#: cui/ui/pages/net.py:41 cui/ui/pages/net.py:140
 msgid "Create bond device"
-msgstr ""
+msgstr "Opret bond-enhed"
 
-#: cui/ui/pages/net.py:43
+#: cui/ui/pages/net.py:48
 msgid ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
 msgstr ""
+"Opret en ny bond-enhed. Vælg tilstanden, MIIMON-intervallet og mindst ét "
+"fysisk medlem."
 
-#: cui/ui/pages/net.py:46
+#: cui/ui/pages/net.py:51
 msgid "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
-msgstr ""
+msgstr "Én værdi pr. linje. CIDR til adresser; »<mål> via <gw>« til ruter."
 
-#: cui/ui/pages/net.py:48
+#: cui/ui/pages/net.py:53
 msgid "Interfaces, addresses, routes and name servers."
-msgstr ""
+msgstr "Grænseflader, adresser, ruter og navneservere."
 
-#: cui/ui/pages/net.py:96
+#: cui/ui/pages/net.py:101 cui/ui/pages/net.py:118
 msgid "static"
-msgstr ""
+msgstr "statisk"
 
-#: cui/ui/pages/net.py:117
-msgid "Interface"
-msgstr ""
-
-#: cui/ui/pages/net.py:117
-msgid "Type"
-msgstr ""
-
-#: cui/ui/pages/net.py:118 cui/ui/pages/web.py:72 cui/ui/pages/web.py:90
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:126 cui/ui/pages/web.py:72
+#: cui/ui/pages/web.py:90
 msgid "State"
-msgstr ""
+msgstr "Status"
 
-#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:158
-msgid "Addresses"
-msgstr ""
-
-#: cui/ui/pages/net.py:119 cui/ui/pages/net.py:295
-msgid "Mode"
-msgstr ""
-
-#: cui/ui/pages/net.py:121
-msgid "No network interfaces found."
-msgstr ""
-
-#: cui/ui/pages/net.py:124
-msgid "no IPv4"
-msgstr ""
-
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "up"
-msgstr ""
+msgstr "oppe"
 
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "down"
-msgstr ""
+msgstr "nede"
 
-#: cui/ui/pages/net.py:136
+#: cui/ui/pages/net.py:112 cui/ui/pages/net.py:114 cui/ui/pages/net.py:125
+msgid "Interface"
+msgstr "Grænseflade"
+
+#: cui/ui/pages/net.py:116 cui/ui/pages/net.py:125
+msgid "Type"
+msgstr "Type"
+
+#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:127 cui/ui/pages/net.py:303
+msgid "Mode"
+msgstr "Tilstand"
+
+#: cui/ui/pages/net.py:126 cui/ui/pages/net.py:166
+msgid "Addresses"
+msgstr "Adresser"
+
+#: cui/ui/pages/net.py:129
+msgid "No network interfaces found."
+msgstr "Ingen netværksgrænseflader fundet."
+
+#: cui/ui/pages/net.py:132
+msgid "no IPv4"
+msgstr "ingen IPv4"
+
+#: cui/ui/pages/net.py:144
 msgid "Interfaces"
-msgstr ""
+msgstr "Grænseflader"
 
-#: cui/ui/pages/net.py:138
+#: cui/ui/pages/net.py:146
 msgid "Default gateway"
-msgstr ""
+msgstr "Standardgateway"
 
-#: cui/ui/pages/net.py:140 cui/ui/pages/net.py:166
+#: cui/ui/pages/net.py:148 cui/ui/pages/net.py:174
 msgid "DNS servers"
-msgstr ""
+msgstr "DNS-servere"
 
-#: cui/ui/pages/net.py:142
+#: cui/ui/pages/net.py:150
 msgid "Backend"
-msgstr ""
+msgstr "Backend"
 
-#: cui/ui/pages/net.py:143
+#: cui/ui/pages/net.py:151
 msgid "Routes and name servers"
-msgstr ""
+msgstr "Ruter og navneservere"
 
-#: cui/ui/pages/net.py:159
+#: cui/ui/pages/net.py:167 cui/ui/pages/net.py:222
 msgid "Gateway IPv4"
-msgstr ""
+msgstr "Gateway IPv4"
 
-#: cui/ui/pages/net.py:160
+#: cui/ui/pages/net.py:168 cui/ui/pages/net.py:223
 msgid "Gateway IPv6"
-msgstr ""
+msgstr "Gateway IPv6"
 
-#: cui/ui/pages/net.py:162
+#: cui/ui/pages/net.py:170
 msgid "Static routes"
-msgstr ""
+msgstr "Statiske ruter"
 
-#: cui/ui/pages/net.py:175
+#: cui/ui/pages/net.py:183
 msgid "Device"
-msgstr ""
+msgstr "Enhed"
 
-#: cui/ui/pages/net.py:187
+#: cui/ui/pages/net.py:195
 #, python-format
 msgid "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
 msgstr ""
+"Bond-tilstand: %(mode)s   MIIMON: %(miimon)d ms   Medlemmer: %(members)s"
 
-#: cui/ui/pages/net.py:190
+#: cui/ui/pages/net.py:198
 msgid "(none)"
-msgstr ""
+msgstr "(ingen)"
 
-#: cui/ui/pages/net.py:210
+#: cui/ui/pages/net.py:218
 #, python-format
 msgid "Invalid address '%(addr)s': %(err)s"
-msgstr ""
-
-#: cui/ui/pages/net.py:219
-#, python-format
-msgid "Invalid %(label)s '%(gw)s': %(err)s"
-msgstr ""
+msgstr "Ugyldig adresse »%(addr)s«: %(err)s"
 
 #: cui/ui/pages/net.py:227
 #, python-format
-msgid "Invalid route '%(line)s': %(err)s"
-msgstr ""
+msgid "Invalid %(label)s '%(gw)s': %(err)s"
+msgstr "Ugyldig %(label)s »%(gw)s«: %(err)s"
 
-#: cui/ui/pages/net.py:237
+#: cui/ui/pages/net.py:235
+#, python-format
+msgid "Invalid route '%(line)s': %(err)s"
+msgstr "Ugyldig rute »%(line)s«: %(err)s"
+
+#: cui/ui/pages/net.py:245
 #, python-format
 msgid "Invalid DNS server '%(d)s': %(err)s"
-msgstr ""
+msgstr "Ugyldig DNS-server »%(d)s«: %(err)s"
 
-#: cui/ui/pages/net.py:266
+#: cui/ui/pages/net.py:274
 msgid "Network configuration"
-msgstr ""
+msgstr "Netværkskonfiguration"
 
-#: cui/ui/pages/net.py:267
+#: cui/ui/pages/net.py:275
 msgid "Failed to write the interface configuration."
-msgstr ""
+msgstr "Kunne ikke skrive grænsefladens konfiguration."
 
-#: cui/ui/pages/net.py:269
+#: cui/ui/pages/net.py:277
 #, python-format
 msgid "Interface %(iface)s saved."
-msgstr ""
+msgstr "Grænsefladen %(iface)s er gemt."
 
-#: cui/ui/pages/net.py:272 cui/ui/pages/net.py:347
+#: cui/ui/pages/net.py:280 cui/ui/pages/net.py:355
 msgid "Applying network configuration"
-msgstr ""
-
-#: cui/ui/pages/net.py:282
-msgid "No physical interfaces available for bonding."
-msgstr ""
+msgstr "Anvender netværkskonfiguration"
 
 #: cui/ui/pages/net.py:290
-msgid "Bond name"
-msgstr ""
+msgid "No physical interfaces available for bonding."
+msgstr "Ingen fysiske grænseflader er tilgængelige til bonding."
 
-#: cui/ui/pages/net.py:291
-msgid "MIIMON (ms)"
-msgstr ""
+#: cui/ui/pages/net.py:298
+msgid "Bond name"
+msgstr "Bond-navn"
 
 #: cui/ui/pages/net.py:299
-msgid "Members"
-msgstr ""
+msgid "MIIMON (ms)"
+msgstr "MIIMON (ms)"
 
-#: cui/ui/pages/net.py:317
-msgid "Bond name must look like 'bond0', 'bond1', ..."
-msgstr ""
+#: cui/ui/pages/net.py:307
+msgid "Members"
+msgstr "Medlemmer"
 
 #: cui/ui/pages/net.py:325
+msgid "Bond name must look like 'bond0', 'bond1', ..."
+msgstr "Bond-navnet skal have formen »bond0«, »bond1«, …"
+
+#: cui/ui/pages/net.py:333
 msgid "MIIMON must be a positive integer (milliseconds)."
-msgstr ""
+msgstr "MIIMON skal være et positivt heltal (millisekunder)."
 
-#: cui/ui/pages/net.py:331 cui/ui/pages/net.py:340
+#: cui/ui/pages/net.py:339 cui/ui/pages/net.py:348
 msgid "Bond creation"
-msgstr ""
+msgstr "Oprettelse af bond"
 
-#: cui/ui/pages/net.py:332
+#: cui/ui/pages/net.py:340
 msgid "Select at least one physical member."
-msgstr ""
+msgstr "Vælg mindst ét fysisk medlem."
 
-#: cui/ui/pages/net.py:341
+#: cui/ui/pages/net.py:349
 msgid "Failed to create the bond device."
-msgstr ""
+msgstr "Kunne ikke oprette bond-enheden."
 
-#: cui/ui/pages/net.py:343
+#: cui/ui/pages/net.py:351
 #, python-format
 msgid "Bond %(name)s created with %(count)d members."
-msgstr ""
+msgstr "Bond %(name)s er oprettet (medlemmer: %(count)d)."
 
 #: cui/ui/pages/overview.py:50
 msgid "Overview"
-msgstr ""
+msgstr "Oversigt"
 
 #: cui/ui/pages/overview.py:56
 msgid "There are still some tasks missing to run/use grommunio."
-msgstr ""
+msgstr "Der mangler stadig nogle opgaver, før grommunio kan bruges."
 
 #: cui/ui/pages/overview.py:57
 msgid "grommunio is set up on this system."
-msgstr ""
+msgstr "grommunio er sat op på dette system."
 
 #: cui/ui/pages/overview.py:87 cui/ui/pages/overview.py:92
 #: cui/ui/pages/overview.py:95 cui/ui/pages/overview.py:111
 #: cui/ui/pages/web.py:29 cui/ui/pages/web.py:84 cui/ui/pages/web.py:130
 #: cui/ui/pages/web.py:194 cui/ui/pages/web.py:222
 msgid "Web console"
-msgstr ""
+msgstr "Webkonsol"
 
 #: cui/ui/pages/overview.py:88 cui/ui/pages/overview.py:99
 #: cui/ui/pages/web.py:141 cui/ui/pages/web.py:146 cui/web/server.py:113
 msgid "One-time password"
-msgstr ""
+msgstr "Engangskode"
 
 #: cui/ui/pages/overview.py:101 cui/ui/pages/web.py:143
 #, python-format
 msgid "works once, until %s"
-msgstr ""
+msgstr "gælder én gang, indtil %s"
 
 #: cui/ui/pages/overview.py:106 cui/ui/pages/web.py:160
 msgid "Show one-time password"
-msgstr ""
+msgstr "Vis engangskode"
 
 #: cui/ui/pages/overview.py:119
 msgid "Set system password"
-msgstr ""
+msgstr "Angiv systemadgangskode"
 
 #: cui/ui/pages/overview.py:120
 msgid "Configure network"
-msgstr ""
+msgstr "Konfigurer netværk"
 
 #: cui/ui/pages/overview.py:121
 msgid "Set hostname"
-msgstr ""
+msgstr "Angiv værtsnavn"
 
 #: cui/ui/pages/overview.py:122
 msgid "Run setup wizard"
-msgstr ""
+msgstr "Kør opsætningsguiden"
 
 #: cui/ui/pages/overview.py:154
 msgid "Ready"
-msgstr ""
+msgstr "Klar"
 
 #: cui/ui/pages/overview.py:156
 msgid "Action needed"
-msgstr ""
+msgstr "Handling påkrævet"
 
 #: cui/ui/pages/overview.py:158
 msgid "Warning"
-msgstr ""
+msgstr "Advarsel"
 
 #: cui/ui/pages/overview.py:159 cui/ui/pages/passwords.py:89
 #: cui/ui/pages/setup.py:43
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: cui/ui/pages/overview.py:160
 #, python-format
 msgid "%(passed)d of %(all)d checks passed"
-msgstr ""
+msgstr "Kontroller bestået: %(passed)d af %(all)d"
 
 #: cui/ui/pages/overview.py:165 cui/ui/pages/web.py:93 cui/ui/pages/web.py:96
 msgid "Address"
-msgstr ""
+msgstr "Adresse"
 
 #: cui/ui/pages/overview.py:170
 msgid "Web interface"
-msgstr ""
+msgstr "Webgrænseflade"
 
 #: cui/ui/pages/overview.py:172
 msgid "after setup"
-msgstr ""
+msgstr "efter opsætning"
 
 #: cui/ui/pages/overview.py:174
 msgid "nginx is not running."
-msgstr ""
+msgstr "nginx kører ikke."
 
 #: cui/ui/pages/overview.py:179
 msgid "Administration"
-msgstr ""
+msgstr "Administration"
 
 #: cui/ui/pages/overview.py:202
 msgid "Setup"
-msgstr ""
+msgstr "Opsætning"
 
 #: cui/ui/pages/overview.py:209
 msgid "Version"
-msgstr ""
+msgstr "Version"
 
 #: cui/ui/pages/overview.py:210
 msgid "Kernel"
-msgstr ""
+msgstr "Kerne"
 
 #: cui/ui/pages/overview.py:211
 msgid "Processor"
-msgstr ""
+msgstr "Processor"
 
 #: cui/ui/pages/overview.py:212
 msgid "Memory"
-msgstr ""
+msgstr "Hukommelse"
 
 #: cui/ui/pages/overview.py:213
 msgid "Load"
-msgstr ""
+msgstr "Belastning"
 
 #: cui/ui/pages/overview.py:214
 msgid "Running since"
-msgstr ""
+msgstr "I drift siden"
 
 #: cui/ui/pages/overview.py:215
 msgid "Last login"
-msgstr ""
+msgstr "Seneste login"
+
+#: cui/ui/pages/overview.py:215
+msgid "Unknown"
+msgstr "Ukendt"
 
 #: cui/ui/pages/overview.py:228
 #, python-format
 msgid "%(used)s of %(total)s"
-msgstr ""
+msgstr "%(used)s af %(total)s"
 
 #: cui/ui/pages/passwords.py:28
 msgid "New password"
-msgstr ""
+msgstr "Ny adgangskode"
 
 #: cui/ui/pages/passwords.py:30
 msgid "Repeat password"
-msgstr ""
+msgstr "Gentag adgangskode"
 
 #: cui/ui/pages/passwords.py:36
 msgid "Change password"
-msgstr ""
+msgstr "Skift adgangskode"
 
 #: cui/ui/pages/passwords.py:44
 msgid "The password must not be empty."
-msgstr ""
+msgstr "Adgangskoden må ikke være tom."
 
 #: cui/ui/pages/passwords.py:49
 msgid "The passwords do not match."
-msgstr ""
+msgstr "Adgangskoderne er ikke ens."
 
 #: cui/ui/pages/passwords.py:58
 msgid "The password could not be changed."
-msgstr ""
+msgstr "Adgangskoden kunne ikke ændres."
 
 #: cui/ui/pages/passwords.py:69
 msgid "Changing password"
-msgstr ""
+msgstr "Skifter adgangskode"
 
 #: cui/ui/pages/passwords.py:82
 msgid ""
 "Password of the system user root. It protects this console and the web "
 "console."
 msgstr ""
+"Adgangskoden til systembrugeren root. Den beskytter denne konsol og "
+"webkonsollen."
 
 #: cui/ui/pages/passwords.py:96
 msgid "System password changed."
-msgstr ""
+msgstr "Systemadgangskoden er ændret."
 
 #: cui/ui/pages/passwords.py:105
 msgid "Admin password"
-msgstr ""
+msgstr "Admin-adgangskode"
 
 #: cui/ui/pages/passwords.py:108
 msgid ""
 "Password of the administrator account of the administration web interface."
 msgstr ""
+"Adgangskoden til administratorkontoen i webgrænsefladen til administration."
 
 #: cui/ui/pages/passwords.py:114
 msgid "grommunio-admin is not installed."
-msgstr ""
+msgstr "grommunio-admin er ikke installeret."
 
 #: cui/ui/pages/passwords.py:122
 #, python-format
@@ -852,107 +870,111 @@ msgid ""
 "grommunio-admin on this system is too old for this. Update the system under "
 "\"%s\" and try again."
 msgstr ""
+"grommunio-admin på dette system er for gammel til dette. Opdater systemet "
+"under »%s«, og prøv igen."
 
 #: cui/ui/pages/passwords.py:124 cui/ui/pages/software.py:26
 msgid "Repository & updates"
-msgstr ""
+msgstr "Pakker og opdatering"
 
 #: cui/ui/pages/passwords.py:128
 msgid "Admin password changed."
-msgstr ""
+msgstr "Admin-adgangskoden er ændret."
 
 #: cui/ui/pages/region.py:28
 msgid "Time & language"
-msgstr ""
+msgstr "Tid og sprog"
 
 #: cui/ui/pages/region.py:31
 msgid "Language, keyboard layout, time zone and time servers."
-msgstr ""
+msgstr "Sprog, tastaturlayout, tidszone og tidsservere."
 
 #: cui/ui/pages/region.py:48
 msgid "System language"
-msgstr ""
+msgstr "Systemsprog"
 
 #: cui/ui/pages/region.py:50
 msgid "Keyboard layout"
-msgstr ""
+msgstr "Tastaturlayout"
 
 #: cui/ui/pages/region.py:52
 msgid "Language"
-msgstr ""
+msgstr "Sprog"
 
 #: cui/ui/pages/region.py:54
 msgid "Timezone"
-msgstr ""
+msgstr "Tidszone"
 
 #: cui/ui/pages/region.py:56
 msgid "Current time"
-msgstr ""
+msgstr "Aktuel tid"
 
 #: cui/ui/pages/region.py:60
 msgid "Date and time"
-msgstr ""
+msgstr "Dato og klokkeslæt"
 
 #: cui/ui/pages/region.py:63
 msgid "Insert the NTP servers separated by <SPACE> char."
-msgstr ""
+msgstr "Angiv NTP-serverne adskilt af mellemrum."
 
 #: cui/ui/pages/region.py:69 cui/ui/pages/region.py:125
 msgid "Time servers"
-msgstr ""
+msgstr "Tidsservere"
 
 #: cui/ui/pages/region.py:80
 msgid "Could not enumerate available locales (is localectl installed?)."
 msgstr ""
+"Kunne ikke hente listen over tilgængelige locales (er localectl "
+"installeret?)."
 
 #: cui/ui/pages/region.py:88
 msgid "Select system language"
-msgstr ""
+msgstr "Vælg systemsprog"
 
 #: cui/ui/pages/region.py:93 cui/ui/pages/region.py:103
 msgid "Timezone configuration"
-msgstr ""
+msgstr "Tidszonekonfiguration"
 
 #: cui/ui/pages/region.py:94
 msgid "Could not enumerate timezones (is timedatectl installed?)."
-msgstr ""
+msgstr "Kunne ikke hente listen over tidszoner (er timedatectl installeret?)."
 
 #: cui/ui/pages/region.py:104
 msgid "Failed to set the system timezone."
-msgstr ""
+msgstr "Kunne ikke indstille systemets tidszone."
 
 #: cui/ui/pages/region.py:107
 #, python-format
 msgid "System timezone set to %s."
-msgstr ""
+msgstr "Systemets tidszone er indstillet til %s."
 
 #: cui/ui/pages/region.py:110
 msgid "Setting timezone"
-msgstr ""
+msgstr "Indstiller tidszone"
 
 #: cui/ui/pages/region.py:114
 msgid "Select system timezone"
-msgstr ""
+msgstr "Vælg systemets tidszone"
 
 #: cui/ui/pages/region.py:119
 msgid "Enter at least one time server."
-msgstr ""
+msgstr "Angiv mindst én tidsserver."
 
 #: cui/ui/pages/region.py:126
 msgid "The time servers could not be saved."
-msgstr ""
+msgstr "Tidsserverne kunne ikke gemmes."
 
 #: cui/ui/pages/region.py:128
 msgid "Time servers saved."
-msgstr ""
+msgstr "Tidsserverne er gemt."
 
 #: cui/ui/pages/region.py:132
 msgid "Saving time servers"
-msgstr ""
+msgstr "Gemmer tidsservere"
 
 #: cui/ui/pages/setup.py:33
 msgid "Setup wizard"
-msgstr ""
+msgstr "Opsætningsguide"
 
 #: cui/ui/pages/setup.py:36
 msgid ""
@@ -960,137 +982,143 @@ msgid ""
 "grommunio databases, TLS certificates, services and the administration web "
 "user interface."
 msgstr ""
+"Kører grommunio-setup-scriptet til den første konfiguration af grommunio-"
+"databaser, TLS-certifikater, tjenester og webgrænsefladen til administration."
 
 #: cui/ui/pages/setup.py:46
 msgid "grommunio-setup is not installed."
-msgstr ""
+msgstr "grommunio-setup er ikke installeret."
 
 #: cui/ui/pages/setup.py:48
 msgid "Run setup wizard again"
-msgstr ""
+msgstr "Kør opsætningsguiden igen"
 
 #: cui/ui/pages/setup.py:48
 msgid "Start setup wizard"
-msgstr ""
+msgstr "Start opsætningsguiden"
 
 #: cui/ui/pages/software.py:29
 msgid "Source of the grommunio packages and system updates."
-msgstr ""
+msgstr "Kilde til grommunio-pakkerne og systemopdateringerne."
 
 #: cui/ui/pages/software.py:42
 msgid "Use \"community\" repository"
-msgstr ""
+msgstr "Brug pakkearkivet »community«"
 
 #: cui/ui/pages/software.py:45
 msgid "Use \"supported\" repository"
-msgstr ""
+msgstr "Brug pakkearkivet »supported«"
 
 #: cui/ui/pages/software.py:52
 msgid "Username"
-msgstr ""
+msgstr "Brugernavn"
 
 #: cui/ui/pages/software.py:59
 msgid "Repository"
-msgstr ""
+msgstr "Pakkearkiv"
 
 #: cui/ui/pages/software.py:62
 msgid ""
 "Executes the system package manager for the installation of newer component "
 "versions."
 msgstr ""
+"Kører systemets pakkehåndtering for at installere nyere versioner af "
+"komponenterne."
 
 #: cui/ui/pages/software.py:66
 msgid "Update the system"
-msgstr ""
+msgstr "Opdater systemet"
 
 #: cui/ui/pages/software.py:67
 msgid "Updates"
-msgstr ""
+msgstr "Opdateringer"
 
 #: cui/ui/pages/software.py:84
 msgid "Enter the username."
-msgstr ""
+msgstr "Angiv brugernavnet."
 
 #: cui/ui/pages/software.py:86
 msgid "Enter the password."
-msgstr ""
+msgstr "Angiv adgangskoden."
 
 #: cui/ui/pages/software.py:97
 msgid "Software repository selection"
-msgstr ""
+msgstr "Valg af pakkearkiv"
 
 #: cui/ui/pages/software.py:109
 msgid "System update"
-msgstr ""
+msgstr "Systemopdatering"
 
 #: cui/ui/pages/software.py:110
 msgid "No supported package manager (zypper, dnf, apt-get) was found."
 msgstr ""
+"Der blev ikke fundet nogen understøttet pakkehåndtering (zypper, dnf, apt-"
+"get)."
 
 #: cui/ui/pages/software.py:115
 #, python-format
 msgid "Please wait while %s is invoked."
-msgstr ""
+msgstr "Vent, mens %s køres."
 
 #: cui/ui/pages/software.py:119
 msgid "The update has been cancelled."
-msgstr ""
+msgstr "Opdateringen er blevet annulleret."
 
 #: cui/ui/pages/software.py:122
 msgid "Press ENTER to return to the CUI."
-msgstr ""
+msgstr "Tryk på Enter for at vende tilbage til CUI."
 
 #: cui/ui/pages/tools.py:21
 msgid "Terminal"
-msgstr ""
+msgstr "Terminal"
 
 #: cui/ui/pages/tools.py:24
 msgid "Starts terminal for advanced system configuration."
-msgstr ""
+msgstr "Starter en terminal til avanceret systemkonfiguration."
 
 #: cui/ui/pages/tools.py:29 cui/ui/pages/tools.py:38
 msgid "To return to the CUI, issue the `exit` command."
-msgstr ""
+msgstr "Kør kommandoen `exit` for at vende tilbage til CUI."
 
 #: cui/ui/pages/tools.py:32
 msgid "Open terminal"
-msgstr ""
+msgstr "Åbn terminal"
 
 #: cui/ui/pages/tools.py:53
 msgid "Power"
-msgstr ""
+msgstr "Tænd/sluk"
 
 #: cui/ui/pages/tools.py:56
 msgid "Restart or power off this system."
-msgstr ""
+msgstr "Genstart eller sluk dette system."
 
 #: cui/ui/pages/tools.py:59 cui/ui/pages/tools.py:67
 msgid "Reboot"
-msgstr ""
+msgstr "Genstart"
 
 #: cui/ui/pages/tools.py:60 cui/ui/pages/tools.py:72 cui/ui/pages/tools.py:73
 msgid "Shutdown"
-msgstr ""
+msgstr "Luk ned"
 
 #: cui/ui/pages/tools.py:67
 msgid "The system will restart now."
-msgstr ""
+msgstr "Systemet genstarter nu."
 
 #: cui/ui/pages/tools.py:72
 msgid "The system will shut down and power off."
-msgstr ""
+msgstr "Systemet lukker ned og slukker."
 
 #: cui/ui/pages/web.py:32
 msgid "This console in a web browser, over an encrypted connection."
-msgstr ""
+msgstr "Denne konsol i en webbrowser via en krypteret forbindelse."
 
 #: cui/ui/pages/web.py:65
 msgid "The web console is not installed on this system."
-msgstr ""
+msgstr "Webkonsollen er ikke installeret på dette system."
 
 #: cui/ui/pages/web.py:72
 msgid "off"
-msgstr ""
+msgstr "fra"
 
 #: cui/ui/pages/web.py:75
 #, python-format
@@ -1098,154 +1126,173 @@ msgid ""
 "Once switched on, the web console starts with the system and listens on port "
 "%d."
 msgstr ""
+"Når webkonsollen er slået til, starter den sammen med systemet og lytter på "
+"port %d."
 
 #: cui/ui/pages/web.py:79
 msgid "It is switched on but does not run; see Logs, grommunio-cui-web."
-msgstr ""
+msgstr "Den er slået til, men kører ikke; se Logfiler, grommunio-cui-web."
 
 #: cui/ui/pages/web.py:83
 msgid "Switch on"
-msgstr ""
+msgstr "Slå til"
 
 #: cui/ui/pages/web.py:90
 msgid "on"
-msgstr ""
+msgstr "til"
 
 #: cui/ui/pages/web.py:101 cui/ui/pages/web.py:212
 msgid "Firewall"
-msgstr ""
+msgstr "Firewall"
 
 #: cui/ui/pages/web.py:102
 #, python-format
 msgid "%(firewall)s blocks port %(port)d."
-msgstr ""
+msgstr "%(firewall)s blokerer port %(port)d."
 
 #: cui/ui/pages/web.py:105 cui/ui/pages/web.py:109
 msgid "Certificate"
-msgstr ""
+msgstr "Certifikat"
 
 #: cui/ui/pages/web.py:106
 msgid ""
 "self-signed: the browser warns about it. Compare the fingerprint it shows "
 "with this one:"
 msgstr ""
+"selvsigneret: browseren advarer om det. Sammenlign det fingeraftryk, den "
+"viser, med dette:"
 
 #: cui/ui/pages/web.py:110
 msgid ""
 "the certificate of grommunio (from the setup). If the browser warns about "
 "it, compare the fingerprint it shows with this one:"
 msgstr ""
+"grommunios certifikat (fra opsætningen). Hvis browseren advarer om det, så "
+"sammenlign det fingeraftryk, den viser, med dette:"
 
 #: cui/ui/pages/web.py:117
 msgid "Session"
-msgstr ""
+msgstr "Session"
 
 #: cui/ui/pages/web.py:118
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter."
 msgstr ""
+"En kommando, der er startet i webkonsollen, kører stadig (en opdatering, "
+"opsætningsguiden eller en shell) eller venter på Enter."
 
 #: cui/ui/pages/web.py:124
 msgid "Open port"
-msgstr ""
+msgstr "Åbn port"
 
 #: cui/ui/pages/web.py:126 cui/ui/pages/web.py:231 cui/ui/pages/web.py:234
 msgid "End it"
-msgstr ""
+msgstr "Afslut den"
 
 #: cui/ui/pages/web.py:127 cui/ui/pages/web.py:181
 msgid "Switch off"
-msgstr ""
+msgstr "Slå fra"
 
 #: cui/ui/pages/web.py:136
 msgid ""
 "root has no password yet, so the web console asks for a one-time password. "
 "Each one works once, for 15 minutes."
 msgstr ""
+"root har endnu ingen adgangskode, så webkonsollen beder om en engangskode. "
+"Hver kode gælder én gang, i 15 minutter."
 
 #: cui/ui/pages/web.py:147
 msgid "shown here when you ask for one"
-msgstr ""
+msgstr "vises her, når du beder om en"
 
 #: cui/ui/pages/web.py:153 cui/ui/pages/web.py:156
 msgid "Logged in"
-msgstr ""
+msgstr "Logget ind"
 
 #: cui/ui/pages/web.py:153
 msgid "nobody"
-msgstr ""
+msgstr "ingen"
 
 #: cui/ui/pages/web.py:156
 #, python-format
 msgid "from %(address)s since %(time)s"
-msgstr ""
+msgstr "fra %(address)s siden %(time)s"
 
 #: cui/ui/pages/web.py:163 cui/ui/pages/web.py:242
 msgid "Log out web user"
-msgstr ""
+msgstr "Log webbruger ud"
 
 #: cui/ui/pages/web.py:175
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter. Switching off ends it."
 msgstr ""
+"En kommando, der er startet i webkonsollen, kører stadig (en opdatering, "
+"opsætningsguiden eller en shell) eller venter på Enter. Når webkonsollen "
+"slås fra, afsluttes kommandoen."
 
 #: cui/ui/pages/web.py:179
 msgid "The web console stops, and whoever is logged in to it is logged out."
 msgstr ""
+"Webkonsollen stopper, og den, der er logget ind på den, bliver logget ud."
 
 #: cui/ui/pages/web.py:191
 msgid "The web console could not be switched on."
-msgstr ""
+msgstr "Webkonsollen kunne ikke slås til."
 
 #: cui/ui/pages/web.py:193
 msgid "The web console could not be switched off."
-msgstr ""
+msgstr "Webkonsollen kunne ikke slås fra."
 
 #: cui/ui/pages/web.py:213
 msgid "The port could not be opened."
-msgstr ""
+msgstr "Porten kunne ikke åbnes."
 
 #: cui/ui/pages/web.py:232
 msgid ""
 "Ends the command started in the web console, as if its terminal were closed. "
 "An update ended this way may leave the system half updated."
 msgstr ""
+"Afslutter den kommando, der er startet i webkonsollen, som om dens terminal "
+"blev lukket. En opdatering, der afsluttes på denne måde, kan efterlade "
+"systemet halvt opdateret."
 
 #: cui/ui/pages/web.py:239
 msgid "The web user has been logged out."
-msgstr ""
+msgstr "Webbrugeren er blevet logget ud."
 
 #: cui/ui/pages/web.py:243
 msgid ""
 "The browser has to log in again. Programs started from the web console, such "
 "as an update, are left to finish."
 msgstr ""
+"Browseren skal logge ind igen. Programmer, der er startet fra webkonsollen, "
+"f.eks. en opdatering, får lov at køre færdig."
 
-#: cui/util.py:190
+#: cui/util.py:246
 msgid "No name found"
-msgstr ""
+msgstr "Intet navn fundet"
 
-#: cui/util.py:191 cui/util.py:200
+#: cui/util.py:247 cui/util.py:256
 msgid "No version detectable"
-msgstr ""
+msgstr "Ukendt version"
 
 #: cui/web/server.py:103
 msgid "grommunio console"
-msgstr ""
+msgstr "grommunio-konsol"
 
 #: cui/web/server.py:104 cui/web/server.py:105
 msgid "Log in"
-msgstr ""
+msgstr "Log ind"
 
 #: cui/web/server.py:106
 msgid "Log in with the password of the system user root."
-msgstr ""
+msgstr "Log ind med adgangskoden til systembrugeren root."
 
 #: cui/web/server.py:107
 msgid "Password of root"
-msgstr ""
+msgstr "Adgangskode til root"
 
 #: cui/web/server.py:109
 msgid ""
@@ -1254,6 +1301,10 @@ msgid ""
 "password\" on the start page or under Tools, Web console; or run \"grommunio-"
 "cui --web-otp\" as root."
 msgstr ""
+"Systembrugeren root har endnu ingen adgangskode, så webkonsollen beder om en "
+"engangskode. Vælg »Vis engangskode« på startsiden eller under Værktøjer, "
+"Webkonsol på denne servers konsol, eller kør »grommunio-cui --web-otp« som "
+"root."
 
 #: cui/web/server.py:115
 msgid ""
@@ -1261,91 +1312,74 @@ msgid ""
 "shows its fingerprint under Tools, Web console. Compare it with the one your "
 "browser shows before you log in."
 msgstr ""
+"Hvis din browser advarede om certifikatet: Denne servers konsol viser "
+"certifikatets fingeraftryk under Værktøjer, Webkonsol. Sammenlign det med "
+"det, din browser viser, før du logger ind."
 
 #: cui/web/server.py:119
 msgid "The connection was lost. Connecting again ..."
-msgstr ""
+msgstr "Forbindelsen blev afbrudt. Opretter forbindelse igen …"
 
 #: cui/web/server.py:120
 msgid "If this persists, load the page again."
-msgstr ""
+msgstr "Hvis det fortsætter, så genindlæs siden."
 
 #: cui/web/server.py:121
 msgid "Load again"
-msgstr ""
+msgstr "Genindlæs"
 
 #: cui/web/server.py:122
 msgid "The console has been closed."
-msgstr ""
+msgstr "Konsollen er blevet lukket."
 
 #: cui/web/server.py:123
 msgid "Start again"
-msgstr ""
+msgstr "Start igen"
 
 #: cui/web/server.py:124
 msgid "The console has been opened in another window."
-msgstr ""
+msgstr "Konsollen er blevet åbnet i et andet vindue."
 
 #: cui/web/server.py:125
 msgid "Use it here"
-msgstr ""
+msgstr "Brug den her"
 
 #: cui/web/server.py:126
 msgid ""
 "A console started by an earlier version is still running a command. Finish "
 "it on the console of the server, or wait until it is done, then try again."
 msgstr ""
+"En konsol, der er startet af en tidligere version, kører stadig en kommando. "
+"Afslut den på serverens konsol, eller vent, til den er færdig, og prøv så "
+"igen."
 
 #: cui/web/server.py:129
 msgid "The server cannot be reached."
-msgstr ""
+msgstr "Serveren kan ikke nås."
 
 #: cui/web/server.py:130
 msgid "Try again"
-msgstr ""
+msgstr "Prøv igen"
 
 #: cui/web/server.py:131
 msgid "The password is not correct."
-msgstr ""
+msgstr "Adgangskoden er forkert."
 
 #: cui/web/server.py:132
 msgid ""
 "The one-time password is not correct, has been used, or is older than 15 "
 "minutes."
 msgstr ""
+"Engangskoden er forkert, er allerede brugt eller er ældre end 15 minutter."
 
 #: cui/web/server.py:134
 #, python-format
 msgid "Too many failed attempts. Try again in %d seconds."
-msgstr ""
+msgstr "For mange mislykkede forsøg. Prøv igen om %d s."
 
 #: cui/web/server.py:135
 msgid ""
 "Logging in is not possible: python3-pamela is not installed on this server."
 msgstr ""
-
-#~ msgid ""
-#~ "Opens a dialog for selecting the console keyboard layout via localectl."
-#~ msgstr ""
-#~ "Åbner en dialog til valg af konsollens tastaturlayout via localectl."
-
-#~ msgid "Change hostname"
-#~ msgstr "Skift værtsnavn"
-
-#~ msgid "Opens a dialog for changing the system hostname via hostnamectl."
-#~ msgstr "Åbner en dialog til ændring af systemets værtsnavn via hostnamectl."
-
-#~ msgid "Idle"
-#~ msgstr "Tomgang"
-
-#~ msgid "Opening keyboard layout selection"
-#~ msgstr "Åbner valg af tastaturlayout"
-
-#~ msgid "Opening hostname configuration"
-#~ msgstr "Åbner konfiguration af værtsnavn"
-
-#~ msgid "Hostname: "
-#~ msgstr "Værtsnavn: "
-
-#~ msgid "Configure hostname"
-#~ msgstr "Konfigurer værtsnavn"
+"Det er ikke muligt at logge ind: python3-pamela er ikke installeret på denne "
+"server."

@@ -1,15 +1,13 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# Catalan translation of grommunio-cui.
+# Copyright (C) 2026 grommunio GmbH
+# This file is distributed under the same license as the grommunio-cui package.
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: grommunio-cui 2.0\n"
 "Report-Msgid-Bugs-To: dev@grommunio.com\n"
-"POT-Creation-Date: 2026-12-10 16:16+0100\n"
-"PO-Revision-Date: 2025-05-01 05:29+0000\n"
-"Last-Translator: Roger VC <rogervilarasau@gmail.com>\n"
+"POT-Creation-Date: 2026-12-17 15:03+0100\n"
+"PO-Revision-Date: 2026-12-17 15:09+0100\n"
+"Last-Translator: grommunio <dev@grommunio.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/grommunio/"
 "grommunio-cui/ca/>\n"
 "Language: ca\n"
@@ -22,73 +20,77 @@ msgstr ""
 #: cui/__init__.py:20
 #, python-format
 msgid "Usage: %s [OPTIONS]"
-msgstr ""
+msgstr "Ús: %s [OPCIONS]"
 
 #: cui/__init__.py:21
 msgid "\tOPTIONS:"
-msgstr ""
+msgstr "\tOPCIONS:"
 
 #: cui/__init__.py:22
 msgid "\t\t--help: Show this message."
-msgstr ""
+msgstr "\t\t--help: mostra aquest missatge."
 
 #: cui/__init__.py:23
 msgid "\t\t-v/--debug: Verbose/Debugging mode."
-msgstr ""
+msgstr "\t\t-v/--debug: mode detallat/de depuració."
 
 #: cui/__init__.py:25
 #, python-format
 msgid "\t\t--web: Run the web console (port %d)."
-msgstr ""
+msgstr "\t\t--web: executa la consola web (port %d)."
 
 #: cui/__init__.py:26
 msgid "\t\t--web-otp: Make a one-time password for the web console."
-msgstr ""
+msgstr "\t\t--web-otp: genera un codi d'un sol ús per a la consola web."
 
 #: cui/__init__.py:44
 msgid "Only root can see the one-time password."
-msgstr ""
+msgstr "Només root pot veure el codi d'un sol ús."
 
 #: cui/__init__.py:48
 msgid "The web console is not running."
-msgstr ""
+msgstr "La consola web no s'està executant."
 
 #: cui/__init__.py:51 cui/ui/pages/web.py:150
 msgid "The web console asks for the password of root."
-msgstr ""
+msgstr "La consola web demana la contrasenya de root."
 
 #: cui/__init__.py:55 cui/ui/pages/overview.py:112 cui/ui/pages/web.py:222
 msgid "No one-time password could be made."
-msgstr ""
+msgstr "No s'ha pogut generar cap codi d'un sol ús."
 
 #: cui/__init__.py:57
 #, python-format
 msgid ""
 "One-time password for the web console: %(otp)s (works once, for 15 minutes)"
 msgstr ""
+"Codi d'un sol ús per a la consola web: %(otp)s (vàlid una sola vegada, "
+"durant 15 minuts)"
 
 #: cui/repo.py:116
 msgid ""
 "Software repository selection has not been updated. Something went wrong "
 "while importing key file."
 msgstr ""
+"No s'ha actualitzat la selecció del repositori de programari. S'ha produït "
+"un error en importar el fitxer de clau."
 
 #: cui/repo.py:119
 msgid ""
 "The \"requests\" Python package is required to download the repository key "
 "but is not installed."
 msgstr ""
-"Cal el paquet de Python \"requests\" per baixar la clau del repositori, però "
+"Cal el paquet de Python «requests» per a baixar la clau del repositori, però "
 "no està instal·lat."
 
 #: cui/repo.py:128
 #, python-format
 msgid "The grommunio repository is already set up in %s. Change it there."
-msgstr ""
+msgstr "El repositori de grommunio ja està configurat a %s. Canvieu-lo allà."
 
 #: cui/repo.py:132
 msgid "download.grommunio.com cannot be reached."
-msgstr ""
+msgstr "No es pot accedir a download.grommunio.com."
 
 #: cui/repo.py:134
 #, python-format
@@ -96,41 +98,48 @@ msgid ""
 "grommunio publishes no packages for this version of the operating system "
 "(%s)."
 msgstr ""
+"grommunio no publica paquets per a aquesta versió del sistema operatiu (%s)."
 
 #: cui/repo.py:137
 msgid ""
 "Please check the credentials for \"supported\"-version or use \"community\"-"
 "version."
 msgstr ""
+"Comproveu les credencials de la versió «supported» o utilitzeu la versió "
+"«community»."
 
 #: cui/repo.py:140
 #, python-format
 msgid "download.grommunio.com answered with HTTP status %d; try again later."
 msgstr ""
+"download.grommunio.com ha respost amb l'estat HTTP %d; torneu-ho a provar "
+"més tard."
 
 #: cui/repo.py:165 cui/repo.py:194
 #, python-format
 msgid "Failed to write repo file %(path)s: %(err)s"
-msgstr ""
+msgstr "No s'ha pogut escriure el fitxer del repositori %(path)s: %(err)s"
 
 #: cui/repo.py:168
 msgid "The repo file has not been changed."
-msgstr ""
+msgstr "No s'ha modificat el fitxer del repositori."
 
 #: cui/repo.py:171
 msgid ""
 "Fetching GPG-KEY file and refreshing repositories. This may take a while ..."
 msgstr ""
+"S'està obtenint el fitxer de clau GPG i s'estan actualitzant els "
+"repositoris. Això pot trigar una estona..."
 
 #: cui/repo.py:176
 #, python-format
 msgid "Could not download the grommunio GPG key from %s."
-msgstr ""
+msgstr "No s'ha pogut baixar la clau GPG de grommunio des de %s."
 
 #: cui/repo.py:184
 #, python-format
 msgid "Failed to write key file %(path)s: %(err)s"
-msgstr ""
+msgstr "No s'ha pogut escriure el fitxer de clau %(path)s: %(err)s"
 
 #: cui/repo.py:202
 #, python-format
@@ -138,35 +147,37 @@ msgid ""
 "The repository has been set up, but the package lists could not be refreshed "
 "(%s)."
 msgstr ""
+"S'ha configurat el repositori, però no s'han pogut actualitzar les llistes "
+"de paquets (%s)."
 
 #: cui/repo.py:204
 msgid "Software repository selection has been updated."
-msgstr ""
+msgstr "S'ha actualitzat la selecció del repositori de programari."
 
 #: cui/status.py:92 cui/status.py:95 cui/status.py:97
 #: cui/ui/pages/passwords.py:79
 msgid "System password"
-msgstr ""
+msgstr "Contrasenya de root"
 
 #: cui/status.py:92 cui/ui/pages/passwords.py:86
 msgid "set"
-msgstr ""
+msgstr "definida"
 
 #: cui/status.py:95 cui/ui/pages/passwords.py:87
 msgid "disabled"
-msgstr ""
+msgstr "desactivada"
 
 #: cui/status.py:97 cui/ui/pages/passwords.py:88
 msgid "not set"
-msgstr ""
+msgstr "no definida"
 
-#: cui/status.py:100 cui/ui/pages/net.py:31 cui/ui/pages/net.py:34
+#: cui/status.py:100 cui/ui/pages/net.py:36 cui/ui/pages/net.py:39
 msgid "Network"
-msgstr ""
+msgstr "Xarxa"
 
 #: cui/status.py:101 cui/ui/pages/overview.py:166
 msgid "no address"
-msgstr ""
+msgstr "sense adreça"
 
 #: cui/status.py:105 cui/ui/pages/hostname.py:38 cui/ui/pages/hostname.py:54
 #: cui/ui/pages/hostname.py:79
@@ -176,217 +187,220 @@ msgstr "Nom d'amfitrió"
 #: cui/status.py:106
 #, python-format
 msgid "%s is not recommended"
-msgstr ""
+msgstr "%s no és recomanable"
 
 #: cui/status.py:109 cui/ui/pages/region.py:57
 msgid "Time synchronization"
-msgstr ""
+msgstr "Sincronització NTP"
 
 #: cui/status.py:110 cui/ui/pages/region.py:58
 msgid "synchronized"
-msgstr ""
+msgstr "sincronitzat"
 
 #: cui/status.py:110 cui/ui/pages/region.py:59
 msgid "not synchronized"
-msgstr ""
+msgstr "no sincronitzat"
 
 #: cui/status.py:113
 msgid "grommunio setup"
-msgstr ""
+msgstr "Configuració de grommunio"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "completed"
-msgstr ""
+msgstr "completada"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "not run yet"
-msgstr ""
+msgstr "pendent"
 
 #: cui/status.py:117
 msgid "Web server"
-msgstr ""
+msgstr "Servidor web"
 
 #: cui/status.py:118
 msgid "running"
-msgstr ""
+msgstr "en execució"
 
 #: cui/status.py:118
 msgid "not running"
-msgstr ""
+msgstr "aturat"
 
 #: cui/status.py:121
 msgid "Administration tools"
-msgstr ""
+msgstr "Eines d'administració"
 
 #: cui/status.py:122
 msgid "installed"
-msgstr ""
+msgstr "instal·lades"
 
 #: cui/status.py:122
 msgid "not installed"
-msgstr ""
+msgstr "no instal·lades"
 
 #: cui/ui/app.py:110
 msgid "The terminal is too small."
-msgstr ""
+msgstr "El terminal és massa petit."
 
-#: cui/ui/app.py:546
+#: cui/ui/app.py:547
 msgid "locked"
-msgstr ""
+msgstr "bloquejat"
 
-#: cui/ui/app.py:548
+#: cui/ui/app.py:549
 msgid "read-only"
-msgstr ""
+msgstr "només lectura"
 
-#: cui/ui/app.py:582 cui/ui/dialogs.py:224
+#: cui/ui/app.py:583 cui/ui/dialogs.py:224
 msgid "Select"
-msgstr ""
+msgstr "Selecciona"
 
-#: cui/ui/app.py:583
+#: cui/ui/app.py:584
 msgid "Open"
-msgstr ""
+msgstr "Obre"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:87
+#: cui/ui/app.py:587 cui/ui/dialogs.py:87
 msgid "Next"
-msgstr ""
+msgstr "Següent"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:36
+#: cui/ui/app.py:587 cui/ui/dialogs.py:36
 msgid "Confirm"
-msgstr ""
+msgstr "Confirma"
 
-#: cui/ui/app.py:587
+#: cui/ui/app.py:588
 msgid "Back"
-msgstr ""
+msgstr "Enrere"
 
-#: cui/ui/app.py:589 cui/ui/app.py:626 cui/ui/dialogs.py:160
+#: cui/ui/app.py:590 cui/ui/app.py:627 cui/ui/dialogs.py:160
 #: cui/ui/dialogs.py:166 cui/ui/pages/web.py:166
 msgid "Login"
-msgstr ""
+msgstr "Inici de sessió"
 
-#: cui/ui/app.py:592
+#: cui/ui/app.py:593
 msgid "Keyboard"
-msgstr ""
+msgstr "Teclat"
 
-#: cui/ui/app.py:594
+#: cui/ui/app.py:595
 msgid "Color"
-msgstr ""
+msgstr "Color"
 
-#: cui/ui/app.py:596 cui/ui/pages/tools.py:62
+#: cui/ui/app.py:597 cui/ui/pages/tools.py:62
 msgid "Exit"
-msgstr ""
+msgstr "Surt"
 
-#: cui/ui/app.py:598 cui/ui/pages/web.py:245 cui/web/server.py:118
+#: cui/ui/app.py:599 cui/ui/pages/web.py:245 cui/web/server.py:118
 msgid "Log out"
-msgstr ""
+msgstr "Tanca la sessió"
 
-#: cui/ui/app.py:622
+#: cui/ui/app.py:623
 msgid "This page needs root privileges. Start grommunio-cui as root."
 msgstr ""
+"Aquesta pàgina necessita privilegis de root. Inicieu grommunio-cui com a "
+"root."
 
-#: cui/ui/app.py:625
+#: cui/ui/app.py:626
 msgid "Log in to view and change these settings."
-msgstr ""
+msgstr "Inicieu la sessió per a veure i canviar aquests paràmetres."
 
-#: cui/ui/app.py:630
+#: cui/ui/app.py:631
 msgid "This page could not be displayed."
-msgstr ""
+msgstr "No s'ha pogut mostrar aquesta pàgina."
 
-#: cui/ui/app.py:784
+#: cui/ui/app.py:785
 msgid "Unexpected error"
-msgstr ""
+msgstr "Error inesperat"
 
-#: cui/ui/app.py:858
+#: cui/ui/app.py:859
 msgid "Logged out."
-msgstr ""
+msgstr "S'ha tancat la sessió."
 
-#: cui/ui/app.py:877 cui/ui/app.py:887
+#: cui/ui/app.py:878 cui/ui/app.py:888
 msgid "Keyboard configuration"
 msgstr "Configuració del teclat"
 
-#: cui/ui/app.py:878
+#: cui/ui/app.py:879
 msgid "Could not enumerate keymaps (is localectl installed?)."
 msgstr ""
-"No s'han pogut enumerar els mapes de teclat (està instal·lat localectl?)."
+"No s'han pogut llistar les distribucions de teclat (està instal·lat "
+"localectl?)."
 
-#: cui/ui/app.py:888
+#: cui/ui/app.py:889
 msgid "Failed to set the keyboard layout."
-msgstr ""
+msgstr "No s'ha pogut establir la distribució del teclat."
 
-#: cui/ui/app.py:890
+#: cui/ui/app.py:891
 #, python-format
 msgid "Keyboard layout set to %s."
 msgstr "S'ha establert la distribució del teclat a %s."
 
-#: cui/ui/app.py:894
+#: cui/ui/app.py:895
 msgid "Setting keyboard layout"
-msgstr ""
+msgstr "S'està establint la distribució del teclat"
 
-#: cui/ui/app.py:898
+#: cui/ui/app.py:899
 msgid "Select keyboard layout"
 msgstr "Seleccioneu la distribució del teclat"
 
-#: cui/ui/app.py:905 cui/ui/pages/region.py:79
+#: cui/ui/app.py:906 cui/ui/pages/region.py:79
 msgid "Language configuration"
-msgstr ""
+msgstr "Configuració de l'idioma"
 
-#: cui/ui/app.py:906
+#: cui/ui/app.py:907
 msgid "Failed to set the system language."
-msgstr ""
+msgstr "No s'ha pogut establir l'idioma del sistema."
 
-#: cui/ui/app.py:912
+#: cui/ui/app.py:913
 #, python-format
 msgid "System language set to %s."
-msgstr ""
+msgstr "S'ha establert l'idioma del sistema a %s."
 
-#: cui/ui/app.py:914
+#: cui/ui/app.py:915
 msgid "Setting system language"
-msgstr ""
+msgstr "S'està establint l'idioma del sistema"
 
 #: cui/ui/dialogs.py:36 cui/ui/dialogs.py:70 cui/ui/dialogs.py:86
 #: cui/ui/dialogs.py:87 cui/ui/dialogs.py:161 cui/ui/dialogs.py:225
-#: cui/ui/pages/net.py:194 cui/ui/pages/net.py:284 cui/ui/pages/net.py:307
+#: cui/ui/pages/net.py:202 cui/ui/pages/net.py:292 cui/ui/pages/net.py:315
 msgid "Cancel"
-msgstr "Canceŀla"
+msgstr "Cancel·la"
 
 #: cui/ui/dialogs.py:48 cui/ui/dialogs.py:58
 msgid "OK"
-msgstr "D’acord"
+msgstr "D'acord"
 
 #: cui/ui/dialogs.py:150
 msgid "User"
-msgstr ""
+msgstr "Usuari"
 
 #: cui/ui/dialogs.py:151 cui/ui/pages/software.py:53
 msgid "Password"
-msgstr ""
+msgstr "Contrasenya"
 
 #: cui/ui/dialogs.py:155
 msgid "Log in to change settings."
-msgstr ""
+msgstr "Inicieu la sessió per a canviar els paràmetres."
 
 #: cui/ui/dialogs.py:185
 msgid "Checking credentials"
-msgstr ""
+msgstr "S'estan comprovant les credencials"
 
 #: cui/ui/dialogs.py:190
 msgid "Logging in is not possible: python3-pamela is not installed."
-msgstr ""
+msgstr "No es pot iniciar la sessió: python3-pamela no està instal·lat."
 
 #: cui/ui/dialogs.py:202
 msgid "Incorrect credentials. Access denied!"
-msgstr ""
+msgstr "Credencials incorrectes. S'ha denegat l'accés!"
 
 #: cui/ui/dialogs.py:225 cui/ui/dialogs.py:296
 msgid "Filter"
-msgstr ""
+msgstr "Filtre"
 
 #: cui/ui/dialogs.py:225
 msgid "Apply"
-msgstr ""
+msgstr "Aplica"
 
 #: cui/ui/dialogs.py:294
 msgid "No matches"
-msgstr ""
+msgstr "Cap coincidència"
 
 #: cui/ui/pages/hostname.py:20
 msgid "The hostname must not be empty."
@@ -418,11 +432,12 @@ msgstr ""
 #: cui/ui/pages/hostname.py:52
 msgid "No hostname has been set yet. The current name is temporary."
 msgstr ""
+"Encara no s'ha definit cap nom d'amfitrió. El nom actual és provisional."
 
-#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:193 cui/ui/pages/net.py:306
+#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:201 cui/ui/pages/net.py:314
 #: cui/ui/pages/region.py:68 cui/ui/pages/software.py:57
 msgid "Save"
-msgstr ""
+msgstr "Desa"
 
 #: cui/ui/pages/hostname.py:71
 msgid "Failed to set the hostname."
@@ -436,417 +451,429 @@ msgstr ""
 #: cui/ui/pages/hostname.py:81
 #, python-format
 msgid "Hostname set to %s."
-msgstr ""
+msgstr "S'ha establert el nom d'amfitrió a %s."
 
 #: cui/ui/pages/hostname.py:84
 msgid "Setting hostname"
-msgstr ""
+msgstr "S'està establint el nom d'amfitrió"
 
 #: cui/ui/pages/__init__.py:22 cui/ui/pages/overview.py:223
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 #: cui/ui/pages/__init__.py:25
 msgid "Tools"
-msgstr ""
+msgstr "Eines"
 
 #: cui/ui/pages/logs.py:164
 msgid "Logs"
-msgstr ""
+msgstr "Registres"
 
 #: cui/ui/pages/logs.py:167
 msgid "Messages of the grommunio services since the last boot."
-msgstr ""
+msgstr "Missatges dels serveis de grommunio des de l'última arrencada."
 
 #: cui/ui/pages/logs.py:174
 msgid "Service"
-msgstr ""
+msgstr "Servei"
 
 #: cui/ui/pages/logs.py:174
 msgid "Lines"
-msgstr ""
+msgstr "Línies"
 
 #: cui/ui/pages/logs.py:174
 msgid "Reload"
-msgstr ""
+msgstr "Recarrega"
 
 #: cui/ui/pages/logs.py:194
 msgid "The Python module for the systemd journal is not installed."
-msgstr ""
+msgstr "El mòdul de Python per al diari de systemd no està instal·lat."
 
 #: cui/ui/pages/logs.py:197 cui/ui/pages/software.py:100 cui/ui/pages/web.py:62
 #: cui/ui/pages/web.py:207 cui/ui/pages/web.py:217 cui/ui/pages/web.py:227
 msgid "One moment, please ..."
-msgstr ""
+msgstr "Un moment, si us plau..."
 
 #: cui/ui/pages/logs.py:220
 #, python-format
 msgid "%d lines"
-msgstr ""
+msgstr "Línies: %d"
 
 #: cui/ui/pages/logs.py:227
 msgid "No messages."
-msgstr ""
+msgstr "No hi ha missatges."
 
-#: cui/ui/pages/net.py:36 cui/ui/pages/net.py:132
+#: cui/ui/pages/net.py:41 cui/ui/pages/net.py:140
 msgid "Create bond device"
-msgstr ""
+msgstr "Crea un bond"
 
-#: cui/ui/pages/net.py:43
+#: cui/ui/pages/net.py:48
 msgid ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
 msgstr ""
+"Creeu un bond nou. Trieu el mode, l'interval MIIMON i almenys un membre "
+"físic."
 
-#: cui/ui/pages/net.py:46
+#: cui/ui/pages/net.py:51
 msgid "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
 msgstr ""
+"Un valor per línia. CIDR per a les adreces; «<destinació> via <passarel·la>» "
+"per a les rutes."
 
-#: cui/ui/pages/net.py:48
+#: cui/ui/pages/net.py:53
 msgid "Interfaces, addresses, routes and name servers."
-msgstr ""
+msgstr "Interfícies, adreces, rutes i servidors de noms."
 
-#: cui/ui/pages/net.py:96
+#: cui/ui/pages/net.py:101 cui/ui/pages/net.py:118
 msgid "static"
-msgstr ""
+msgstr "estàtic"
 
-#: cui/ui/pages/net.py:117
-msgid "Interface"
-msgstr ""
-
-#: cui/ui/pages/net.py:117
-msgid "Type"
-msgstr ""
-
-#: cui/ui/pages/net.py:118 cui/ui/pages/web.py:72 cui/ui/pages/web.py:90
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:126 cui/ui/pages/web.py:72
+#: cui/ui/pages/web.py:90
 msgid "State"
-msgstr ""
+msgstr "Estat"
 
-#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:158
-msgid "Addresses"
-msgstr ""
-
-#: cui/ui/pages/net.py:119 cui/ui/pages/net.py:295
-msgid "Mode"
-msgstr ""
-
-#: cui/ui/pages/net.py:121
-msgid "No network interfaces found."
-msgstr ""
-
-#: cui/ui/pages/net.py:124
-msgid "no IPv4"
-msgstr ""
-
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "up"
-msgstr ""
+msgstr "activa"
 
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "down"
-msgstr ""
+msgstr "inactiva"
 
-#: cui/ui/pages/net.py:136
+#: cui/ui/pages/net.py:112 cui/ui/pages/net.py:114 cui/ui/pages/net.py:125
+msgid "Interface"
+msgstr "Interfície"
+
+#: cui/ui/pages/net.py:116 cui/ui/pages/net.py:125
+msgid "Type"
+msgstr "Tipus"
+
+#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:127 cui/ui/pages/net.py:303
+msgid "Mode"
+msgstr "Mode"
+
+#: cui/ui/pages/net.py:126 cui/ui/pages/net.py:166
+msgid "Addresses"
+msgstr "Adreces"
+
+#: cui/ui/pages/net.py:129
+msgid "No network interfaces found."
+msgstr "No s'ha trobat cap interfície de xarxa."
+
+#: cui/ui/pages/net.py:132
+msgid "no IPv4"
+msgstr "sense IPv4"
+
+#: cui/ui/pages/net.py:144
 msgid "Interfaces"
-msgstr ""
+msgstr "Interfícies"
 
-#: cui/ui/pages/net.py:138
+#: cui/ui/pages/net.py:146
 msgid "Default gateway"
-msgstr ""
+msgstr "Passarel·la per defecte"
 
-#: cui/ui/pages/net.py:140 cui/ui/pages/net.py:166
+#: cui/ui/pages/net.py:148 cui/ui/pages/net.py:174
 msgid "DNS servers"
-msgstr ""
+msgstr "Servidors DNS"
 
-#: cui/ui/pages/net.py:142
+#: cui/ui/pages/net.py:150
 msgid "Backend"
-msgstr ""
+msgstr "Gestor"
 
-#: cui/ui/pages/net.py:143
+#: cui/ui/pages/net.py:151
 msgid "Routes and name servers"
-msgstr ""
+msgstr "Rutes i servidors de noms"
 
-#: cui/ui/pages/net.py:159
+#: cui/ui/pages/net.py:167 cui/ui/pages/net.py:222
 msgid "Gateway IPv4"
-msgstr ""
+msgstr "Passarel·la IPv4"
 
-#: cui/ui/pages/net.py:160
+#: cui/ui/pages/net.py:168 cui/ui/pages/net.py:223
 msgid "Gateway IPv6"
-msgstr ""
+msgstr "Passarel·la IPv6"
 
-#: cui/ui/pages/net.py:162
+#: cui/ui/pages/net.py:170
 msgid "Static routes"
-msgstr ""
+msgstr "Rutes estàtiques"
 
-#: cui/ui/pages/net.py:175
+#: cui/ui/pages/net.py:183
 msgid "Device"
-msgstr ""
+msgstr "Dispositiu"
 
-#: cui/ui/pages/net.py:187
+#: cui/ui/pages/net.py:195
 #, python-format
 msgid "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
-msgstr ""
+msgstr "Mode del bond: %(mode)s   MIIMON: %(miimon)d ms   Membres: %(members)s"
 
-#: cui/ui/pages/net.py:190
+#: cui/ui/pages/net.py:198
 msgid "(none)"
-msgstr ""
+msgstr "(cap)"
 
-#: cui/ui/pages/net.py:210
+#: cui/ui/pages/net.py:218
 #, python-format
 msgid "Invalid address '%(addr)s': %(err)s"
-msgstr ""
-
-#: cui/ui/pages/net.py:219
-#, python-format
-msgid "Invalid %(label)s '%(gw)s': %(err)s"
-msgstr ""
+msgstr "Adreça no vàlida «%(addr)s»: %(err)s"
 
 #: cui/ui/pages/net.py:227
 #, python-format
-msgid "Invalid route '%(line)s': %(err)s"
-msgstr ""
+msgid "Invalid %(label)s '%(gw)s': %(err)s"
+msgstr "%(label)s: valor no vàlid «%(gw)s»: %(err)s"
 
-#: cui/ui/pages/net.py:237
+#: cui/ui/pages/net.py:235
+#, python-format
+msgid "Invalid route '%(line)s': %(err)s"
+msgstr "Ruta no vàlida «%(line)s»: %(err)s"
+
+#: cui/ui/pages/net.py:245
 #, python-format
 msgid "Invalid DNS server '%(d)s': %(err)s"
-msgstr ""
+msgstr "Servidor DNS no vàlid «%(d)s»: %(err)s"
 
-#: cui/ui/pages/net.py:266
+#: cui/ui/pages/net.py:274
 msgid "Network configuration"
-msgstr ""
+msgstr "Configuració de la xarxa"
 
-#: cui/ui/pages/net.py:267
+#: cui/ui/pages/net.py:275
 msgid "Failed to write the interface configuration."
-msgstr ""
+msgstr "No s'ha pogut escriure la configuració de la interfície."
 
-#: cui/ui/pages/net.py:269
+#: cui/ui/pages/net.py:277
 #, python-format
 msgid "Interface %(iface)s saved."
-msgstr ""
+msgstr "S'ha desat la interfície %(iface)s."
 
-#: cui/ui/pages/net.py:272 cui/ui/pages/net.py:347
+#: cui/ui/pages/net.py:280 cui/ui/pages/net.py:355
 msgid "Applying network configuration"
-msgstr ""
-
-#: cui/ui/pages/net.py:282
-msgid "No physical interfaces available for bonding."
-msgstr ""
+msgstr "S'està aplicant la configuració de la xarxa"
 
 #: cui/ui/pages/net.py:290
-msgid "Bond name"
-msgstr ""
+msgid "No physical interfaces available for bonding."
+msgstr "No hi ha cap interfície física disponible per a un bond."
 
-#: cui/ui/pages/net.py:291
-msgid "MIIMON (ms)"
-msgstr ""
+#: cui/ui/pages/net.py:298
+msgid "Bond name"
+msgstr "Nom del bond"
 
 #: cui/ui/pages/net.py:299
-msgid "Members"
-msgstr ""
+msgid "MIIMON (ms)"
+msgstr "MIIMON (ms)"
 
-#: cui/ui/pages/net.py:317
-msgid "Bond name must look like 'bond0', 'bond1', ..."
-msgstr ""
+#: cui/ui/pages/net.py:307
+msgid "Members"
+msgstr "Membres"
 
 #: cui/ui/pages/net.py:325
+msgid "Bond name must look like 'bond0', 'bond1', ..."
+msgstr "El nom del bond ha de tenir la forma «bond0», «bond1», ..."
+
+#: cui/ui/pages/net.py:333
 msgid "MIIMON must be a positive integer (milliseconds)."
-msgstr ""
+msgstr "MIIMON ha de ser un enter positiu (mil·lisegons)."
 
-#: cui/ui/pages/net.py:331 cui/ui/pages/net.py:340
+#: cui/ui/pages/net.py:339 cui/ui/pages/net.py:348
 msgid "Bond creation"
-msgstr ""
+msgstr "Creació del bond"
 
-#: cui/ui/pages/net.py:332
+#: cui/ui/pages/net.py:340
 msgid "Select at least one physical member."
-msgstr ""
+msgstr "Seleccioneu almenys un membre físic."
 
-#: cui/ui/pages/net.py:341
+#: cui/ui/pages/net.py:349
 msgid "Failed to create the bond device."
-msgstr ""
+msgstr "No s'ha pogut crear el bond."
 
-#: cui/ui/pages/net.py:343
+#: cui/ui/pages/net.py:351
 #, python-format
 msgid "Bond %(name)s created with %(count)d members."
-msgstr ""
+msgstr "S'ha creat el bond %(name)s (membres: %(count)d)."
 
 #: cui/ui/pages/overview.py:50
 msgid "Overview"
-msgstr ""
+msgstr "Visió general"
 
 #: cui/ui/pages/overview.py:56
 msgid "There are still some tasks missing to run/use grommunio."
-msgstr ""
+msgstr "Encara queden algunes tasques per a poder fer servir grommunio."
 
 #: cui/ui/pages/overview.py:57
 msgid "grommunio is set up on this system."
-msgstr ""
+msgstr "grommunio està configurat en aquest sistema."
 
 #: cui/ui/pages/overview.py:87 cui/ui/pages/overview.py:92
 #: cui/ui/pages/overview.py:95 cui/ui/pages/overview.py:111
 #: cui/ui/pages/web.py:29 cui/ui/pages/web.py:84 cui/ui/pages/web.py:130
 #: cui/ui/pages/web.py:194 cui/ui/pages/web.py:222
 msgid "Web console"
-msgstr ""
+msgstr "Consola web"
 
 #: cui/ui/pages/overview.py:88 cui/ui/pages/overview.py:99
 #: cui/ui/pages/web.py:141 cui/ui/pages/web.py:146 cui/web/server.py:113
 msgid "One-time password"
-msgstr ""
+msgstr "Codi d'un sol ús"
 
 #: cui/ui/pages/overview.py:101 cui/ui/pages/web.py:143
 #, python-format
 msgid "works once, until %s"
-msgstr ""
+msgstr "vàlid una sola vegada, fins a les %s"
 
 #: cui/ui/pages/overview.py:106 cui/ui/pages/web.py:160
 msgid "Show one-time password"
-msgstr ""
+msgstr "Mostra el codi d'un sol ús"
 
 #: cui/ui/pages/overview.py:119
 msgid "Set system password"
-msgstr ""
+msgstr "Defineix la contrasenya de root"
 
 #: cui/ui/pages/overview.py:120
 msgid "Configure network"
-msgstr ""
+msgstr "Configura la xarxa"
 
 #: cui/ui/pages/overview.py:121
 msgid "Set hostname"
-msgstr ""
+msgstr "Estableix el nom d'amfitrió"
 
 #: cui/ui/pages/overview.py:122
 msgid "Run setup wizard"
-msgstr ""
+msgstr "Configura grommunio"
 
 #: cui/ui/pages/overview.py:154
 msgid "Ready"
-msgstr ""
+msgstr "A punt"
 
 #: cui/ui/pages/overview.py:156
 msgid "Action needed"
-msgstr ""
+msgstr "Acció necessària"
 
 #: cui/ui/pages/overview.py:158
 msgid "Warning"
-msgstr ""
+msgstr "Avís"
 
 #: cui/ui/pages/overview.py:159 cui/ui/pages/passwords.py:89
 #: cui/ui/pages/setup.py:43
 msgid "Status"
-msgstr ""
+msgstr "Estat"
 
 #: cui/ui/pages/overview.py:160
 #, python-format
 msgid "%(passed)d of %(all)d checks passed"
-msgstr ""
+msgstr "Comprovacions superades: %(passed)d de %(all)d"
 
 #: cui/ui/pages/overview.py:165 cui/ui/pages/web.py:93 cui/ui/pages/web.py:96
 msgid "Address"
-msgstr ""
+msgstr "Adreça"
 
 #: cui/ui/pages/overview.py:170
 msgid "Web interface"
-msgstr ""
+msgstr "Interfície web"
 
 #: cui/ui/pages/overview.py:172
 msgid "after setup"
-msgstr ""
+msgstr "després de la configuració"
 
 #: cui/ui/pages/overview.py:174
 msgid "nginx is not running."
-msgstr ""
+msgstr "nginx no s'està executant."
 
 #: cui/ui/pages/overview.py:179
 msgid "Administration"
-msgstr ""
+msgstr "Administració"
 
 #: cui/ui/pages/overview.py:202
 msgid "Setup"
-msgstr ""
+msgstr "Configuració"
 
 #: cui/ui/pages/overview.py:209
 msgid "Version"
-msgstr ""
+msgstr "Versió"
 
 #: cui/ui/pages/overview.py:210
 msgid "Kernel"
-msgstr ""
+msgstr "Nucli"
 
 #: cui/ui/pages/overview.py:211
 msgid "Processor"
-msgstr ""
+msgstr "Processador"
 
 #: cui/ui/pages/overview.py:212
 msgid "Memory"
-msgstr ""
+msgstr "Memòria"
 
 #: cui/ui/pages/overview.py:213
 msgid "Load"
-msgstr ""
+msgstr "Càrrega"
 
 #: cui/ui/pages/overview.py:214
 msgid "Running since"
-msgstr ""
+msgstr "En marxa des de"
 
 #: cui/ui/pages/overview.py:215
 msgid "Last login"
-msgstr ""
+msgstr "Últim inici de sessió"
+
+#: cui/ui/pages/overview.py:215
+msgid "Unknown"
+msgstr "Desconegut"
 
 #: cui/ui/pages/overview.py:228
 #, python-format
 msgid "%(used)s of %(total)s"
-msgstr ""
+msgstr "%(used)s de %(total)s"
 
 #: cui/ui/pages/passwords.py:28
 msgid "New password"
-msgstr ""
+msgstr "Contrasenya nova"
 
 #: cui/ui/pages/passwords.py:30
 msgid "Repeat password"
-msgstr ""
+msgstr "Confirmació"
 
 #: cui/ui/pages/passwords.py:36
 msgid "Change password"
-msgstr ""
+msgstr "Canvia la contrasenya"
 
 #: cui/ui/pages/passwords.py:44
 msgid "The password must not be empty."
-msgstr ""
+msgstr "La contrasenya no pot estar buida."
 
 #: cui/ui/pages/passwords.py:49
 msgid "The passwords do not match."
-msgstr ""
+msgstr "Les contrasenyes no coincideixen."
 
 #: cui/ui/pages/passwords.py:58
 msgid "The password could not be changed."
-msgstr ""
+msgstr "No s'ha pogut canviar la contrasenya."
 
 #: cui/ui/pages/passwords.py:69
 msgid "Changing password"
-msgstr ""
+msgstr "S'està canviant la contrasenya"
 
 #: cui/ui/pages/passwords.py:82
 msgid ""
 "Password of the system user root. It protects this console and the web "
 "console."
 msgstr ""
+"Contrasenya de l'usuari del sistema root. Protegeix aquesta consola i la "
+"consola web."
 
 #: cui/ui/pages/passwords.py:96
 msgid "System password changed."
-msgstr ""
+msgstr "S'ha canviat la contrasenya de root."
 
 #: cui/ui/pages/passwords.py:105
 msgid "Admin password"
-msgstr ""
+msgstr "Contrasenya d'admin"
 
 #: cui/ui/pages/passwords.py:108
 msgid ""
 "Password of the administrator account of the administration web interface."
 msgstr ""
+"Contrasenya del compte d'administrador de la interfície web d'administració."
 
 #: cui/ui/pages/passwords.py:114
 msgid "grommunio-admin is not installed."
-msgstr ""
+msgstr "grommunio-admin no està instal·lat."
 
 #: cui/ui/pages/passwords.py:122
 #, python-format
@@ -854,107 +881,112 @@ msgid ""
 "grommunio-admin on this system is too old for this. Update the system under "
 "\"%s\" and try again."
 msgstr ""
+"La versió de grommunio-admin d'aquest sistema és massa antiga per a fer "
+"això. Actualitzeu el sistema a «%s» i torneu-ho a provar."
 
 #: cui/ui/pages/passwords.py:124 cui/ui/pages/software.py:26
 msgid "Repository & updates"
-msgstr ""
+msgstr "Programari"
 
 #: cui/ui/pages/passwords.py:128
 msgid "Admin password changed."
-msgstr ""
+msgstr "S'ha canviat la contrasenya d'admin."
 
 #: cui/ui/pages/region.py:28
 msgid "Time & language"
-msgstr ""
+msgstr "Hora i idioma"
 
 #: cui/ui/pages/region.py:31
 msgid "Language, keyboard layout, time zone and time servers."
-msgstr ""
+msgstr "Idioma, distribució del teclat, zona horària i servidors d'hora."
 
 #: cui/ui/pages/region.py:48
 msgid "System language"
-msgstr ""
+msgstr "Idioma del sistema"
 
 #: cui/ui/pages/region.py:50
 msgid "Keyboard layout"
-msgstr ""
+msgstr "Distribució del teclat"
 
 #: cui/ui/pages/region.py:52
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #: cui/ui/pages/region.py:54
 msgid "Timezone"
-msgstr ""
+msgstr "Zona horària"
 
 #: cui/ui/pages/region.py:56
 msgid "Current time"
-msgstr ""
+msgstr "Hora actual"
 
 #: cui/ui/pages/region.py:60
 msgid "Date and time"
-msgstr ""
+msgstr "Data i hora"
 
 #: cui/ui/pages/region.py:63
 msgid "Insert the NTP servers separated by <SPACE> char."
-msgstr ""
+msgstr "Introduïu els servidors NTP separats pel caràcter <ESPAI>."
 
 #: cui/ui/pages/region.py:69 cui/ui/pages/region.py:125
 msgid "Time servers"
-msgstr ""
+msgstr "Servidors d'hora"
 
 #: cui/ui/pages/region.py:80
 msgid "Could not enumerate available locales (is localectl installed?)."
 msgstr ""
+"No s'han pogut llistar les configuracions regionals disponibles (està "
+"instal·lat localectl?)."
 
 #: cui/ui/pages/region.py:88
 msgid "Select system language"
-msgstr ""
+msgstr "Seleccioneu l'idioma del sistema"
 
 #: cui/ui/pages/region.py:93 cui/ui/pages/region.py:103
 msgid "Timezone configuration"
-msgstr ""
+msgstr "Configuració de la zona horària"
 
 #: cui/ui/pages/region.py:94
 msgid "Could not enumerate timezones (is timedatectl installed?)."
 msgstr ""
+"No s'han pogut llistar les zones horàries (està instal·lat timedatectl?)."
 
 #: cui/ui/pages/region.py:104
 msgid "Failed to set the system timezone."
-msgstr ""
+msgstr "No s'ha pogut establir la zona horària del sistema."
 
 #: cui/ui/pages/region.py:107
 #, python-format
 msgid "System timezone set to %s."
-msgstr ""
+msgstr "S'ha establert la zona horària del sistema a %s."
 
 #: cui/ui/pages/region.py:110
 msgid "Setting timezone"
-msgstr ""
+msgstr "S'està establint la zona horària"
 
 #: cui/ui/pages/region.py:114
 msgid "Select system timezone"
-msgstr ""
+msgstr "Seleccioneu la zona horària del sistema"
 
 #: cui/ui/pages/region.py:119
 msgid "Enter at least one time server."
-msgstr ""
+msgstr "Introduïu almenys un servidor d'hora."
 
 #: cui/ui/pages/region.py:126
 msgid "The time servers could not be saved."
-msgstr ""
+msgstr "No s'han pogut desar els servidors d'hora."
 
 #: cui/ui/pages/region.py:128
 msgid "Time servers saved."
-msgstr ""
+msgstr "S'han desat els servidors d'hora."
 
 #: cui/ui/pages/region.py:132
 msgid "Saving time servers"
-msgstr ""
+msgstr "S'estan desant els servidors d'hora"
 
 #: cui/ui/pages/setup.py:33
 msgid "Setup wizard"
-msgstr ""
+msgstr "Configuració"
 
 #: cui/ui/pages/setup.py:36
 msgid ""
@@ -962,137 +994,143 @@ msgid ""
 "grommunio databases, TLS certificates, services and the administration web "
 "user interface."
 msgstr ""
+"Executa l'script grommunio-setup per a la configuració inicial de les bases "
+"de dades de grommunio, els certificats TLS, els serveis i la interfície web "
+"d'administració."
 
 #: cui/ui/pages/setup.py:46
 msgid "grommunio-setup is not installed."
-msgstr ""
+msgstr "grommunio-setup no està instal·lat."
 
 #: cui/ui/pages/setup.py:48
 msgid "Run setup wizard again"
-msgstr ""
+msgstr "Torna a iniciar l'auxiliar"
 
 #: cui/ui/pages/setup.py:48
 msgid "Start setup wizard"
-msgstr ""
+msgstr "Inicia l'auxiliar"
 
 #: cui/ui/pages/software.py:29
 msgid "Source of the grommunio packages and system updates."
-msgstr ""
+msgstr "Origen dels paquets de grommunio i de les actualitzacions del sistema."
 
 #: cui/ui/pages/software.py:42
 msgid "Use \"community\" repository"
-msgstr ""
+msgstr "Utilitza el repositori «community»"
 
 #: cui/ui/pages/software.py:45
 msgid "Use \"supported\" repository"
-msgstr ""
+msgstr "Utilitza el repositori «supported»"
 
 #: cui/ui/pages/software.py:52
 msgid "Username"
-msgstr ""
+msgstr "Nom d'usuari"
 
 #: cui/ui/pages/software.py:59
 msgid "Repository"
-msgstr ""
+msgstr "Repositori"
 
 #: cui/ui/pages/software.py:62
 msgid ""
 "Executes the system package manager for the installation of newer component "
 "versions."
 msgstr ""
+"Executa el gestor de paquets del sistema per a instal·lar versions més noves "
+"dels components."
 
 #: cui/ui/pages/software.py:66
 msgid "Update the system"
-msgstr ""
+msgstr "Actualitza el sistema"
 
 #: cui/ui/pages/software.py:67
 msgid "Updates"
-msgstr ""
+msgstr "Actualitzacions"
 
 #: cui/ui/pages/software.py:84
 msgid "Enter the username."
-msgstr ""
+msgstr "Introduïu el nom d'usuari."
 
 #: cui/ui/pages/software.py:86
 msgid "Enter the password."
-msgstr ""
+msgstr "Introduïu la contrasenya."
 
 #: cui/ui/pages/software.py:97
 msgid "Software repository selection"
-msgstr ""
+msgstr "Selecció del repositori de programari"
 
 #: cui/ui/pages/software.py:109
 msgid "System update"
-msgstr ""
+msgstr "Actualització del sistema"
 
 #: cui/ui/pages/software.py:110
 msgid "No supported package manager (zypper, dnf, apt-get) was found."
 msgstr ""
+"No s'ha trobat cap gestor de paquets compatible (zypper, dnf, apt-get)."
 
 #: cui/ui/pages/software.py:115
 #, python-format
 msgid "Please wait while %s is invoked."
-msgstr ""
+msgstr "Espereu mentre s'executa %s."
 
 #: cui/ui/pages/software.py:119
 msgid "The update has been cancelled."
-msgstr ""
+msgstr "S'ha cancel·lat l'actualització."
 
 #: cui/ui/pages/software.py:122
 msgid "Press ENTER to return to the CUI."
-msgstr ""
+msgstr "Premeu ENTER per a tornar a la CUI."
 
 #: cui/ui/pages/tools.py:21
 msgid "Terminal"
-msgstr ""
+msgstr "Terminal"
 
 #: cui/ui/pages/tools.py:24
 msgid "Starts terminal for advanced system configuration."
-msgstr ""
+msgstr "Inicia un terminal per a la configuració avançada del sistema."
 
 #: cui/ui/pages/tools.py:29 cui/ui/pages/tools.py:38
 msgid "To return to the CUI, issue the `exit` command."
-msgstr ""
+msgstr "Per a tornar a la CUI, executeu l'ordre `exit`."
 
 #: cui/ui/pages/tools.py:32
 msgid "Open terminal"
-msgstr ""
+msgstr "Obre el terminal"
 
 #: cui/ui/pages/tools.py:53
 msgid "Power"
-msgstr ""
+msgstr "Alimentació"
 
 #: cui/ui/pages/tools.py:56
 msgid "Restart or power off this system."
-msgstr ""
+msgstr "Reinicieu o apagueu aquest sistema."
 
 #: cui/ui/pages/tools.py:59 cui/ui/pages/tools.py:67
 msgid "Reboot"
-msgstr ""
+msgstr "Reinicia"
 
 #: cui/ui/pages/tools.py:60 cui/ui/pages/tools.py:72 cui/ui/pages/tools.py:73
 msgid "Shutdown"
-msgstr ""
+msgstr "Apaga"
 
 #: cui/ui/pages/tools.py:67
 msgid "The system will restart now."
-msgstr ""
+msgstr "El sistema es reiniciarà ara."
 
 #: cui/ui/pages/tools.py:72
 msgid "The system will shut down and power off."
-msgstr ""
+msgstr "El sistema s'aturarà i s'apagarà."
 
 #: cui/ui/pages/web.py:32
 msgid "This console in a web browser, over an encrypted connection."
-msgstr ""
+msgstr "Aquesta consola en un navegador web, mitjançant una connexió xifrada."
 
 #: cui/ui/pages/web.py:65
 msgid "The web console is not installed on this system."
-msgstr ""
+msgstr "La consola web no està instal·lada en aquest sistema."
 
 #: cui/ui/pages/web.py:72
 msgid "off"
-msgstr ""
+msgstr "desactivada"
 
 #: cui/ui/pages/web.py:75
 #, python-format
@@ -1100,154 +1138,172 @@ msgid ""
 "Once switched on, the web console starts with the system and listens on port "
 "%d."
 msgstr ""
+"Un cop activada, la consola web s'inicia amb el sistema i escolta al port %d."
 
 #: cui/ui/pages/web.py:79
 msgid "It is switched on but does not run; see Logs, grommunio-cui-web."
-msgstr ""
+msgstr "Està activada però no s'executa; vegeu Registres, grommunio-cui-web."
 
 #: cui/ui/pages/web.py:83
 msgid "Switch on"
-msgstr ""
+msgstr "Activa"
 
 #: cui/ui/pages/web.py:90
 msgid "on"
-msgstr ""
+msgstr "activada"
 
 #: cui/ui/pages/web.py:101 cui/ui/pages/web.py:212
 msgid "Firewall"
-msgstr ""
+msgstr "Tallafoc"
 
 #: cui/ui/pages/web.py:102
 #, python-format
 msgid "%(firewall)s blocks port %(port)d."
-msgstr ""
+msgstr "%(firewall)s bloqueja el port %(port)d."
 
 #: cui/ui/pages/web.py:105 cui/ui/pages/web.py:109
 msgid "Certificate"
-msgstr ""
+msgstr "Certificat"
 
 #: cui/ui/pages/web.py:106
 msgid ""
 "self-signed: the browser warns about it. Compare the fingerprint it shows "
 "with this one:"
 msgstr ""
+"autosignat: el navegador n'avisa. Compareu l'empremta digital que mostra amb "
+"aquesta:"
 
 #: cui/ui/pages/web.py:110
 msgid ""
 "the certificate of grommunio (from the setup). If the browser warns about "
 "it, compare the fingerprint it shows with this one:"
 msgstr ""
+"el certificat de grommunio (de la configuració). Si el navegador n'avisa, "
+"compareu l'empremta digital que mostra amb aquesta:"
 
 #: cui/ui/pages/web.py:117
 msgid "Session"
-msgstr ""
+msgstr "Sessió"
 
 #: cui/ui/pages/web.py:118
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter."
 msgstr ""
+"Una ordre iniciada a la consola web encara s'executa (una actualització, "
+"l'auxiliar de configuració o un intèrpret d'ordres) o espera la tecla Enter."
 
 #: cui/ui/pages/web.py:124
 msgid "Open port"
-msgstr ""
+msgstr "Obre el port"
 
 #: cui/ui/pages/web.py:126 cui/ui/pages/web.py:231 cui/ui/pages/web.py:234
 msgid "End it"
-msgstr ""
+msgstr "Finalitza"
 
 #: cui/ui/pages/web.py:127 cui/ui/pages/web.py:181
 msgid "Switch off"
-msgstr ""
+msgstr "Desactiva"
 
 #: cui/ui/pages/web.py:136
 msgid ""
 "root has no password yet, so the web console asks for a one-time password. "
 "Each one works once, for 15 minutes."
 msgstr ""
+"root encara no té contrasenya, per això la consola web demana un codi d'un "
+"sol ús. Cada codi és vàlid una sola vegada, durant 15 minuts."
 
 #: cui/ui/pages/web.py:147
 msgid "shown here when you ask for one"
-msgstr ""
+msgstr "es mostra aquí quan en demaneu un"
 
 #: cui/ui/pages/web.py:153 cui/ui/pages/web.py:156
 msgid "Logged in"
-msgstr ""
+msgstr "Connectat"
 
 #: cui/ui/pages/web.py:153
 msgid "nobody"
-msgstr ""
+msgstr "ningú"
 
 #: cui/ui/pages/web.py:156
 #, python-format
 msgid "from %(address)s since %(time)s"
-msgstr ""
+msgstr "%(address)s, des de les %(time)s"
 
 #: cui/ui/pages/web.py:163 cui/ui/pages/web.py:242
 msgid "Log out web user"
-msgstr ""
+msgstr "Tanca la sessió web"
 
 #: cui/ui/pages/web.py:175
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter. Switching off ends it."
 msgstr ""
+"Una ordre iniciada a la consola web encara s'executa (una actualització, "
+"l'auxiliar de configuració o un intèrpret d'ordres) o espera la tecla Enter. "
+"Si la desactiveu, l'ordre finalitzarà."
 
 #: cui/ui/pages/web.py:179
 msgid "The web console stops, and whoever is logged in to it is logged out."
 msgstr ""
+"La consola web s'atura i es tanca la sessió de qui hi estigui connectat."
 
 #: cui/ui/pages/web.py:191
 msgid "The web console could not be switched on."
-msgstr ""
+msgstr "No s'ha pogut activar la consola web."
 
 #: cui/ui/pages/web.py:193
 msgid "The web console could not be switched off."
-msgstr ""
+msgstr "No s'ha pogut desactivar la consola web."
 
 #: cui/ui/pages/web.py:213
 msgid "The port could not be opened."
-msgstr ""
+msgstr "No s'ha pogut obrir el port."
 
 #: cui/ui/pages/web.py:232
 msgid ""
 "Ends the command started in the web console, as if its terminal were closed. "
 "An update ended this way may leave the system half updated."
 msgstr ""
+"Finalitza l'ordre iniciada a la consola web, com si se n'hagués tancat el "
+"terminal. Una actualització finalitzada així pot deixar el sistema mig "
+"actualitzat."
 
 #: cui/ui/pages/web.py:239
 msgid "The web user has been logged out."
-msgstr ""
+msgstr "S'ha tancat la sessió de l'usuari web."
 
 #: cui/ui/pages/web.py:243
 msgid ""
 "The browser has to log in again. Programs started from the web console, such "
 "as an update, are left to finish."
 msgstr ""
+"El navegador haurà de tornar a iniciar la sessió. Els programes iniciats des "
+"de la consola web, com ara una actualització, continuaran fins al final."
 
-#: cui/util.py:190
+#: cui/util.py:246
 msgid "No name found"
-msgstr ""
+msgstr "No s'ha trobat cap nom"
 
-#: cui/util.py:191 cui/util.py:200
+#: cui/util.py:247 cui/util.py:256
 msgid "No version detectable"
-msgstr ""
+msgstr "No s'ha pogut detectar cap versió"
 
 #: cui/web/server.py:103
 msgid "grommunio console"
-msgstr ""
+msgstr "Consola de grommunio"
 
 #: cui/web/server.py:104 cui/web/server.py:105
 msgid "Log in"
-msgstr ""
+msgstr "Inicia la sessió"
 
 #: cui/web/server.py:106
 msgid "Log in with the password of the system user root."
-msgstr ""
+msgstr "Inicieu la sessió amb la contrasenya de l'usuari del sistema root."
 
 #: cui/web/server.py:107
 msgid "Password of root"
-msgstr ""
+msgstr "Contrasenya de root"
 
 #: cui/web/server.py:109
 msgid ""
@@ -1256,6 +1312,10 @@ msgid ""
 "password\" on the start page or under Tools, Web console; or run \"grommunio-"
 "cui --web-otp\" as root."
 msgstr ""
+"L'usuari del sistema root encara no té contrasenya, per això la consola web "
+"demana un codi d'un sol ús. A la consola d'aquest servidor, trieu «Mostra el "
+"codi d'un sol ús» a la pàgina d'inici o a Eines, Consola web; o executeu "
+"«grommunio-cui --web-otp» com a root."
 
 #: cui/web/server.py:115
 msgid ""
@@ -1263,95 +1323,74 @@ msgid ""
 "shows its fingerprint under Tools, Web console. Compare it with the one your "
 "browser shows before you log in."
 msgstr ""
+"Si el navegador us ha avisat sobre el certificat: la consola d'aquest "
+"servidor en mostra l'empremta digital a Eines, Consola web. Compareu-la amb "
+"la que mostra el navegador abans d'iniciar la sessió."
 
 #: cui/web/server.py:119
 msgid "The connection was lost. Connecting again ..."
-msgstr ""
+msgstr "S'ha perdut la connexió. S'està tornant a connectar..."
 
 #: cui/web/server.py:120
 msgid "If this persists, load the page again."
-msgstr ""
+msgstr "Si persisteix, torneu a carregar la pàgina."
 
 #: cui/web/server.py:121
 msgid "Load again"
-msgstr ""
+msgstr "Recarrega"
 
 #: cui/web/server.py:122
 msgid "The console has been closed."
-msgstr ""
+msgstr "S'ha tancat la consola."
 
 #: cui/web/server.py:123
 msgid "Start again"
-msgstr ""
+msgstr "Torna a iniciar"
 
 #: cui/web/server.py:124
 msgid "The console has been opened in another window."
-msgstr ""
+msgstr "S'ha obert la consola en una altra finestra."
 
 #: cui/web/server.py:125
 msgid "Use it here"
-msgstr ""
+msgstr "Utilitza-la aquí"
 
 #: cui/web/server.py:126
 msgid ""
 "A console started by an earlier version is still running a command. Finish "
 "it on the console of the server, or wait until it is done, then try again."
 msgstr ""
+"Una consola iniciada per una versió anterior encara està executant una "
+"ordre. Finalitzeu-la a la consola del servidor o espereu que acabi i torneu-"
+"ho a provar."
 
 #: cui/web/server.py:129
 msgid "The server cannot be reached."
-msgstr ""
+msgstr "No es pot accedir al servidor."
 
 #: cui/web/server.py:130
 msgid "Try again"
-msgstr ""
+msgstr "Torna-ho a provar"
 
 #: cui/web/server.py:131
 msgid "The password is not correct."
-msgstr ""
+msgstr "La contrasenya no és correcta."
 
 #: cui/web/server.py:132
 msgid ""
 "The one-time password is not correct, has been used, or is older than 15 "
 "minutes."
 msgstr ""
+"El codi d'un sol ús no és correcte, ja s'ha utilitzat o té més de 15 minuts."
 
 #: cui/web/server.py:134
 #, python-format
 msgid "Too many failed attempts. Try again in %d seconds."
-msgstr ""
+msgstr "Massa intents fallits. Torneu-ho a provar d'aquí a %d s."
 
 #: cui/web/server.py:135
 msgid ""
 "Logging in is not possible: python3-pamela is not installed on this server."
 msgstr ""
-
-#~ msgid ""
-#~ "Opens a dialog for selecting the console keyboard layout via localectl."
-#~ msgstr ""
-#~ "Obre un diàleg per seleccionar la distribució del teclat de la consola "
-#~ "mitjançant localectl."
-
-#~ msgid "Change hostname"
-#~ msgstr "Canvia el nom d'amfitrió"
-
-#~ msgid "Opens a dialog for changing the system hostname via hostnamectl."
-#~ msgstr ""
-#~ "Obre un diàleg per canviar el nom d'amfitrió del sistema mitjançant "
-#~ "hostnamectl."
-
-#, fuzzy
-#~ msgid "cancel"
-#~ msgstr "Canceŀla"
-
-#~ msgid "Opening keyboard layout selection"
-#~ msgstr "S'està obrint la selecció de la distribució del teclat"
-
-#~ msgid "Opening hostname configuration"
-#~ msgstr "S'està obrint la configuració del nom d'amfitrió"
-
-#~ msgid "Hostname: "
-#~ msgstr "Nom d'amfitrió: "
-
-#~ msgid "Configure hostname"
-#~ msgstr "Configura el nom d'amfitrió"
+"No es pot iniciar la sessió: python3-pamela no està instal·lat en aquest "
+"servidor."

@@ -1,15 +1,13 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# Greek translation of grommunio-cui.
+# Copyright (C) 2026 grommunio GmbH
+# This file is distributed under the same license as the grommunio-cui package.
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: grommunio-cui 2.0\n"
 "Report-Msgid-Bugs-To: dev@grommunio.com\n"
-"POT-Creation-Date: 2026-12-10 16:16+0100\n"
-"PO-Revision-Date: 2022-12-10 17:04+0000\n"
-"Last-Translator: Mike Williams <mike.williams@grammm.com>\n"
+"POT-Creation-Date: 2026-12-17 15:03+0100\n"
+"PO-Revision-Date: 2026-12-17 15:09+0100\n"
+"Last-Translator: grommunio <dev@grommunio.com>\n"
 "Language-Team: Greek <https://hosted.weblate.org/projects/grommunio/"
 "grommunio-cui/el/>\n"
 "Language: el\n"
@@ -22,73 +20,78 @@ msgstr ""
 #: cui/__init__.py:20
 #, python-format
 msgid "Usage: %s [OPTIONS]"
-msgstr ""
+msgstr "Χρήση: %s [ΕΠΙΛΟΓΕΣ]"
 
 #: cui/__init__.py:21
 msgid "\tOPTIONS:"
-msgstr ""
+msgstr "\tΕΠΙΛΟΓΕΣ:"
 
 #: cui/__init__.py:22
 msgid "\t\t--help: Show this message."
-msgstr ""
+msgstr "\t\t--help: Εμφάνιση αυτού του μηνύματος."
 
 #: cui/__init__.py:23
 msgid "\t\t-v/--debug: Verbose/Debugging mode."
-msgstr ""
+msgstr "\t\t-v/--debug: Λεπτομερής λειτουργία/λειτουργία αποσφαλμάτωσης."
 
 #: cui/__init__.py:25
 #, python-format
 msgid "\t\t--web: Run the web console (port %d)."
-msgstr ""
+msgstr "\t\t--web: Εκτέλεση της κονσόλας web (θύρα %d)."
 
 #: cui/__init__.py:26
 msgid "\t\t--web-otp: Make a one-time password for the web console."
-msgstr ""
+msgstr "\t\t--web-otp: Δημιουργία κωδικού μίας χρήσης για την κονσόλα web."
 
 #: cui/__init__.py:44
 msgid "Only root can see the one-time password."
-msgstr ""
+msgstr "Μόνο ο root μπορεί να δει τον κωδικό μίας χρήσης."
 
 #: cui/__init__.py:48
 msgid "The web console is not running."
-msgstr ""
+msgstr "Η κονσόλα web δεν εκτελείται."
 
 #: cui/__init__.py:51 cui/ui/pages/web.py:150
 msgid "The web console asks for the password of root."
-msgstr ""
+msgstr "Η κονσόλα web ζητά τον κωδικό πρόσβασης του root."
 
 #: cui/__init__.py:55 cui/ui/pages/overview.py:112 cui/ui/pages/web.py:222
 msgid "No one-time password could be made."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η δημιουργία κωδικού μίας χρήσης."
 
 #: cui/__init__.py:57
 #, python-format
 msgid ""
 "One-time password for the web console: %(otp)s (works once, for 15 minutes)"
 msgstr ""
+"Κωδικός μίας χρήσης για την κονσόλα web: %(otp)s (ισχύει μία φορά, για 15 "
+"λεπτά)"
 
 #: cui/repo.py:116
 msgid ""
 "Software repository selection has not been updated. Something went wrong "
 "while importing key file."
 msgstr ""
+"Η επιλογή αποθετηρίου δεν αποθηκεύτηκε. Παρουσιάστηκε σφάλμα κατά την "
+"εισαγωγή του αρχείου κλειδιού."
 
 #: cui/repo.py:119
 msgid ""
 "The \"requests\" Python package is required to download the repository key "
 "but is not installed."
 msgstr ""
-"Το πακέτο Python \"requests\" απαιτείται για τη λήψη του κλειδιού του "
-"αποθετηρίου, αλλά δεν είναι εγκατεστημένο."
+"Για τη λήψη του κλειδιού του αποθετηρίου απαιτείται το πακέτο Python "
+"«requests», το οποίο δεν είναι εγκατεστημένο."
 
 #: cui/repo.py:128
 #, python-format
 msgid "The grommunio repository is already set up in %s. Change it there."
 msgstr ""
+"Το αποθετήριο του grommunio έχει ήδη ρυθμιστεί στο %s. Αλλάξτε το εκεί."
 
 #: cui/repo.py:132
 msgid "download.grommunio.com cannot be reached."
-msgstr ""
+msgstr "Το download.grommunio.com δεν είναι προσβάσιμο."
 
 #: cui/repo.py:134
 #, python-format
@@ -96,41 +99,49 @@ msgid ""
 "grommunio publishes no packages for this version of the operating system "
 "(%s)."
 msgstr ""
+"Το grommunio δεν διαθέτει πακέτα για αυτή την έκδοση του λειτουργικού "
+"συστήματος (%s)."
 
 #: cui/repo.py:137
 msgid ""
 "Please check the credentials for \"supported\"-version or use \"community\"-"
 "version."
 msgstr ""
+"Ελέγξτε τα διαπιστευτήρια για την έκδοση «supported» ή χρησιμοποιήστε την "
+"έκδοση «community»."
 
 #: cui/repo.py:140
 #, python-format
 msgid "download.grommunio.com answered with HTTP status %d; try again later."
 msgstr ""
+"Το download.grommunio.com απάντησε με κατάσταση HTTP %d. Δοκιμάστε ξανά "
+"αργότερα."
 
 #: cui/repo.py:165 cui/repo.py:194
 #, python-format
 msgid "Failed to write repo file %(path)s: %(err)s"
-msgstr ""
+msgstr "Αποτυχία εγγραφής του αρχείου αποθετηρίου %(path)s: %(err)s"
 
 #: cui/repo.py:168
 msgid "The repo file has not been changed."
-msgstr ""
+msgstr "Το αρχείο αποθετηρίου δεν άλλαξε."
 
 #: cui/repo.py:171
 msgid ""
 "Fetching GPG-KEY file and refreshing repositories. This may take a while ..."
 msgstr ""
+"Λήψη του κλειδιού GPG και ανανέωση των αποθετηρίων. Αυτό μπορεί να διαρκέσει "
+"λίγο…"
 
 #: cui/repo.py:176
 #, python-format
 msgid "Could not download the grommunio GPG key from %s."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η λήψη του κλειδιού GPG του grommunio από το %s."
 
 #: cui/repo.py:184
 #, python-format
 msgid "Failed to write key file %(path)s: %(err)s"
-msgstr ""
+msgstr "Αποτυχία εγγραφής του αρχείου κλειδιού %(path)s: %(err)s"
 
 #: cui/repo.py:202
 #, python-format
@@ -138,721 +149,736 @@ msgid ""
 "The repository has been set up, but the package lists could not be refreshed "
 "(%s)."
 msgstr ""
+"Το αποθετήριο ρυθμίστηκε, αλλά δεν ήταν δυνατή η ανανέωση των λιστών πακέτων "
+"(%s)."
 
 #: cui/repo.py:204
 msgid "Software repository selection has been updated."
-msgstr ""
+msgstr "Η επιλογή αποθετηρίου αποθηκεύτηκε."
 
 #: cui/status.py:92 cui/status.py:95 cui/status.py:97
 #: cui/ui/pages/passwords.py:79
 msgid "System password"
-msgstr ""
+msgstr "Κωδικός συστήματος"
 
 #: cui/status.py:92 cui/ui/pages/passwords.py:86
 msgid "set"
-msgstr ""
+msgstr "ορίστηκε"
 
 #: cui/status.py:95 cui/ui/pages/passwords.py:87
 msgid "disabled"
-msgstr ""
+msgstr "απενεργοποιημένος"
 
 #: cui/status.py:97 cui/ui/pages/passwords.py:88
 msgid "not set"
-msgstr ""
+msgstr "δεν έχει οριστεί"
 
-#: cui/status.py:100 cui/ui/pages/net.py:31 cui/ui/pages/net.py:34
+#: cui/status.py:100 cui/ui/pages/net.py:36 cui/ui/pages/net.py:39
 msgid "Network"
-msgstr ""
+msgstr "Δίκτυο"
 
 #: cui/status.py:101 cui/ui/pages/overview.py:166
 msgid "no address"
-msgstr ""
+msgstr "χωρίς διεύθυνση"
 
 #: cui/status.py:105 cui/ui/pages/hostname.py:38 cui/ui/pages/hostname.py:54
 #: cui/ui/pages/hostname.py:79
 msgid "Hostname"
-msgstr "Όνομα κεντρικού υπολογιστή"
+msgstr "Όνομα υπολογιστή"
 
 #: cui/status.py:106
 #, python-format
 msgid "%s is not recommended"
-msgstr ""
+msgstr "Το %s δεν συνιστάται"
 
 #: cui/status.py:109 cui/ui/pages/region.py:57
 msgid "Time synchronization"
-msgstr ""
+msgstr "Συγχρονισμός ώρας"
 
 #: cui/status.py:110 cui/ui/pages/region.py:58
 msgid "synchronized"
-msgstr ""
+msgstr "συγχρονισμένη"
 
 #: cui/status.py:110 cui/ui/pages/region.py:59
 msgid "not synchronized"
-msgstr ""
+msgstr "μη συγχρονισμένη"
 
 #: cui/status.py:113
 msgid "grommunio setup"
-msgstr ""
+msgstr "Ρύθμιση grommunio"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "completed"
-msgstr ""
+msgstr "ολοκληρώθηκε"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "not run yet"
-msgstr ""
+msgstr "δεν εκτελέστηκε ακόμη"
 
 #: cui/status.py:117
 msgid "Web server"
-msgstr ""
+msgstr "Διακομιστής web"
 
 #: cui/status.py:118
 msgid "running"
-msgstr ""
+msgstr "εκτελείται"
 
 #: cui/status.py:118
 msgid "not running"
-msgstr ""
+msgstr "δεν εκτελείται"
 
 #: cui/status.py:121
 msgid "Administration tools"
-msgstr ""
+msgstr "Εργαλεία διαχείρισης"
 
 #: cui/status.py:122
 msgid "installed"
-msgstr ""
+msgstr "εγκατεστημένα"
 
 #: cui/status.py:122
 msgid "not installed"
-msgstr ""
+msgstr "μη εγκατεστημένα"
 
 #: cui/ui/app.py:110
 msgid "The terminal is too small."
-msgstr ""
+msgstr "Το τερματικό είναι πολύ μικρό."
 
-#: cui/ui/app.py:546
+#: cui/ui/app.py:547
 msgid "locked"
-msgstr ""
+msgstr "κλειδωμένο"
 
-#: cui/ui/app.py:548
+#: cui/ui/app.py:549
 msgid "read-only"
-msgstr ""
+msgstr "μόνο ανάγνωση"
 
-#: cui/ui/app.py:582 cui/ui/dialogs.py:224
+#: cui/ui/app.py:583 cui/ui/dialogs.py:224
 msgid "Select"
-msgstr ""
+msgstr "Επιλογή"
 
-#: cui/ui/app.py:583
+#: cui/ui/app.py:584
 msgid "Open"
-msgstr ""
+msgstr "Άνοιγμα"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:87
+#: cui/ui/app.py:587 cui/ui/dialogs.py:87
 msgid "Next"
-msgstr ""
+msgstr "Επόμενο"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:36
+#: cui/ui/app.py:587 cui/ui/dialogs.py:36
 msgid "Confirm"
-msgstr ""
+msgstr "Επιβεβαίωση"
 
-#: cui/ui/app.py:587
+#: cui/ui/app.py:588
 msgid "Back"
-msgstr ""
+msgstr "Πίσω"
 
-#: cui/ui/app.py:589 cui/ui/app.py:626 cui/ui/dialogs.py:160
+#: cui/ui/app.py:590 cui/ui/app.py:627 cui/ui/dialogs.py:160
 #: cui/ui/dialogs.py:166 cui/ui/pages/web.py:166
 msgid "Login"
-msgstr ""
+msgstr "Σύνδεση"
 
-#: cui/ui/app.py:592
+#: cui/ui/app.py:593
 msgid "Keyboard"
-msgstr ""
+msgstr "Πληκτρολόγιο"
 
-#: cui/ui/app.py:594
+#: cui/ui/app.py:595
 msgid "Color"
-msgstr ""
+msgstr "Χρώμα"
 
-#: cui/ui/app.py:596 cui/ui/pages/tools.py:62
+#: cui/ui/app.py:597 cui/ui/pages/tools.py:62
 msgid "Exit"
-msgstr ""
+msgstr "Έξοδος"
 
-#: cui/ui/app.py:598 cui/ui/pages/web.py:245 cui/web/server.py:118
+#: cui/ui/app.py:599 cui/ui/pages/web.py:245 cui/web/server.py:118
 msgid "Log out"
-msgstr ""
+msgstr "Αποσύνδεση"
 
-#: cui/ui/app.py:622
+#: cui/ui/app.py:623
 msgid "This page needs root privileges. Start grommunio-cui as root."
 msgstr ""
+"Αυτή η σελίδα απαιτεί δικαιώματα root. Εκκινήστε το grommunio-cui ως root."
 
-#: cui/ui/app.py:625
+#: cui/ui/app.py:626
 msgid "Log in to view and change these settings."
-msgstr ""
+msgstr "Συνδεθείτε για να δείτε και να αλλάξετε αυτές τις ρυθμίσεις."
 
-#: cui/ui/app.py:630
+#: cui/ui/app.py:631
 msgid "This page could not be displayed."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η εμφάνιση αυτής της σελίδας."
 
-#: cui/ui/app.py:784
+#: cui/ui/app.py:785
 msgid "Unexpected error"
-msgstr ""
+msgstr "Απρόσμενο σφάλμα"
 
-#: cui/ui/app.py:858
+#: cui/ui/app.py:859
 msgid "Logged out."
-msgstr ""
+msgstr "Αποσυνδεθήκατε."
 
-#: cui/ui/app.py:877 cui/ui/app.py:887
+#: cui/ui/app.py:878 cui/ui/app.py:888
 msgid "Keyboard configuration"
 msgstr "Ρύθμιση πληκτρολογίου"
 
-#: cui/ui/app.py:878
+#: cui/ui/app.py:879
 msgid "Could not enumerate keymaps (is localectl installed?)."
 msgstr ""
-"Δεν ήταν δυνατή η απαρίθμηση των χαρτών πληκτρολογίου (είναι εγκατεστημένο "
-"το localectl;)."
+"Δεν ήταν δυνατή η λήψη της λίστας διατάξεων πληκτρολογίου (είναι "
+"εγκατεστημένο το localectl;)."
 
-#: cui/ui/app.py:888
+#: cui/ui/app.py:889
 msgid "Failed to set the keyboard layout."
-msgstr ""
+msgstr "Αποτυχία ορισμού της διάταξης πληκτρολογίου."
 
-#: cui/ui/app.py:890
+#: cui/ui/app.py:891
 #, python-format
 msgid "Keyboard layout set to %s."
 msgstr "Η διάταξη πληκτρολογίου ορίστηκε σε %s."
 
-#: cui/ui/app.py:894
+#: cui/ui/app.py:895
 msgid "Setting keyboard layout"
-msgstr ""
+msgstr "Ορισμός διάταξης πληκτρολογίου"
 
-#: cui/ui/app.py:898
+#: cui/ui/app.py:899
 msgid "Select keyboard layout"
 msgstr "Επιλογή διάταξης πληκτρολογίου"
 
-#: cui/ui/app.py:905 cui/ui/pages/region.py:79
+#: cui/ui/app.py:906 cui/ui/pages/region.py:79
 msgid "Language configuration"
-msgstr ""
+msgstr "Ρύθμιση γλώσσας"
 
-#: cui/ui/app.py:906
+#: cui/ui/app.py:907
 msgid "Failed to set the system language."
-msgstr ""
+msgstr "Αποτυχία ορισμού της γλώσσας συστήματος."
 
-#: cui/ui/app.py:912
+#: cui/ui/app.py:913
 #, python-format
 msgid "System language set to %s."
-msgstr ""
+msgstr "Η γλώσσα συστήματος ορίστηκε σε %s."
 
-#: cui/ui/app.py:914
+#: cui/ui/app.py:915
 msgid "Setting system language"
-msgstr ""
+msgstr "Ορισμός γλώσσας συστήματος"
 
 #: cui/ui/dialogs.py:36 cui/ui/dialogs.py:70 cui/ui/dialogs.py:86
 #: cui/ui/dialogs.py:87 cui/ui/dialogs.py:161 cui/ui/dialogs.py:225
-#: cui/ui/pages/net.py:194 cui/ui/pages/net.py:284 cui/ui/pages/net.py:307
+#: cui/ui/pages/net.py:202 cui/ui/pages/net.py:292 cui/ui/pages/net.py:315
 msgid "Cancel"
-msgstr ""
+msgstr "Ακύρωση"
 
 #: cui/ui/dialogs.py:48 cui/ui/dialogs.py:58
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: cui/ui/dialogs.py:150
 msgid "User"
-msgstr ""
+msgstr "Χρήστης"
 
 #: cui/ui/dialogs.py:151 cui/ui/pages/software.py:53
 msgid "Password"
-msgstr ""
+msgstr "Κωδικός"
 
 #: cui/ui/dialogs.py:155
 msgid "Log in to change settings."
-msgstr ""
+msgstr "Συνδεθείτε για να αλλάξετε ρυθμίσεις."
 
 #: cui/ui/dialogs.py:185
 msgid "Checking credentials"
-msgstr ""
+msgstr "Έλεγχος διαπιστευτηρίων"
 
 #: cui/ui/dialogs.py:190
 msgid "Logging in is not possible: python3-pamela is not installed."
-msgstr ""
+msgstr "Η σύνδεση δεν είναι δυνατή: το python3-pamela δεν είναι εγκατεστημένο."
 
 #: cui/ui/dialogs.py:202
 msgid "Incorrect credentials. Access denied!"
-msgstr ""
+msgstr "Λανθασμένα διαπιστευτήρια. Η πρόσβαση απορρίφθηκε!"
 
 #: cui/ui/dialogs.py:225 cui/ui/dialogs.py:296
 msgid "Filter"
-msgstr ""
+msgstr "Φίλτρο"
 
 #: cui/ui/dialogs.py:225
 msgid "Apply"
-msgstr ""
+msgstr "Εφαρμογή"
 
 #: cui/ui/dialogs.py:294
 msgid "No matches"
-msgstr ""
+msgstr "Κανένα αποτέλεσμα"
 
 #: cui/ui/pages/hostname.py:20
 msgid "The hostname must not be empty."
-msgstr "Το όνομα κεντρικού υπολογιστή δεν πρέπει να είναι κενό."
+msgstr "Το όνομα υπολογιστή δεν πρέπει να είναι κενό."
 
 #: cui/ui/pages/hostname.py:22
 msgid "The hostname must not exceed 253 characters."
-msgstr ""
-"Το όνομα κεντρικού υπολογιστή δεν πρέπει να υπερβαίνει τους 253 χαρακτήρες."
+msgstr "Το όνομα υπολογιστή δεν πρέπει να υπερβαίνει τους 253 χαρακτήρες."
 
 #: cui/ui/pages/hostname.py:25
 msgid "Each hostname label must be 1 to 63 characters long."
 msgstr ""
-"Κάθε ετικέτα του ονόματος κεντρικού υπολογιστή πρέπει να έχει μήκος από 1 "
-"έως 63 χαρακτήρες."
+"Κάθε τμήμα του ονόματος υπολογιστή πρέπει να έχει μήκος από 1 έως 63 "
+"χαρακτήρες."
 
 #: cui/ui/pages/hostname.py:27
 msgid ""
 "Hostname labels may only contain letters, digits and hyphens, and must not "
 "start or end with a hyphen."
 msgstr ""
-"Οι ετικέτες του ονόματος κεντρικού υπολογιστή μπορούν να περιέχουν μόνο "
-"γράμματα, ψηφία και παύλες και δεν πρέπει να ξεκινούν ή να τελειώνουν με "
-"παύλα."
+"Τα τμήματα του ονόματος υπολογιστή μπορούν να περιέχουν μόνο γράμματα, ψηφία "
+"και παύλες και δεν πρέπει να αρχίζουν ή να τελειώνουν με παύλα."
 
 #: cui/ui/pages/hostname.py:41
 msgid ""
 "Enter the system hostname. Letters, digits, hyphens and dots are allowed."
 msgstr ""
-"Εισαγάγετε το όνομα κεντρικού υπολογιστή του συστήματος. Επιτρέπονται "
-"γράμματα, ψηφία, παύλες και τελείες."
+"Εισαγάγετε το όνομα υπολογιστή του συστήματος. Επιτρέπονται γράμματα, ψηφία, "
+"παύλες και τελείες."
 
 #: cui/ui/pages/hostname.py:52
 msgid "No hostname has been set yet. The current name is temporary."
 msgstr ""
+"Δεν έχει οριστεί ακόμη όνομα υπολογιστή. Το τρέχον όνομα είναι προσωρινό."
 
-#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:193 cui/ui/pages/net.py:306
+#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:201 cui/ui/pages/net.py:314
 #: cui/ui/pages/region.py:68 cui/ui/pages/software.py:57
 msgid "Save"
-msgstr ""
+msgstr "Αποθήκευση"
 
 #: cui/ui/pages/hostname.py:71
 msgid "Failed to set the hostname."
-msgstr "Αποτυχία ορισμού του ονόματος κεντρικού υπολογιστή."
+msgstr "Αποτυχία ορισμού του ονόματος υπολογιστή."
 
 #: cui/ui/pages/hostname.py:74
 msgid "Hostname set, but /etc/hosts could not be updated."
 msgstr ""
-"Το όνομα κεντρικού υπολογιστή ορίστηκε, αλλά δεν ήταν δυνατή η ενημέρωση "
-"του /etc/hosts."
+"Το όνομα υπολογιστή ορίστηκε, αλλά δεν ήταν δυνατή η ενημέρωση του /etc/"
+"hosts."
 
 #: cui/ui/pages/hostname.py:81
 #, python-format
 msgid "Hostname set to %s."
-msgstr ""
+msgstr "Το όνομα υπολογιστή ορίστηκε σε %s."
 
 #: cui/ui/pages/hostname.py:84
 msgid "Setting hostname"
-msgstr ""
+msgstr "Ορισμός ονόματος υπολογιστή"
 
 #: cui/ui/pages/__init__.py:22 cui/ui/pages/overview.py:223
 msgid "System"
-msgstr ""
+msgstr "Σύστημα"
 
 #: cui/ui/pages/__init__.py:25
 msgid "Tools"
-msgstr ""
+msgstr "Εργαλεία"
 
 #: cui/ui/pages/logs.py:164
 msgid "Logs"
-msgstr ""
+msgstr "Αρχεία καταγραφής"
 
 #: cui/ui/pages/logs.py:167
 msgid "Messages of the grommunio services since the last boot."
-msgstr ""
+msgstr "Μηνύματα των υπηρεσιών του grommunio από την τελευταία εκκίνηση."
 
 #: cui/ui/pages/logs.py:174
 msgid "Service"
-msgstr ""
+msgstr "Υπηρεσία"
 
 #: cui/ui/pages/logs.py:174
 msgid "Lines"
-msgstr ""
+msgstr "Γραμμές"
 
 #: cui/ui/pages/logs.py:174
 msgid "Reload"
-msgstr ""
+msgstr "Ανανέωση"
 
 #: cui/ui/pages/logs.py:194
 msgid "The Python module for the systemd journal is not installed."
-msgstr ""
+msgstr "Η μονάδα Python για το ημερολόγιο του systemd δεν είναι εγκατεστημένη."
 
 #: cui/ui/pages/logs.py:197 cui/ui/pages/software.py:100 cui/ui/pages/web.py:62
 #: cui/ui/pages/web.py:207 cui/ui/pages/web.py:217 cui/ui/pages/web.py:227
 msgid "One moment, please ..."
-msgstr ""
+msgstr "Μια στιγμή…"
 
 #: cui/ui/pages/logs.py:220
 #, python-format
 msgid "%d lines"
-msgstr ""
+msgstr "Γραμμές: %d"
 
 #: cui/ui/pages/logs.py:227
 msgid "No messages."
-msgstr ""
+msgstr "Δεν υπάρχουν μηνύματα."
 
-#: cui/ui/pages/net.py:36 cui/ui/pages/net.py:132
+#: cui/ui/pages/net.py:41 cui/ui/pages/net.py:140
 msgid "Create bond device"
-msgstr ""
+msgstr "Νέα διεπαφή bond"
 
-#: cui/ui/pages/net.py:43
+#: cui/ui/pages/net.py:48
 msgid ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
 msgstr ""
+"Δημιουργία νέας διεπαφής bond. Επιλέξτε τη λειτουργία, το διάστημα MIIMON "
+"και τουλάχιστον μία φυσική διεπαφή."
 
-#: cui/ui/pages/net.py:46
+#: cui/ui/pages/net.py:51
 msgid "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
 msgstr ""
+"Μία τιμή ανά γραμμή. Διευθύνσεις σε μορφή CIDR, διαδρομές ως «<προορισμός> "
+"via <πύλη>»."
 
-#: cui/ui/pages/net.py:48
+#: cui/ui/pages/net.py:53
 msgid "Interfaces, addresses, routes and name servers."
-msgstr ""
+msgstr "Διεπαφές, διευθύνσεις, διαδρομές και διακομιστές DNS."
 
-#: cui/ui/pages/net.py:96
+#: cui/ui/pages/net.py:101 cui/ui/pages/net.py:118
 msgid "static"
-msgstr ""
+msgstr "στατική"
 
-#: cui/ui/pages/net.py:117
-msgid "Interface"
-msgstr ""
-
-#: cui/ui/pages/net.py:117
-msgid "Type"
-msgstr ""
-
-#: cui/ui/pages/net.py:118 cui/ui/pages/web.py:72 cui/ui/pages/web.py:90
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:126 cui/ui/pages/web.py:72
+#: cui/ui/pages/web.py:90
 msgid "State"
-msgstr ""
+msgstr "Κατάσταση"
 
-#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:158
-msgid "Addresses"
-msgstr ""
-
-#: cui/ui/pages/net.py:119 cui/ui/pages/net.py:295
-msgid "Mode"
-msgstr ""
-
-#: cui/ui/pages/net.py:121
-msgid "No network interfaces found."
-msgstr ""
-
-#: cui/ui/pages/net.py:124
-msgid "no IPv4"
-msgstr ""
-
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "up"
-msgstr ""
+msgstr "ενεργή"
 
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "down"
-msgstr ""
+msgstr "ανενεργή"
 
-#: cui/ui/pages/net.py:136
+#: cui/ui/pages/net.py:112 cui/ui/pages/net.py:114 cui/ui/pages/net.py:125
+msgid "Interface"
+msgstr "Διεπαφή"
+
+#: cui/ui/pages/net.py:116 cui/ui/pages/net.py:125
+msgid "Type"
+msgstr "Τύπος"
+
+#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:127 cui/ui/pages/net.py:303
+msgid "Mode"
+msgstr "Λειτουργία"
+
+#: cui/ui/pages/net.py:126 cui/ui/pages/net.py:166
+msgid "Addresses"
+msgstr "Διευθύνσεις"
+
+#: cui/ui/pages/net.py:129
+msgid "No network interfaces found."
+msgstr "Δεν βρέθηκαν διεπαφές δικτύου."
+
+#: cui/ui/pages/net.py:132
+msgid "no IPv4"
+msgstr "χωρίς IPv4"
+
+#: cui/ui/pages/net.py:144
 msgid "Interfaces"
-msgstr ""
+msgstr "Διεπαφές"
 
-#: cui/ui/pages/net.py:138
+#: cui/ui/pages/net.py:146
 msgid "Default gateway"
-msgstr ""
+msgstr "Προεπιλεγμένη πύλη"
 
-#: cui/ui/pages/net.py:140 cui/ui/pages/net.py:166
+#: cui/ui/pages/net.py:148 cui/ui/pages/net.py:174
 msgid "DNS servers"
-msgstr ""
+msgstr "Διακομιστές DNS"
 
-#: cui/ui/pages/net.py:142
+#: cui/ui/pages/net.py:150
 msgid "Backend"
-msgstr ""
+msgstr "Backend"
 
-#: cui/ui/pages/net.py:143
+#: cui/ui/pages/net.py:151
 msgid "Routes and name servers"
-msgstr ""
+msgstr "Διαδρομές και διακομιστές DNS"
 
-#: cui/ui/pages/net.py:159
+#: cui/ui/pages/net.py:167 cui/ui/pages/net.py:222
 msgid "Gateway IPv4"
-msgstr ""
+msgstr "Πύλη IPv4"
 
-#: cui/ui/pages/net.py:160
+#: cui/ui/pages/net.py:168 cui/ui/pages/net.py:223
 msgid "Gateway IPv6"
-msgstr ""
+msgstr "Πύλη IPv6"
 
-#: cui/ui/pages/net.py:162
+#: cui/ui/pages/net.py:170
 msgid "Static routes"
-msgstr ""
+msgstr "Στατικές διαδρομές"
 
-#: cui/ui/pages/net.py:175
+#: cui/ui/pages/net.py:183
 msgid "Device"
-msgstr ""
+msgstr "Συσκευή"
 
-#: cui/ui/pages/net.py:187
+#: cui/ui/pages/net.py:195
 #, python-format
 msgid "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
-msgstr ""
+msgstr "Λειτουργία bond: %(mode)s   MIIMON: %(miimon)d ms   Μέλη: %(members)s"
 
-#: cui/ui/pages/net.py:190
+#: cui/ui/pages/net.py:198
 msgid "(none)"
-msgstr ""
+msgstr "(κανένα)"
 
-#: cui/ui/pages/net.py:210
+#: cui/ui/pages/net.py:218
 #, python-format
 msgid "Invalid address '%(addr)s': %(err)s"
-msgstr ""
-
-#: cui/ui/pages/net.py:219
-#, python-format
-msgid "Invalid %(label)s '%(gw)s': %(err)s"
-msgstr ""
+msgstr "Μη έγκυρη διεύθυνση «%(addr)s»: %(err)s"
 
 #: cui/ui/pages/net.py:227
 #, python-format
-msgid "Invalid route '%(line)s': %(err)s"
-msgstr ""
+msgid "Invalid %(label)s '%(gw)s': %(err)s"
+msgstr "%(label)s: μη έγκυρη τιμή «%(gw)s»: %(err)s"
 
-#: cui/ui/pages/net.py:237
+#: cui/ui/pages/net.py:235
+#, python-format
+msgid "Invalid route '%(line)s': %(err)s"
+msgstr "Μη έγκυρη διαδρομή «%(line)s»: %(err)s"
+
+#: cui/ui/pages/net.py:245
 #, python-format
 msgid "Invalid DNS server '%(d)s': %(err)s"
-msgstr ""
+msgstr "Μη έγκυρος διακομιστής DNS «%(d)s»: %(err)s"
 
-#: cui/ui/pages/net.py:266
+#: cui/ui/pages/net.py:274
 msgid "Network configuration"
-msgstr ""
+msgstr "Ρύθμιση δικτύου"
 
-#: cui/ui/pages/net.py:267
+#: cui/ui/pages/net.py:275
 msgid "Failed to write the interface configuration."
-msgstr ""
+msgstr "Αποτυχία εγγραφής των ρυθμίσεων της διεπαφής."
 
-#: cui/ui/pages/net.py:269
+#: cui/ui/pages/net.py:277
 #, python-format
 msgid "Interface %(iface)s saved."
-msgstr ""
+msgstr "Οι ρυθμίσεις της διεπαφής %(iface)s αποθηκεύτηκαν."
 
-#: cui/ui/pages/net.py:272 cui/ui/pages/net.py:347
+#: cui/ui/pages/net.py:280 cui/ui/pages/net.py:355
 msgid "Applying network configuration"
-msgstr ""
-
-#: cui/ui/pages/net.py:282
-msgid "No physical interfaces available for bonding."
-msgstr ""
+msgstr "Εφαρμογή ρυθμίσεων δικτύου"
 
 #: cui/ui/pages/net.py:290
-msgid "Bond name"
-msgstr ""
+msgid "No physical interfaces available for bonding."
+msgstr "Δεν υπάρχουν φυσικές διεπαφές διαθέσιμες για bond."
 
-#: cui/ui/pages/net.py:291
-msgid "MIIMON (ms)"
-msgstr ""
+#: cui/ui/pages/net.py:298
+msgid "Bond name"
+msgstr "Όνομα διεπαφής bond"
 
 #: cui/ui/pages/net.py:299
-msgid "Members"
-msgstr ""
+msgid "MIIMON (ms)"
+msgstr "MIIMON (ms)"
 
-#: cui/ui/pages/net.py:317
-msgid "Bond name must look like 'bond0', 'bond1', ..."
-msgstr ""
+#: cui/ui/pages/net.py:307
+msgid "Members"
+msgstr "Μέλη"
 
 #: cui/ui/pages/net.py:325
+msgid "Bond name must look like 'bond0', 'bond1', ..."
+msgstr "Το όνομα της διεπαφής bond πρέπει να έχει τη μορφή «bond0», «bond1», …"
+
+#: cui/ui/pages/net.py:333
 msgid "MIIMON must be a positive integer (milliseconds)."
 msgstr ""
+"Το MIIMON πρέπει να είναι θετικός ακέραιος (σε χιλιοστά του δευτερολέπτου)."
 
-#: cui/ui/pages/net.py:331 cui/ui/pages/net.py:340
+#: cui/ui/pages/net.py:339 cui/ui/pages/net.py:348
 msgid "Bond creation"
-msgstr ""
+msgstr "Δημιουργία διεπαφής bond"
 
-#: cui/ui/pages/net.py:332
+#: cui/ui/pages/net.py:340
 msgid "Select at least one physical member."
-msgstr ""
+msgstr "Επιλέξτε τουλάχιστον μία φυσική διεπαφή."
 
-#: cui/ui/pages/net.py:341
+#: cui/ui/pages/net.py:349
 msgid "Failed to create the bond device."
-msgstr ""
+msgstr "Αποτυχία δημιουργίας της διεπαφής bond."
 
-#: cui/ui/pages/net.py:343
+#: cui/ui/pages/net.py:351
 #, python-format
 msgid "Bond %(name)s created with %(count)d members."
-msgstr ""
+msgstr "Η διεπαφή bond %(name)s δημιουργήθηκε (μέλη: %(count)d)."
 
 #: cui/ui/pages/overview.py:50
 msgid "Overview"
-msgstr ""
+msgstr "Επισκόπηση"
 
 #: cui/ui/pages/overview.py:56
 msgid "There are still some tasks missing to run/use grommunio."
-msgstr ""
+msgstr "Απομένουν ακόμη ορισμένα βήματα για να λειτουργήσει το grommunio."
 
 #: cui/ui/pages/overview.py:57
 msgid "grommunio is set up on this system."
-msgstr ""
+msgstr "Το grommunio έχει ρυθμιστεί σε αυτό το σύστημα."
 
 #: cui/ui/pages/overview.py:87 cui/ui/pages/overview.py:92
 #: cui/ui/pages/overview.py:95 cui/ui/pages/overview.py:111
 #: cui/ui/pages/web.py:29 cui/ui/pages/web.py:84 cui/ui/pages/web.py:130
 #: cui/ui/pages/web.py:194 cui/ui/pages/web.py:222
 msgid "Web console"
-msgstr ""
+msgstr "Κονσόλα web"
 
 #: cui/ui/pages/overview.py:88 cui/ui/pages/overview.py:99
 #: cui/ui/pages/web.py:141 cui/ui/pages/web.py:146 cui/web/server.py:113
 msgid "One-time password"
-msgstr ""
+msgstr "Κωδικός μίας χρήσης"
 
 #: cui/ui/pages/overview.py:101 cui/ui/pages/web.py:143
 #, python-format
 msgid "works once, until %s"
-msgstr ""
+msgstr "ισχύει μία φορά, έως τις %s"
 
 #: cui/ui/pages/overview.py:106 cui/ui/pages/web.py:160
 msgid "Show one-time password"
-msgstr ""
+msgstr "Εμφάνιση κωδικού μίας χρήσης"
 
 #: cui/ui/pages/overview.py:119
 msgid "Set system password"
-msgstr ""
+msgstr "Ορισμός κωδικού συστήματος"
 
 #: cui/ui/pages/overview.py:120
 msgid "Configure network"
-msgstr ""
+msgstr "Ρύθμιση δικτύου"
 
 #: cui/ui/pages/overview.py:121
 msgid "Set hostname"
-msgstr ""
+msgstr "Ορισμός ονόματος υπολογιστή"
 
 #: cui/ui/pages/overview.py:122
 msgid "Run setup wizard"
-msgstr ""
+msgstr "Έναρξη ρύθμισης"
 
 #: cui/ui/pages/overview.py:154
 msgid "Ready"
-msgstr ""
+msgstr "Έτοιμο"
 
 #: cui/ui/pages/overview.py:156
 msgid "Action needed"
-msgstr ""
+msgstr "Απαιτείται ενέργεια"
 
 #: cui/ui/pages/overview.py:158
 msgid "Warning"
-msgstr ""
+msgstr "Προειδοποίηση"
 
 #: cui/ui/pages/overview.py:159 cui/ui/pages/passwords.py:89
 #: cui/ui/pages/setup.py:43
 msgid "Status"
-msgstr ""
+msgstr "Κατάσταση"
 
 #: cui/ui/pages/overview.py:160
 #, python-format
 msgid "%(passed)d of %(all)d checks passed"
-msgstr ""
+msgstr "Επιτυχείς έλεγχοι: %(passed)d από %(all)d"
 
 #: cui/ui/pages/overview.py:165 cui/ui/pages/web.py:93 cui/ui/pages/web.py:96
 msgid "Address"
-msgstr ""
+msgstr "Διεύθυνση"
 
 #: cui/ui/pages/overview.py:170
 msgid "Web interface"
-msgstr ""
+msgstr "Διεπαφή web"
 
 #: cui/ui/pages/overview.py:172
 msgid "after setup"
-msgstr ""
+msgstr "μετά τη ρύθμιση"
 
 #: cui/ui/pages/overview.py:174
 msgid "nginx is not running."
-msgstr ""
+msgstr "Το nginx δεν εκτελείται."
 
 #: cui/ui/pages/overview.py:179
 msgid "Administration"
-msgstr ""
+msgstr "Διαχείριση"
 
 #: cui/ui/pages/overview.py:202
 msgid "Setup"
-msgstr ""
+msgstr "Ρύθμιση"
 
 #: cui/ui/pages/overview.py:209
 msgid "Version"
-msgstr ""
+msgstr "Έκδοση"
 
 #: cui/ui/pages/overview.py:210
 msgid "Kernel"
-msgstr ""
+msgstr "Πυρήνας"
 
 #: cui/ui/pages/overview.py:211
 msgid "Processor"
-msgstr ""
+msgstr "Επεξεργαστής"
 
 #: cui/ui/pages/overview.py:212
 msgid "Memory"
-msgstr ""
+msgstr "Μνήμη"
 
 #: cui/ui/pages/overview.py:213
 msgid "Load"
-msgstr ""
+msgstr "Φόρτος"
 
 #: cui/ui/pages/overview.py:214
 msgid "Running since"
-msgstr ""
+msgstr "Σε λειτουργία από"
 
 #: cui/ui/pages/overview.py:215
 msgid "Last login"
-msgstr ""
+msgstr "Τελευταία σύνδεση"
+
+#: cui/ui/pages/overview.py:215
+msgid "Unknown"
+msgstr "Άγνωστο"
 
 #: cui/ui/pages/overview.py:228
 #, python-format
 msgid "%(used)s of %(total)s"
-msgstr ""
+msgstr "%(used)s από %(total)s"
 
 #: cui/ui/pages/passwords.py:28
 msgid "New password"
-msgstr ""
+msgstr "Νέος κωδικός"
 
 #: cui/ui/pages/passwords.py:30
 msgid "Repeat password"
-msgstr ""
+msgstr "Επανάληψη κωδικού"
 
 #: cui/ui/pages/passwords.py:36
 msgid "Change password"
-msgstr ""
+msgstr "Αλλαγή κωδικού"
 
 #: cui/ui/pages/passwords.py:44
 msgid "The password must not be empty."
-msgstr ""
+msgstr "Ο κωδικός πρόσβασης δεν πρέπει να είναι κενός."
 
 #: cui/ui/pages/passwords.py:49
 msgid "The passwords do not match."
-msgstr ""
+msgstr "Οι κωδικοί πρόσβασης δεν ταιριάζουν."
 
 #: cui/ui/pages/passwords.py:58
 msgid "The password could not be changed."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η αλλαγή του κωδικού πρόσβασης."
 
 #: cui/ui/pages/passwords.py:69
 msgid "Changing password"
-msgstr ""
+msgstr "Αλλαγή κωδικού πρόσβασης"
 
 #: cui/ui/pages/passwords.py:82
 msgid ""
 "Password of the system user root. It protects this console and the web "
 "console."
 msgstr ""
+"Κωδικός πρόσβασης του χρήστη συστήματος root. Προστατεύει αυτή την κονσόλα "
+"και την κονσόλα web."
 
 #: cui/ui/pages/passwords.py:96
 msgid "System password changed."
-msgstr ""
+msgstr "Ο κωδικός συστήματος άλλαξε."
 
 #: cui/ui/pages/passwords.py:105
 msgid "Admin password"
-msgstr ""
+msgstr "Κωδικός διαχειριστή"
 
 #: cui/ui/pages/passwords.py:108
 msgid ""
 "Password of the administrator account of the administration web interface."
 msgstr ""
+"Κωδικός πρόσβασης του λογαριασμού διαχειριστή στη διεπαφή web διαχείρισης."
 
 #: cui/ui/pages/passwords.py:114
 msgid "grommunio-admin is not installed."
-msgstr ""
+msgstr "Το grommunio-admin δεν είναι εγκατεστημένο."
 
 #: cui/ui/pages/passwords.py:122
 #, python-format
@@ -860,107 +886,113 @@ msgid ""
 "grommunio-admin on this system is too old for this. Update the system under "
 "\"%s\" and try again."
 msgstr ""
+"Το grommunio-admin σε αυτό το σύστημα είναι πολύ παλιό για αυτή τη "
+"λειτουργία. Ενημερώστε το σύστημα στην ενότητα «%s» και δοκιμάστε ξανά."
 
 #: cui/ui/pages/passwords.py:124 cui/ui/pages/software.py:26
 msgid "Repository & updates"
-msgstr ""
+msgstr "Πακέτα & ενημερώσεις"
 
 #: cui/ui/pages/passwords.py:128
 msgid "Admin password changed."
-msgstr ""
+msgstr "Ο κωδικός διαχειριστή άλλαξε."
 
 #: cui/ui/pages/region.py:28
 msgid "Time & language"
-msgstr ""
+msgstr "Ώρα και γλώσσα"
 
 #: cui/ui/pages/region.py:31
 msgid "Language, keyboard layout, time zone and time servers."
-msgstr ""
+msgstr "Γλώσσα, διάταξη πληκτρολογίου, ζώνη ώρας και διακομιστές ώρας."
 
 #: cui/ui/pages/region.py:48
 msgid "System language"
-msgstr ""
+msgstr "Γλώσσα συστήματος"
 
 #: cui/ui/pages/region.py:50
 msgid "Keyboard layout"
-msgstr ""
+msgstr "Διάταξη πληκτρολογίου"
 
 #: cui/ui/pages/region.py:52
 msgid "Language"
-msgstr ""
+msgstr "Γλώσσα"
 
 #: cui/ui/pages/region.py:54
 msgid "Timezone"
-msgstr ""
+msgstr "Ζώνη ώρας"
 
 #: cui/ui/pages/region.py:56
 msgid "Current time"
-msgstr ""
+msgstr "Τρέχουσα ώρα"
 
 #: cui/ui/pages/region.py:60
 msgid "Date and time"
-msgstr ""
+msgstr "Ημερομηνία και ώρα"
 
 #: cui/ui/pages/region.py:63
 msgid "Insert the NTP servers separated by <SPACE> char."
-msgstr ""
+msgstr "Εισαγάγετε τους διακομιστές NTP χωρισμένους με κενό διάστημα."
 
 #: cui/ui/pages/region.py:69 cui/ui/pages/region.py:125
 msgid "Time servers"
-msgstr ""
+msgstr "Διακομιστές ώρας"
 
 #: cui/ui/pages/region.py:80
 msgid "Could not enumerate available locales (is localectl installed?)."
 msgstr ""
+"Δεν ήταν δυνατή η λήψη της λίστας διαθέσιμων τοπικών ρυθμίσεων (είναι "
+"εγκατεστημένο το localectl;)."
 
 #: cui/ui/pages/region.py:88
 msgid "Select system language"
-msgstr ""
+msgstr "Επιλογή γλώσσας συστήματος"
 
 #: cui/ui/pages/region.py:93 cui/ui/pages/region.py:103
 msgid "Timezone configuration"
-msgstr ""
+msgstr "Ρύθμιση ζώνης ώρας"
 
 #: cui/ui/pages/region.py:94
 msgid "Could not enumerate timezones (is timedatectl installed?)."
 msgstr ""
+"Δεν ήταν δυνατή η λήψη της λίστας ζωνών ώρας (είναι εγκατεστημένο το "
+"timedatectl;)."
 
 #: cui/ui/pages/region.py:104
 msgid "Failed to set the system timezone."
-msgstr ""
+msgstr "Αποτυχία ορισμού της ζώνης ώρας του συστήματος."
 
 #: cui/ui/pages/region.py:107
 #, python-format
 msgid "System timezone set to %s."
-msgstr ""
+msgstr "Η ζώνη ώρας του συστήματος ορίστηκε σε %s."
 
 #: cui/ui/pages/region.py:110
 msgid "Setting timezone"
-msgstr ""
+msgstr "Ορισμός ζώνης ώρας"
 
 #: cui/ui/pages/region.py:114
 msgid "Select system timezone"
-msgstr ""
+msgstr "Επιλογή ζώνης ώρας συστήματος"
 
 #: cui/ui/pages/region.py:119
 msgid "Enter at least one time server."
-msgstr ""
+msgstr "Εισαγάγετε τουλάχιστον έναν διακομιστή ώρας."
 
 #: cui/ui/pages/region.py:126
 msgid "The time servers could not be saved."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η αποθήκευση των διακομιστών ώρας."
 
 #: cui/ui/pages/region.py:128
 msgid "Time servers saved."
-msgstr ""
+msgstr "Οι διακομιστές ώρας αποθηκεύτηκαν."
 
 #: cui/ui/pages/region.py:132
 msgid "Saving time servers"
-msgstr ""
+msgstr "Αποθήκευση διακομιστών ώρας"
 
 #: cui/ui/pages/setup.py:33
 msgid "Setup wizard"
-msgstr ""
+msgstr "Οδηγός ρύθμισης"
 
 #: cui/ui/pages/setup.py:36
 msgid ""
@@ -968,137 +1000,145 @@ msgid ""
 "grommunio databases, TLS certificates, services and the administration web "
 "user interface."
 msgstr ""
+"Εκτελεί το σενάριο grommunio-setup για την αρχική ρύθμιση των βάσεων "
+"δεδομένων του grommunio, των πιστοποιητικών TLS, των υπηρεσιών και της "
+"διεπαφής web διαχείρισης."
 
 #: cui/ui/pages/setup.py:46
 msgid "grommunio-setup is not installed."
-msgstr ""
+msgstr "Το grommunio-setup δεν είναι εγκατεστημένο."
 
 #: cui/ui/pages/setup.py:48
 msgid "Run setup wizard again"
-msgstr ""
+msgstr "Επανάληψη ρύθμισης"
 
 #: cui/ui/pages/setup.py:48
 msgid "Start setup wizard"
-msgstr ""
+msgstr "Έναρξη ρύθμισης"
 
 #: cui/ui/pages/software.py:29
 msgid "Source of the grommunio packages and system updates."
 msgstr ""
+"Προέλευση των πακέτων του grommunio και των ενημερώσεων του συστήματος."
 
 #: cui/ui/pages/software.py:42
 msgid "Use \"community\" repository"
-msgstr ""
+msgstr "Χρήση αποθετηρίου «community»"
 
 #: cui/ui/pages/software.py:45
 msgid "Use \"supported\" repository"
-msgstr ""
+msgstr "Χρήση αποθετηρίου «supported»"
 
 #: cui/ui/pages/software.py:52
 msgid "Username"
-msgstr ""
+msgstr "Όνομα χρήστη"
 
 #: cui/ui/pages/software.py:59
 msgid "Repository"
-msgstr ""
+msgstr "Αποθετήριο"
 
 #: cui/ui/pages/software.py:62
 msgid ""
 "Executes the system package manager for the installation of newer component "
 "versions."
 msgstr ""
+"Εκτελεί τον διαχειριστή πακέτων του συστήματος για την εγκατάσταση νεότερων "
+"εκδόσεων των στοιχείων."
 
 #: cui/ui/pages/software.py:66
 msgid "Update the system"
-msgstr ""
+msgstr "Ενημέρωση συστήματος"
 
 #: cui/ui/pages/software.py:67
 msgid "Updates"
-msgstr ""
+msgstr "Ενημερώσεις"
 
 #: cui/ui/pages/software.py:84
 msgid "Enter the username."
-msgstr ""
+msgstr "Εισαγάγετε το όνομα χρήστη."
 
 #: cui/ui/pages/software.py:86
 msgid "Enter the password."
-msgstr ""
+msgstr "Εισαγάγετε τον κωδικό πρόσβασης."
 
 #: cui/ui/pages/software.py:97
 msgid "Software repository selection"
-msgstr ""
+msgstr "Επιλογή αποθετηρίου"
 
 #: cui/ui/pages/software.py:109
 msgid "System update"
-msgstr ""
+msgstr "Ενημέρωση συστήματος"
 
 #: cui/ui/pages/software.py:110
 msgid "No supported package manager (zypper, dnf, apt-get) was found."
 msgstr ""
+"Δεν βρέθηκε υποστηριζόμενος διαχειριστής πακέτων (zypper, dnf, apt-get)."
 
 #: cui/ui/pages/software.py:115
 #, python-format
 msgid "Please wait while %s is invoked."
-msgstr ""
+msgstr "Περιμένετε, εκτελείται το %s."
 
 #: cui/ui/pages/software.py:119
 msgid "The update has been cancelled."
-msgstr ""
+msgstr "Η ενημέρωση ακυρώθηκε."
 
 #: cui/ui/pages/software.py:122
 msgid "Press ENTER to return to the CUI."
-msgstr ""
+msgstr "Πατήστε Enter για επιστροφή στο CUI."
 
 #: cui/ui/pages/tools.py:21
 msgid "Terminal"
-msgstr ""
+msgstr "Τερματικό"
 
 #: cui/ui/pages/tools.py:24
 msgid "Starts terminal for advanced system configuration."
-msgstr ""
+msgstr "Ανοίγει τερματικό για προχωρημένη ρύθμιση του συστήματος."
 
 #: cui/ui/pages/tools.py:29 cui/ui/pages/tools.py:38
 msgid "To return to the CUI, issue the `exit` command."
-msgstr ""
+msgstr "Για να επιστρέψετε στο CUI, εκτελέστε την εντολή `exit`."
 
 #: cui/ui/pages/tools.py:32
 msgid "Open terminal"
-msgstr ""
+msgstr "Άνοιγμα τερματικού"
 
 #: cui/ui/pages/tools.py:53
 msgid "Power"
-msgstr ""
+msgstr "Τροφοδοσία"
 
 #: cui/ui/pages/tools.py:56
 msgid "Restart or power off this system."
-msgstr ""
+msgstr "Επανεκκίνηση ή τερματισμός λειτουργίας αυτού του συστήματος."
 
 #: cui/ui/pages/tools.py:59 cui/ui/pages/tools.py:67
 msgid "Reboot"
-msgstr ""
+msgstr "Επανεκκίνηση"
 
 #: cui/ui/pages/tools.py:60 cui/ui/pages/tools.py:72 cui/ui/pages/tools.py:73
 msgid "Shutdown"
-msgstr ""
+msgstr "Τερματισμός"
 
 #: cui/ui/pages/tools.py:67
 msgid "The system will restart now."
-msgstr ""
+msgstr "Το σύστημα θα επανεκκινηθεί τώρα."
 
 #: cui/ui/pages/tools.py:72
 msgid "The system will shut down and power off."
-msgstr ""
+msgstr "Το σύστημα θα τερματίσει τη λειτουργία του και θα απενεργοποιηθεί."
 
 #: cui/ui/pages/web.py:32
 msgid "This console in a web browser, over an encrypted connection."
 msgstr ""
+"Αυτή η κονσόλα σε πρόγραμμα περιήγησης, μέσω κρυπτογραφημένης σύνδεσης."
 
 #: cui/ui/pages/web.py:65
 msgid "The web console is not installed on this system."
-msgstr ""
+msgstr "Η κονσόλα web δεν είναι εγκατεστημένη σε αυτό το σύστημα."
 
 #: cui/ui/pages/web.py:72
 msgid "off"
-msgstr ""
+msgstr "απενεργοποιημένη"
 
 #: cui/ui/pages/web.py:75
 #, python-format
@@ -1106,154 +1146,176 @@ msgid ""
 "Once switched on, the web console starts with the system and listens on port "
 "%d."
 msgstr ""
+"Μόλις ενεργοποιηθεί, η κονσόλα web ξεκινά μαζί με το σύστημα και δέχεται "
+"συνδέσεις στη θύρα %d."
 
 #: cui/ui/pages/web.py:79
 msgid "It is switched on but does not run; see Logs, grommunio-cui-web."
 msgstr ""
+"Η κονσόλα web είναι ενεργοποιημένη, αλλά δεν εκτελείται. Δείτε «Αρχεία "
+"καταγραφής», grommunio-cui-web."
 
 #: cui/ui/pages/web.py:83
 msgid "Switch on"
-msgstr ""
+msgstr "Ενεργοποίηση"
 
 #: cui/ui/pages/web.py:90
 msgid "on"
-msgstr ""
+msgstr "ενεργοποιημένη"
 
 #: cui/ui/pages/web.py:101 cui/ui/pages/web.py:212
 msgid "Firewall"
-msgstr ""
+msgstr "Τείχος προστασίας"
 
 #: cui/ui/pages/web.py:102
 #, python-format
 msgid "%(firewall)s blocks port %(port)d."
-msgstr ""
+msgstr "Το %(firewall)s αποκλείει τη θύρα %(port)d."
 
 #: cui/ui/pages/web.py:105 cui/ui/pages/web.py:109
 msgid "Certificate"
-msgstr ""
+msgstr "Πιστοποιητικό"
 
 #: cui/ui/pages/web.py:106
 msgid ""
 "self-signed: the browser warns about it. Compare the fingerprint it shows "
 "with this one:"
 msgstr ""
+"αυτοϋπογεγραμμένο: το πρόγραμμα περιήγησης θα εμφανίσει προειδοποίηση. "
+"Συγκρίνετε το αποτύπωμα που εμφανίζει με αυτό:"
 
 #: cui/ui/pages/web.py:110
 msgid ""
 "the certificate of grommunio (from the setup). If the browser warns about "
 "it, compare the fingerprint it shows with this one:"
 msgstr ""
+"το πιστοποιητικό του grommunio (από τη ρύθμιση). Αν το πρόγραμμα περιήγησης "
+"εμφανίσει προειδοποίηση, συγκρίνετε το αποτύπωμα που εμφανίζει με αυτό:"
 
 #: cui/ui/pages/web.py:117
 msgid "Session"
-msgstr ""
+msgstr "Συνεδρία"
 
 #: cui/ui/pages/web.py:118
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter."
 msgstr ""
+"Μια εντολή που ξεκίνησε στην κονσόλα web εκτελείται ακόμη (μια ενημέρωση, ο "
+"οδηγός ρύθμισης ή ένα κέλυφος) ή περιμένει να πατηθεί Enter."
 
 #: cui/ui/pages/web.py:124
 msgid "Open port"
-msgstr ""
+msgstr "Άνοιγμα θύρας"
 
 #: cui/ui/pages/web.py:126 cui/ui/pages/web.py:231 cui/ui/pages/web.py:234
 msgid "End it"
-msgstr ""
+msgstr "Διακοπή"
 
 #: cui/ui/pages/web.py:127 cui/ui/pages/web.py:181
 msgid "Switch off"
-msgstr ""
+msgstr "Απενεργοποίηση"
 
 #: cui/ui/pages/web.py:136
 msgid ""
 "root has no password yet, so the web console asks for a one-time password. "
 "Each one works once, for 15 minutes."
 msgstr ""
+"Ο root δεν έχει ακόμη κωδικό πρόσβασης, γι' αυτό η κονσόλα web ζητά κωδικό "
+"μίας χρήσης. Καθένας ισχύει μία φορά, για 15 λεπτά."
 
 #: cui/ui/pages/web.py:147
 msgid "shown here when you ask for one"
-msgstr ""
+msgstr "εμφανίζεται εδώ όταν ζητήσετε έναν"
 
 #: cui/ui/pages/web.py:153 cui/ui/pages/web.py:156
 msgid "Logged in"
-msgstr ""
+msgstr "Συνδεδεμένος"
 
 #: cui/ui/pages/web.py:153
 msgid "nobody"
-msgstr ""
+msgstr "κανένας"
 
 #: cui/ui/pages/web.py:156
 #, python-format
 msgid "from %(address)s since %(time)s"
-msgstr ""
+msgstr "από %(address)s, από τις %(time)s"
 
 #: cui/ui/pages/web.py:163 cui/ui/pages/web.py:242
 msgid "Log out web user"
-msgstr ""
+msgstr "Αποσύνδεση χρήστη web"
 
 #: cui/ui/pages/web.py:175
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter. Switching off ends it."
 msgstr ""
+"Μια εντολή που ξεκίνησε στην κονσόλα web εκτελείται ακόμη (μια ενημέρωση, ο "
+"οδηγός ρύθμισης ή ένα κέλυφος) ή περιμένει να πατηθεί Enter. Η "
+"απενεργοποίηση τη διακόπτει."
 
 #: cui/ui/pages/web.py:179
 msgid "The web console stops, and whoever is logged in to it is logged out."
 msgstr ""
+"Η κονσόλα web σταματά και όποιος είναι συνδεδεμένος σε αυτήν αποσυνδέεται."
 
 #: cui/ui/pages/web.py:191
 msgid "The web console could not be switched on."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η ενεργοποίηση της κονσόλας web."
 
 #: cui/ui/pages/web.py:193
 msgid "The web console could not be switched off."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η απενεργοποίηση της κονσόλας web."
 
 #: cui/ui/pages/web.py:213
 msgid "The port could not be opened."
-msgstr ""
+msgstr "Δεν ήταν δυνατό το άνοιγμα της θύρας."
 
 #: cui/ui/pages/web.py:232
 msgid ""
 "Ends the command started in the web console, as if its terminal were closed. "
 "An update ended this way may leave the system half updated."
 msgstr ""
+"Διακόπτει την εντολή που ξεκίνησε στην κονσόλα web, σαν να έκλεισε το "
+"τερματικό της. Μια ενημέρωση που διακόπτεται έτσι μπορεί να αφήσει το "
+"σύστημα μερικώς ενημερωμένο."
 
 #: cui/ui/pages/web.py:239
 msgid "The web user has been logged out."
-msgstr ""
+msgstr "Ο χρήστης web αποσυνδέθηκε."
 
 #: cui/ui/pages/web.py:243
 msgid ""
 "The browser has to log in again. Programs started from the web console, such "
 "as an update, are left to finish."
 msgstr ""
+"Το πρόγραμμα περιήγησης πρέπει να συνδεθεί ξανά. Τα προγράμματα που "
+"ξεκίνησαν από την κονσόλα web, όπως μια ενημέρωση, συνεχίζουν μέχρι να "
+"ολοκληρωθούν."
 
-#: cui/util.py:190
+#: cui/util.py:246
 msgid "No name found"
-msgstr ""
+msgstr "Δεν βρέθηκε όνομα"
 
-#: cui/util.py:191 cui/util.py:200
+#: cui/util.py:247 cui/util.py:256
 msgid "No version detectable"
-msgstr ""
+msgstr "Δεν ανιχνεύθηκε έκδοση"
 
 #: cui/web/server.py:103
 msgid "grommunio console"
-msgstr ""
+msgstr "Κονσόλα grommunio"
 
 #: cui/web/server.py:104 cui/web/server.py:105
 msgid "Log in"
-msgstr ""
+msgstr "Σύνδεση"
 
 #: cui/web/server.py:106
 msgid "Log in with the password of the system user root."
-msgstr ""
+msgstr "Συνδεθείτε με τον κωδικό πρόσβασης του χρήστη συστήματος root."
 
 #: cui/web/server.py:107
 msgid "Password of root"
-msgstr ""
+msgstr "Κωδικός πρόσβασης του root"
 
 #: cui/web/server.py:109
 msgid ""
@@ -1262,6 +1324,10 @@ msgid ""
 "password\" on the start page or under Tools, Web console; or run \"grommunio-"
 "cui --web-otp\" as root."
 msgstr ""
+"Ο χρήστης συστήματος root δεν έχει ακόμη κωδικό πρόσβασης, γι' αυτό η "
+"κονσόλα web ζητά κωδικό μίας χρήσης. Στην κονσόλα αυτού του διακομιστή, "
+"επιλέξτε «Εμφάνιση κωδικού μίας χρήσης» στην αρχική σελίδα ή στην ενότητα "
+"«Εργαλεία», «Κονσόλα web», ή εκτελέστε «grommunio-cui --web-otp» ως root."
 
 #: cui/web/server.py:115
 msgid ""
@@ -1269,94 +1335,76 @@ msgid ""
 "shows its fingerprint under Tools, Web console. Compare it with the one your "
 "browser shows before you log in."
 msgstr ""
+"Αν το πρόγραμμα περιήγησης σάς προειδοποίησε για το πιστοποιητικό: η κονσόλα "
+"αυτού του διακομιστή εμφανίζει το αποτύπωμά του στην ενότητα «Εργαλεία», "
+"«Κονσόλα web». Συγκρίνετέ το με αυτό που εμφανίζει το πρόγραμμα περιήγησης "
+"πριν συνδεθείτε."
 
 #: cui/web/server.py:119
 msgid "The connection was lost. Connecting again ..."
-msgstr ""
+msgstr "Η σύνδεση χάθηκε. Επανασύνδεση…"
 
 #: cui/web/server.py:120
 msgid "If this persists, load the page again."
-msgstr ""
+msgstr "Αν το πρόβλημα παραμένει, ανανεώστε τη σελίδα."
 
 #: cui/web/server.py:121
 msgid "Load again"
-msgstr ""
+msgstr "Ανανέωση"
 
 #: cui/web/server.py:122
 msgid "The console has been closed."
-msgstr ""
+msgstr "Η κονσόλα έκλεισε."
 
 #: cui/web/server.py:123
 msgid "Start again"
-msgstr ""
+msgstr "Νέα εκκίνηση"
 
 #: cui/web/server.py:124
 msgid "The console has been opened in another window."
-msgstr ""
+msgstr "Η κονσόλα άνοιξε σε άλλο παράθυρο."
 
 #: cui/web/server.py:125
 msgid "Use it here"
-msgstr ""
+msgstr "Χρήση εδώ"
 
 #: cui/web/server.py:126
 msgid ""
 "A console started by an earlier version is still running a command. Finish "
 "it on the console of the server, or wait until it is done, then try again."
 msgstr ""
+"Μια κονσόλα που ξεκίνησε από προηγούμενη έκδοση εκτελεί ακόμη μια εντολή. "
+"Ολοκληρώστε την στην κονσόλα του διακομιστή ή περιμένετε να τελειώσει και "
+"δοκιμάστε ξανά."
 
 #: cui/web/server.py:129
 msgid "The server cannot be reached."
-msgstr ""
+msgstr "Ο διακομιστής δεν είναι προσβάσιμος."
 
 #: cui/web/server.py:130
 msgid "Try again"
-msgstr ""
+msgstr "Επανάληψη"
 
 #: cui/web/server.py:131
 msgid "The password is not correct."
-msgstr ""
+msgstr "Ο κωδικός πρόσβασης δεν είναι σωστός."
 
 #: cui/web/server.py:132
 msgid ""
 "The one-time password is not correct, has been used, or is older than 15 "
 "minutes."
 msgstr ""
+"Ο κωδικός μίας χρήσης δεν είναι σωστός, έχει ήδη χρησιμοποιηθεί ή είναι "
+"παλαιότερος από 15 λεπτά."
 
 #: cui/web/server.py:134
 #, python-format
 msgid "Too many failed attempts. Try again in %d seconds."
-msgstr ""
+msgstr "Πάρα πολλές αποτυχημένες προσπάθειες. Δοκιμάστε ξανά σε %d δευτ."
 
 #: cui/web/server.py:135
 msgid ""
 "Logging in is not possible: python3-pamela is not installed on this server."
 msgstr ""
-
-#~ msgid ""
-#~ "Opens a dialog for selecting the console keyboard layout via localectl."
-#~ msgstr ""
-#~ "Ανοίγει ένα παράθυρο διαλόγου για την επιλογή της διάταξης πληκτρολογίου "
-#~ "της κονσόλας μέσω localectl."
-
-#~ msgid "Change hostname"
-#~ msgstr "Αλλαγή ονόματος κεντρικού υπολογιστή"
-
-#~ msgid "Opens a dialog for changing the system hostname via hostnamectl."
-#~ msgstr ""
-#~ "Ανοίγει ένα παράθυρο διαλόγου για την αλλαγή του ονόματος κεντρικού "
-#~ "υπολογιστή του συστήματος μέσω hostnamectl."
-
-#~ msgid "Idle"
-#~ msgstr "Αδράνεια"
-
-#~ msgid "Opening keyboard layout selection"
-#~ msgstr "Άνοιγμα επιλογής διάταξης πληκτρολογίου"
-
-#~ msgid "Opening hostname configuration"
-#~ msgstr "Άνοιγμα ρύθμισης ονόματος κεντρικού υπολογιστή"
-
-#~ msgid "Hostname: "
-#~ msgstr "Όνομα κεντρικού υπολογιστή: "
-
-#~ msgid "Configure hostname"
-#~ msgstr "Ρύθμιση ονόματος κεντρικού υπολογιστή"
+"Η σύνδεση δεν είναι δυνατή: το python3-pamela δεν είναι εγκατεστημένο σε "
+"αυτόν τον διακομιστή."

@@ -1,15 +1,13 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# Spanish translation of grommunio-cui.
+# Copyright (C) 2026 grommunio GmbH
+# This file is distributed under the same license as the grommunio-cui package.
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: grommunio-cui 2.0\n"
 "Report-Msgid-Bugs-To: dev@grommunio.com\n"
-"POT-Creation-Date: 2026-12-10 16:16+0100\n"
-"PO-Revision-Date: 2024-02-12 14:53+0000\n"
-"Last-Translator: Mike Williams <mike.williams@grommunio.com>\n"
+"POT-Creation-Date: 2026-12-17 15:03+0100\n"
+"PO-Revision-Date: 2026-12-17 15:09+0100\n"
+"Last-Translator: grommunio <dev@grommunio.com>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/grommunio/"
 "grommunio-cui/es/>\n"
 "Language: es\n"
@@ -20,9 +18,9 @@ msgstr ""
 "X-Generator: Weblate 5.4-dev\n"
 
 #: cui/__init__.py:20
-#, fuzzy, python-format
+#, python-format
 msgid "Usage: %s [OPTIONS]"
-msgstr "Uso: {%s} [OPCIONES]"
+msgstr "Uso: %s [OPCIONES]"
 
 #: cui/__init__.py:21
 msgid "\tOPTIONS:"
@@ -30,67 +28,70 @@ msgstr "\tOPCIONES:"
 
 #: cui/__init__.py:22
 msgid "\t\t--help: Show this message."
-msgstr "\t\t--ayuda: Muestra este mensaje."
+msgstr "\t\t--help: Muestra este mensaje."
 
 #: cui/__init__.py:23
 msgid "\t\t-v/--debug: Verbose/Debugging mode."
-msgstr "\t\t-v/--debug: Verbose/Modo de depuración."
+msgstr "\t\t-v/--debug: Modo detallado/de depuración."
 
 #: cui/__init__.py:25
 #, python-format
 msgid "\t\t--web: Run the web console (port %d)."
-msgstr ""
+msgstr "\t\t--web: Ejecuta la consola web (puerto %d)."
 
 #: cui/__init__.py:26
 msgid "\t\t--web-otp: Make a one-time password for the web console."
-msgstr ""
+msgstr "\t\t--web-otp: Genera una contraseña única para la consola web."
 
 #: cui/__init__.py:44
 msgid "Only root can see the one-time password."
-msgstr ""
+msgstr "Solo root puede ver la contraseña única."
 
 #: cui/__init__.py:48
 msgid "The web console is not running."
-msgstr ""
+msgstr "La consola web no se está ejecutando."
 
 #: cui/__init__.py:51 cui/ui/pages/web.py:150
 msgid "The web console asks for the password of root."
-msgstr ""
+msgstr "La consola web pide la contraseña de root."
 
 #: cui/__init__.py:55 cui/ui/pages/overview.py:112 cui/ui/pages/web.py:222
 msgid "No one-time password could be made."
-msgstr ""
+msgstr "No se pudo generar una contraseña única."
 
 #: cui/__init__.py:57
 #, python-format
 msgid ""
 "One-time password for the web console: %(otp)s (works once, for 15 minutes)"
 msgstr ""
+"Contraseña única para la consola web: %(otp)s (válida una vez, durante 15 "
+"minutos)"
 
 #: cui/repo.py:116
 msgid ""
 "Software repository selection has not been updated. Something went wrong "
 "while importing key file."
 msgstr ""
-"La selección del repositorio de software no se ha actualizado. Algo ha ido "
-"mal al importar el archivo de claves."
+"No se ha actualizado la selección del repositorio de software. Se produjo un "
+"error al importar el archivo de clave."
 
 #: cui/repo.py:119
 msgid ""
 "The \"requests\" Python package is required to download the repository key "
 "but is not installed."
 msgstr ""
-"El paquete de Python \"requests\" es necesario para descargar la clave del "
+"El paquete de Python «requests» es necesario para descargar la clave del "
 "repositorio, pero no está instalado."
 
 #: cui/repo.py:128
 #, python-format
 msgid "The grommunio repository is already set up in %s. Change it there."
 msgstr ""
+"El repositorio de grommunio ya está configurado en %s. Modifíquelo allí."
 
 #: cui/repo.py:132
 msgid "download.grommunio.com cannot be reached."
-msgstr ""
+msgstr "No se puede acceder a download.grommunio.com."
 
 #: cui/repo.py:134
 #, python-format
@@ -98,45 +99,48 @@ msgid ""
 "grommunio publishes no packages for this version of the operating system "
 "(%s)."
 msgstr ""
+"grommunio no publica paquetes para esta versión del sistema operativo (%s)."
 
 #: cui/repo.py:137
 msgid ""
 "Please check the credentials for \"supported\"-version or use \"community\"-"
 "version."
 msgstr ""
-"Compruebe las credenciales para la versión \"compatible\" o utilice la "
-"versión \"comunitaria\"."
+"Compruebe las credenciales de la versión «supported» o utilice la versión "
+"«community»."
 
 #: cui/repo.py:140
 #, python-format
 msgid "download.grommunio.com answered with HTTP status %d; try again later."
 msgstr ""
+"download.grommunio.com respondió con el estado HTTP %d; inténtelo de nuevo "
+"más tarde."
 
 #: cui/repo.py:165 cui/repo.py:194
 #, python-format
 msgid "Failed to write repo file %(path)s: %(err)s"
-msgstr ""
+msgstr "No se pudo escribir el archivo de repositorio %(path)s: %(err)s"
 
 #: cui/repo.py:168
 msgid "The repo file has not been changed."
-msgstr "El archivo repo no se ha modificado."
+msgstr "El archivo de repositorio no se ha modificado."
 
 #: cui/repo.py:171
 msgid ""
 "Fetching GPG-KEY file and refreshing repositories. This may take a while ..."
 msgstr ""
-"Obtención del archivo GPG-KEY y actualización de los repositorios. Esto "
-"puede tomar un tiempo ..."
+"Obteniendo la clave GPG y actualizando los repositorios. Esto puede tardar "
+"un rato…"
 
 #: cui/repo.py:176
 #, python-format
 msgid "Could not download the grommunio GPG key from %s."
-msgstr ""
+msgstr "No se pudo descargar la clave GPG de grommunio desde %s."
 
 #: cui/repo.py:184
 #, python-format
 msgid "Failed to write key file %(path)s: %(err)s"
-msgstr ""
+msgstr "No se pudo escribir el archivo de clave %(path)s: %(err)s"
 
 #: cui/repo.py:202
 #, python-format
@@ -144,35 +148,37 @@ msgid ""
 "The repository has been set up, but the package lists could not be refreshed "
 "(%s)."
 msgstr ""
+"El repositorio se ha configurado, pero no se pudieron actualizar las listas "
+"de paquetes (%s)."
 
 #: cui/repo.py:204
 msgid "Software repository selection has been updated."
-msgstr "Se ha actualizado la selección de repositorios de software."
+msgstr "Se ha actualizado la selección del repositorio de software."
 
 #: cui/status.py:92 cui/status.py:95 cui/status.py:97
 #: cui/ui/pages/passwords.py:79
 msgid "System password"
-msgstr ""
+msgstr "Contraseña de sistema"
 
 #: cui/status.py:92 cui/ui/pages/passwords.py:86
 msgid "set"
-msgstr ""
+msgstr "establecida"
 
 #: cui/status.py:95 cui/ui/pages/passwords.py:87
 msgid "disabled"
-msgstr ""
+msgstr "desactivada"
 
 #: cui/status.py:97 cui/ui/pages/passwords.py:88
 msgid "not set"
-msgstr ""
+msgstr "no establecida"
 
-#: cui/status.py:100 cui/ui/pages/net.py:31 cui/ui/pages/net.py:34
+#: cui/status.py:100 cui/ui/pages/net.py:36 cui/ui/pages/net.py:39
 msgid "Network"
-msgstr ""
+msgstr "Red"
 
 #: cui/status.py:101 cui/ui/pages/overview.py:166
 msgid "no address"
-msgstr ""
+msgstr "sin dirección"
 
 #: cui/status.py:105 cui/ui/pages/hostname.py:38 cui/ui/pages/hostname.py:54
 #: cui/ui/pages/hostname.py:79
@@ -182,217 +188,219 @@ msgstr "Nombre de host"
 #: cui/status.py:106
 #, python-format
 msgid "%s is not recommended"
-msgstr ""
+msgstr "%s no es recomendable"
 
 #: cui/status.py:109 cui/ui/pages/region.py:57
 msgid "Time synchronization"
-msgstr ""
+msgstr "Sincronización NTP"
 
 #: cui/status.py:110 cui/ui/pages/region.py:58
 msgid "synchronized"
-msgstr ""
+msgstr "sincronizada"
 
 #: cui/status.py:110 cui/ui/pages/region.py:59
 msgid "not synchronized"
-msgstr ""
+msgstr "no sincronizada"
 
 #: cui/status.py:113
 msgid "grommunio setup"
-msgstr ""
+msgstr "Configuración de grommunio"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "completed"
-msgstr ""
+msgstr "completada"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "not run yet"
-msgstr ""
+msgstr "aún no realizada"
 
 #: cui/status.py:117
 msgid "Web server"
-msgstr ""
+msgstr "Servidor web"
 
 #: cui/status.py:118
 msgid "running"
-msgstr ""
+msgstr "en ejecución"
 
 #: cui/status.py:118
 msgid "not running"
-msgstr ""
+msgstr "detenido"
 
 #: cui/status.py:121
 msgid "Administration tools"
-msgstr ""
+msgstr "Herramientas de administración"
 
 #: cui/status.py:122
 msgid "installed"
-msgstr ""
+msgstr "instaladas"
 
 #: cui/status.py:122
 msgid "not installed"
-msgstr ""
+msgstr "no instaladas"
 
 #: cui/ui/app.py:110
 msgid "The terminal is too small."
-msgstr ""
+msgstr "El terminal es demasiado pequeño."
 
-#: cui/ui/app.py:546
+#: cui/ui/app.py:547
 msgid "locked"
-msgstr ""
+msgstr "bloqueado"
 
-#: cui/ui/app.py:548
+#: cui/ui/app.py:549
 msgid "read-only"
-msgstr ""
+msgstr "solo lectura"
 
-#: cui/ui/app.py:582 cui/ui/dialogs.py:224
+#: cui/ui/app.py:583 cui/ui/dialogs.py:224
 msgid "Select"
-msgstr ""
+msgstr "Seleccionar"
 
-#: cui/ui/app.py:583
+#: cui/ui/app.py:584
 msgid "Open"
-msgstr ""
+msgstr "Abrir"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:87
+#: cui/ui/app.py:587 cui/ui/dialogs.py:87
 msgid "Next"
-msgstr ""
+msgstr "Siguiente"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:36
+#: cui/ui/app.py:587 cui/ui/dialogs.py:36
 msgid "Confirm"
-msgstr ""
+msgstr "Confirmar"
 
-#: cui/ui/app.py:587
+#: cui/ui/app.py:588
 msgid "Back"
-msgstr ""
+msgstr "Volver"
 
-#: cui/ui/app.py:589 cui/ui/app.py:626 cui/ui/dialogs.py:160
+#: cui/ui/app.py:590 cui/ui/app.py:627 cui/ui/dialogs.py:160
 #: cui/ui/dialogs.py:166 cui/ui/pages/web.py:166
 msgid "Login"
-msgstr "inicio de sesión"
+msgstr "Iniciar sesión"
 
-#: cui/ui/app.py:592
+#: cui/ui/app.py:593
 msgid "Keyboard"
 msgstr "Teclado"
 
-#: cui/ui/app.py:594
+#: cui/ui/app.py:595
 msgid "Color"
 msgstr "Color"
 
-#: cui/ui/app.py:596 cui/ui/pages/tools.py:62
+#: cui/ui/app.py:597 cui/ui/pages/tools.py:62
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
-#: cui/ui/app.py:598 cui/ui/pages/web.py:245 cui/web/server.py:118
+#: cui/ui/app.py:599 cui/ui/pages/web.py:245 cui/web/server.py:118
 msgid "Log out"
-msgstr ""
+msgstr "Cerrar sesión"
 
-#: cui/ui/app.py:622
+#: cui/ui/app.py:623
 msgid "This page needs root privileges. Start grommunio-cui as root."
 msgstr ""
+"Esta página requiere privilegios de root. Inicie grommunio-cui como root."
 
-#: cui/ui/app.py:625
+#: cui/ui/app.py:626
 msgid "Log in to view and change these settings."
-msgstr ""
+msgstr "Inicie sesión para ver y cambiar esta configuración."
 
-#: cui/ui/app.py:630
+#: cui/ui/app.py:631
 msgid "This page could not be displayed."
-msgstr ""
+msgstr "No se pudo mostrar esta página."
 
-#: cui/ui/app.py:784
+#: cui/ui/app.py:785
 msgid "Unexpected error"
-msgstr ""
+msgstr "Error inesperado"
 
-#: cui/ui/app.py:858
+#: cui/ui/app.py:859
 msgid "Logged out."
-msgstr ""
+msgstr "Sesión cerrada."
 
-#: cui/ui/app.py:877 cui/ui/app.py:887
+#: cui/ui/app.py:878 cui/ui/app.py:888
 msgid "Keyboard configuration"
 msgstr "Configuración del teclado"
 
-#: cui/ui/app.py:878
+#: cui/ui/app.py:879
 msgid "Could not enumerate keymaps (is localectl installed?)."
 msgstr ""
-"No se pudieron enumerar los mapas de teclado (¿está instalado localectl?)."
+"No se pudieron listar las distribuciones de teclado (¿está instalado "
+"localectl?)."
 
-#: cui/ui/app.py:888
+#: cui/ui/app.py:889
 msgid "Failed to set the keyboard layout."
-msgstr ""
+msgstr "No se pudo cambiar la distribución del teclado."
 
-#: cui/ui/app.py:890
+#: cui/ui/app.py:891
 #, python-format
 msgid "Keyboard layout set to %s."
-msgstr "Distribución del teclado establecida en %s."
+msgstr "Distribución del teclado cambiada a %s."
 
-#: cui/ui/app.py:894
+#: cui/ui/app.py:895
 msgid "Setting keyboard layout"
-msgstr ""
+msgstr "Cambiando la distribución del teclado"
 
-#: cui/ui/app.py:898
+#: cui/ui/app.py:899
 msgid "Select keyboard layout"
 msgstr "Seleccionar distribución del teclado"
 
-#: cui/ui/app.py:905 cui/ui/pages/region.py:79
+#: cui/ui/app.py:906 cui/ui/pages/region.py:79
 msgid "Language configuration"
-msgstr "Configuración de idiomas"
+msgstr "Configuración del idioma"
 
-#: cui/ui/app.py:906
+#: cui/ui/app.py:907
 msgid "Failed to set the system language."
-msgstr ""
+msgstr "No se pudo cambiar el idioma del sistema."
 
-#: cui/ui/app.py:912
+#: cui/ui/app.py:913
 #, python-format
 msgid "System language set to %s."
-msgstr ""
+msgstr "Idioma del sistema cambiado a %s."
 
-#: cui/ui/app.py:914
+#: cui/ui/app.py:915
 msgid "Setting system language"
-msgstr ""
+msgstr "Cambiando el idioma del sistema"
 
 #: cui/ui/dialogs.py:36 cui/ui/dialogs.py:70 cui/ui/dialogs.py:86
 #: cui/ui/dialogs.py:87 cui/ui/dialogs.py:161 cui/ui/dialogs.py:225
-#: cui/ui/pages/net.py:194 cui/ui/pages/net.py:284 cui/ui/pages/net.py:307
+#: cui/ui/pages/net.py:202 cui/ui/pages/net.py:292 cui/ui/pages/net.py:315
 msgid "Cancel"
-msgstr "cancelar"
+msgstr "Cancelar"
 
 #: cui/ui/dialogs.py:48 cui/ui/dialogs.py:58
 msgid "OK"
-msgstr "OK"
+msgstr "Aceptar"
 
 #: cui/ui/dialogs.py:150
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #: cui/ui/dialogs.py:151 cui/ui/pages/software.py:53
 msgid "Password"
-msgstr ""
+msgstr "Contraseña"
 
 #: cui/ui/dialogs.py:155
 msgid "Log in to change settings."
-msgstr ""
+msgstr "Inicie sesión para cambiar la configuración."
 
 #: cui/ui/dialogs.py:185
 msgid "Checking credentials"
-msgstr ""
+msgstr "Comprobando las credenciales"
 
 #: cui/ui/dialogs.py:190
 msgid "Logging in is not possible: python3-pamela is not installed."
-msgstr ""
+msgstr "No es posible iniciar sesión: python3-pamela no está instalado."
 
 #: cui/ui/dialogs.py:202
 msgid "Incorrect credentials. Access denied!"
-msgstr "Credenciales incorrectas. Acceso negado!"
+msgstr "Credenciales incorrectas. ¡Acceso denegado!"
 
 #: cui/ui/dialogs.py:225 cui/ui/dialogs.py:296
 msgid "Filter"
-msgstr ""
+msgstr "Filtrar"
 
 #: cui/ui/dialogs.py:225
 msgid "Apply"
-msgstr "aplicar"
+msgstr "Aplicar"
 
 #: cui/ui/dialogs.py:294
 msgid "No matches"
-msgstr ""
+msgstr "Sin coincidencias"
 
 #: cui/ui/pages/hostname.py:20
 msgid "The hostname must not be empty."
@@ -424,36 +432,38 @@ msgstr ""
 #: cui/ui/pages/hostname.py:52
 msgid "No hostname has been set yet. The current name is temporary."
 msgstr ""
+"Aún no se ha establecido ningún nombre de host. El nombre actual es "
+"provisional."
 
-#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:193 cui/ui/pages/net.py:306
+#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:201 cui/ui/pages/net.py:314
 #: cui/ui/pages/region.py:68 cui/ui/pages/software.py:57
 msgid "Save"
-msgstr "guardar"
+msgstr "Guardar"
 
 #: cui/ui/pages/hostname.py:71
 msgid "Failed to set the hostname."
-msgstr "No se pudo establecer el nombre de host."
+msgstr "No se pudo cambiar el nombre de host."
 
 #: cui/ui/pages/hostname.py:74
 msgid "Hostname set, but /etc/hosts could not be updated."
-msgstr "Nombre de host establecido, pero no se pudo actualizar /etc/hosts."
+msgstr "Nombre de host cambiado, pero no se pudo actualizar /etc/hosts."
 
 #: cui/ui/pages/hostname.py:81
 #, python-format
 msgid "Hostname set to %s."
-msgstr ""
+msgstr "Nombre de host cambiado a %s."
 
 #: cui/ui/pages/hostname.py:84
 msgid "Setting hostname"
-msgstr ""
+msgstr "Cambiando el nombre de host"
 
 #: cui/ui/pages/__init__.py:22 cui/ui/pages/overview.py:223
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 #: cui/ui/pages/__init__.py:25
 msgid "Tools"
-msgstr ""
+msgstr "Herramientas"
 
 #: cui/ui/pages/logs.py:164
 msgid "Logs"
@@ -461,399 +471,410 @@ msgstr "Registros"
 
 #: cui/ui/pages/logs.py:167
 msgid "Messages of the grommunio services since the last boot."
-msgstr ""
+msgstr "Mensajes de los servicios de grommunio desde el último arranque."
 
 #: cui/ui/pages/logs.py:174
 msgid "Service"
-msgstr ""
+msgstr "Servicio"
 
 #: cui/ui/pages/logs.py:174
 msgid "Lines"
-msgstr ""
+msgstr "Líneas"
 
 #: cui/ui/pages/logs.py:174
 msgid "Reload"
-msgstr ""
+msgstr "Recargar"
 
 #: cui/ui/pages/logs.py:194
 msgid "The Python module for the systemd journal is not installed."
-msgstr ""
+msgstr "El módulo de Python para el journal de systemd no está instalado."
 
 #: cui/ui/pages/logs.py:197 cui/ui/pages/software.py:100 cui/ui/pages/web.py:62
 #: cui/ui/pages/web.py:207 cui/ui/pages/web.py:217 cui/ui/pages/web.py:227
 msgid "One moment, please ..."
-msgstr "Un momento, por favor ..."
+msgstr "Un momento, por favor…"
 
 #: cui/ui/pages/logs.py:220
 #, python-format
 msgid "%d lines"
-msgstr ""
+msgstr "Líneas: %d"
 
 #: cui/ui/pages/logs.py:227
 msgid "No messages."
-msgstr ""
+msgstr "No hay mensajes."
 
-#: cui/ui/pages/net.py:36 cui/ui/pages/net.py:132
+#: cui/ui/pages/net.py:41 cui/ui/pages/net.py:140
 msgid "Create bond device"
-msgstr ""
+msgstr "Crear dispositivo bond"
 
-#: cui/ui/pages/net.py:43
+#: cui/ui/pages/net.py:48
 msgid ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
 msgstr ""
+"Cree un nuevo dispositivo bond. Elija el modo, el intervalo MIIMON y al "
+"menos un miembro físico."
 
-#: cui/ui/pages/net.py:46
+#: cui/ui/pages/net.py:51
 msgid "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
 msgstr ""
+"Un valor por línea. CIDR para las direcciones; «<destino> via <gateway>» "
+"para las rutas."
 
-#: cui/ui/pages/net.py:48
+#: cui/ui/pages/net.py:53
 msgid "Interfaces, addresses, routes and name servers."
-msgstr ""
+msgstr "Interfaces, direcciones, rutas y servidores de nombres."
 
-#: cui/ui/pages/net.py:96
+#: cui/ui/pages/net.py:101 cui/ui/pages/net.py:118
 msgid "static"
-msgstr ""
+msgstr "estático"
 
-#: cui/ui/pages/net.py:117
-msgid "Interface"
-msgstr ""
-
-#: cui/ui/pages/net.py:117
-msgid "Type"
-msgstr ""
-
-#: cui/ui/pages/net.py:118 cui/ui/pages/web.py:72 cui/ui/pages/web.py:90
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:126 cui/ui/pages/web.py:72
+#: cui/ui/pages/web.py:90
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
-#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:158
-msgid "Addresses"
-msgstr ""
-
-#: cui/ui/pages/net.py:119 cui/ui/pages/net.py:295
-msgid "Mode"
-msgstr ""
-
-#: cui/ui/pages/net.py:121
-msgid "No network interfaces found."
-msgstr ""
-
-#: cui/ui/pages/net.py:124
-msgid "no IPv4"
-msgstr ""
-
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "up"
-msgstr ""
+msgstr "activa"
 
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "down"
-msgstr ""
+msgstr "inactiva"
 
-#: cui/ui/pages/net.py:136
+#: cui/ui/pages/net.py:112 cui/ui/pages/net.py:114 cui/ui/pages/net.py:125
+msgid "Interface"
+msgstr "Interfaz"
+
+#: cui/ui/pages/net.py:116 cui/ui/pages/net.py:125
+msgid "Type"
+msgstr "Tipo"
+
+#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:127 cui/ui/pages/net.py:303
+msgid "Mode"
+msgstr "Modo"
+
+#: cui/ui/pages/net.py:126 cui/ui/pages/net.py:166
+msgid "Addresses"
+msgstr "Direcciones"
+
+#: cui/ui/pages/net.py:129
+msgid "No network interfaces found."
+msgstr "No se encontraron interfaces de red."
+
+#: cui/ui/pages/net.py:132
+msgid "no IPv4"
+msgstr "sin IPv4"
+
+#: cui/ui/pages/net.py:144
 msgid "Interfaces"
-msgstr ""
+msgstr "Interfaces"
 
-#: cui/ui/pages/net.py:138
+#: cui/ui/pages/net.py:146
 msgid "Default gateway"
-msgstr ""
+msgstr "Gateway por defecto"
 
-#: cui/ui/pages/net.py:140 cui/ui/pages/net.py:166
+#: cui/ui/pages/net.py:148 cui/ui/pages/net.py:174
 msgid "DNS servers"
-msgstr ""
+msgstr "Servidores DNS"
 
-#: cui/ui/pages/net.py:142
+#: cui/ui/pages/net.py:150
 msgid "Backend"
-msgstr ""
+msgstr "Backend"
 
-#: cui/ui/pages/net.py:143
+#: cui/ui/pages/net.py:151
 msgid "Routes and name servers"
-msgstr ""
+msgstr "Rutas y servidores de nombres"
 
-#: cui/ui/pages/net.py:159
+#: cui/ui/pages/net.py:167 cui/ui/pages/net.py:222
 msgid "Gateway IPv4"
-msgstr ""
+msgstr "Gateway IPv4"
 
-#: cui/ui/pages/net.py:160
+#: cui/ui/pages/net.py:168 cui/ui/pages/net.py:223
 msgid "Gateway IPv6"
-msgstr ""
+msgstr "Gateway IPv6"
 
-#: cui/ui/pages/net.py:162
+#: cui/ui/pages/net.py:170
 msgid "Static routes"
-msgstr ""
+msgstr "Rutas estáticas"
 
-#: cui/ui/pages/net.py:175
+#: cui/ui/pages/net.py:183
 msgid "Device"
-msgstr ""
+msgstr "Dispositivo"
 
-#: cui/ui/pages/net.py:187
+#: cui/ui/pages/net.py:195
 #, python-format
 msgid "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
-msgstr ""
+msgstr "Modo de bond: %(mode)s   MIIMON: %(miimon)d ms   Miembros: %(members)s"
 
-#: cui/ui/pages/net.py:190
+#: cui/ui/pages/net.py:198
 msgid "(none)"
-msgstr ""
+msgstr "(ninguno)"
 
-#: cui/ui/pages/net.py:210
+#: cui/ui/pages/net.py:218
 #, python-format
 msgid "Invalid address '%(addr)s': %(err)s"
-msgstr ""
-
-#: cui/ui/pages/net.py:219
-#, python-format
-msgid "Invalid %(label)s '%(gw)s': %(err)s"
-msgstr ""
+msgstr "Dirección no válida «%(addr)s»: %(err)s"
 
 #: cui/ui/pages/net.py:227
 #, python-format
-msgid "Invalid route '%(line)s': %(err)s"
-msgstr ""
+msgid "Invalid %(label)s '%(gw)s': %(err)s"
+msgstr "%(label)s no válido «%(gw)s»: %(err)s"
 
-#: cui/ui/pages/net.py:237
+#: cui/ui/pages/net.py:235
+#, python-format
+msgid "Invalid route '%(line)s': %(err)s"
+msgstr "Ruta no válida «%(line)s»: %(err)s"
+
+#: cui/ui/pages/net.py:245
 #, python-format
 msgid "Invalid DNS server '%(d)s': %(err)s"
-msgstr ""
+msgstr "Servidor DNS no válido «%(d)s»: %(err)s"
 
-#: cui/ui/pages/net.py:266
-#, fuzzy
+#: cui/ui/pages/net.py:274
 msgid "Network configuration"
-msgstr "Configuración de interfaces de red"
+msgstr "Configuración de red"
 
-#: cui/ui/pages/net.py:267
-#, fuzzy
+#: cui/ui/pages/net.py:275
 msgid "Failed to write the interface configuration."
-msgstr "Configuración de interfaces de red"
+msgstr "No se pudo escribir la configuración de la interfaz."
 
-#: cui/ui/pages/net.py:269
+#: cui/ui/pages/net.py:277
 #, python-format
 msgid "Interface %(iface)s saved."
-msgstr ""
+msgstr "Interfaz %(iface)s guardada."
 
-#: cui/ui/pages/net.py:272 cui/ui/pages/net.py:347
+#: cui/ui/pages/net.py:280 cui/ui/pages/net.py:355
 msgid "Applying network configuration"
-msgstr ""
-
-#: cui/ui/pages/net.py:282
-msgid "No physical interfaces available for bonding."
-msgstr ""
+msgstr "Aplicando la configuración de red"
 
 #: cui/ui/pages/net.py:290
-msgid "Bond name"
-msgstr ""
+msgid "No physical interfaces available for bonding."
+msgstr "No hay interfaces físicas disponibles para un bond."
 
-#: cui/ui/pages/net.py:291
-msgid "MIIMON (ms)"
-msgstr ""
+#: cui/ui/pages/net.py:298
+msgid "Bond name"
+msgstr "Nombre del bond"
 
 #: cui/ui/pages/net.py:299
-msgid "Members"
-msgstr ""
+msgid "MIIMON (ms)"
+msgstr "MIIMON (ms)"
 
-#: cui/ui/pages/net.py:317
-msgid "Bond name must look like 'bond0', 'bond1', ..."
-msgstr ""
+#: cui/ui/pages/net.py:307
+msgid "Members"
+msgstr "Miembros"
 
 #: cui/ui/pages/net.py:325
+msgid "Bond name must look like 'bond0', 'bond1', ..."
+msgstr "El nombre del bond debe tener la forma «bond0», «bond1»…"
+
+#: cui/ui/pages/net.py:333
 msgid "MIIMON must be a positive integer (milliseconds)."
-msgstr ""
+msgstr "MIIMON debe ser un número entero positivo (milisegundos)."
 
-#: cui/ui/pages/net.py:331 cui/ui/pages/net.py:340
+#: cui/ui/pages/net.py:339 cui/ui/pages/net.py:348
 msgid "Bond creation"
-msgstr ""
+msgstr "Creación del bond"
 
-#: cui/ui/pages/net.py:332
+#: cui/ui/pages/net.py:340
 msgid "Select at least one physical member."
-msgstr ""
+msgstr "Seleccione al menos un miembro físico."
 
-#: cui/ui/pages/net.py:341
+#: cui/ui/pages/net.py:349
 msgid "Failed to create the bond device."
-msgstr ""
+msgstr "No se pudo crear el dispositivo bond."
 
-#: cui/ui/pages/net.py:343
+#: cui/ui/pages/net.py:351
 #, python-format
 msgid "Bond %(name)s created with %(count)d members."
-msgstr ""
+msgstr "Bond %(name)s creado; miembros: %(count)d."
 
 #: cui/ui/pages/overview.py:50
 msgid "Overview"
-msgstr ""
+msgstr "Resumen"
 
 #: cui/ui/pages/overview.py:56
 msgid "There are still some tasks missing to run/use grommunio."
-msgstr "Todavía faltan algunas tareas para ejecutar/utilizar grommunio."
+msgstr "Aún quedan tareas pendientes para poder usar grommunio."
 
 #: cui/ui/pages/overview.py:57
 msgid "grommunio is set up on this system."
-msgstr ""
+msgstr "grommunio está configurado en este sistema."
 
 #: cui/ui/pages/overview.py:87 cui/ui/pages/overview.py:92
 #: cui/ui/pages/overview.py:95 cui/ui/pages/overview.py:111
 #: cui/ui/pages/web.py:29 cui/ui/pages/web.py:84 cui/ui/pages/web.py:130
 #: cui/ui/pages/web.py:194 cui/ui/pages/web.py:222
 msgid "Web console"
-msgstr ""
+msgstr "Consola web"
 
 #: cui/ui/pages/overview.py:88 cui/ui/pages/overview.py:99
 #: cui/ui/pages/web.py:141 cui/ui/pages/web.py:146 cui/web/server.py:113
 msgid "One-time password"
-msgstr ""
+msgstr "Contraseña única"
 
 #: cui/ui/pages/overview.py:101 cui/ui/pages/web.py:143
 #, python-format
 msgid "works once, until %s"
-msgstr ""
+msgstr "válida una vez, hasta las %s"
 
 #: cui/ui/pages/overview.py:106 cui/ui/pages/web.py:160
 msgid "Show one-time password"
-msgstr ""
+msgstr "Mostrar contraseña única"
 
 #: cui/ui/pages/overview.py:119
 msgid "Set system password"
-msgstr ""
+msgstr "Establecer contraseña"
 
 #: cui/ui/pages/overview.py:120
 msgid "Configure network"
-msgstr ""
+msgstr "Configurar la red"
 
 #: cui/ui/pages/overview.py:121
 msgid "Set hostname"
-msgstr ""
+msgstr "Cambiar nombre de host"
 
 #: cui/ui/pages/overview.py:122
 msgid "Run setup wizard"
-msgstr ""
+msgstr "Ejecutar asistente"
 
 #: cui/ui/pages/overview.py:154
 msgid "Ready"
-msgstr ""
+msgstr "Listo"
 
 #: cui/ui/pages/overview.py:156
 msgid "Action needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #: cui/ui/pages/overview.py:158
 msgid "Warning"
-msgstr ""
+msgstr "Advertencia"
 
 #: cui/ui/pages/overview.py:159 cui/ui/pages/passwords.py:89
 #: cui/ui/pages/setup.py:43
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #: cui/ui/pages/overview.py:160
 #, python-format
 msgid "%(passed)d of %(all)d checks passed"
-msgstr ""
+msgstr "%(passed)d de %(all)d comprobaciones superadas"
 
 #: cui/ui/pages/overview.py:165 cui/ui/pages/web.py:93 cui/ui/pages/web.py:96
 msgid "Address"
-msgstr ""
+msgstr "Dirección"
 
 #: cui/ui/pages/overview.py:170
 msgid "Web interface"
-msgstr ""
+msgstr "Interfaz web"
 
 #: cui/ui/pages/overview.py:172
 msgid "after setup"
-msgstr ""
+msgstr "tras la configuración"
 
 #: cui/ui/pages/overview.py:174
 msgid "nginx is not running."
-msgstr "nginx no está funcionando."
+msgstr "nginx no se está ejecutando."
 
 #: cui/ui/pages/overview.py:179
 msgid "Administration"
-msgstr ""
+msgstr "Administración"
 
 #: cui/ui/pages/overview.py:202
 msgid "Setup"
-msgstr ""
+msgstr "Configuración"
 
 #: cui/ui/pages/overview.py:209
 msgid "Version"
-msgstr ""
+msgstr "Versión"
 
 #: cui/ui/pages/overview.py:210
 msgid "Kernel"
-msgstr ""
+msgstr "Kernel"
 
 #: cui/ui/pages/overview.py:211
 msgid "Processor"
-msgstr ""
+msgstr "Procesador"
 
 #: cui/ui/pages/overview.py:212
 msgid "Memory"
-msgstr ""
+msgstr "Memoria"
 
 #: cui/ui/pages/overview.py:213
 msgid "Load"
-msgstr ""
+msgstr "Carga"
 
 #: cui/ui/pages/overview.py:214
 msgid "Running since"
-msgstr ""
+msgstr "Activo desde"
 
 #: cui/ui/pages/overview.py:215
 msgid "Last login"
-msgstr ""
+msgstr "Último acceso"
+
+#: cui/ui/pages/overview.py:215
+msgid "Unknown"
+msgstr "Desconocido"
 
 #: cui/ui/pages/overview.py:228
 #, python-format
 msgid "%(used)s of %(total)s"
-msgstr ""
+msgstr "%(used)s de %(total)s"
 
 #: cui/ui/pages/passwords.py:28
 msgid "New password"
-msgstr ""
+msgstr "Nueva contraseña"
 
 #: cui/ui/pages/passwords.py:30
 msgid "Repeat password"
-msgstr ""
+msgstr "Repetir contraseña"
 
 #: cui/ui/pages/passwords.py:36
 msgid "Change password"
-msgstr ""
+msgstr "Cambiar contraseña"
 
 #: cui/ui/pages/passwords.py:44
 msgid "The password must not be empty."
-msgstr ""
+msgstr "La contraseña no puede estar vacía."
 
 #: cui/ui/pages/passwords.py:49
 msgid "The passwords do not match."
-msgstr ""
+msgstr "Las contraseñas no coinciden."
 
 #: cui/ui/pages/passwords.py:58
 msgid "The password could not be changed."
-msgstr ""
+msgstr "No se pudo cambiar la contraseña."
 
 #: cui/ui/pages/passwords.py:69
 msgid "Changing password"
-msgstr ""
+msgstr "Cambiando la contraseña"
 
 #: cui/ui/pages/passwords.py:82
 msgid ""
 "Password of the system user root. It protects this console and the web "
 "console."
 msgstr ""
+"Contraseña del usuario de sistema root. Protege esta consola y la consola "
+"web."
 
 #: cui/ui/pages/passwords.py:96
 msgid "System password changed."
-msgstr ""
+msgstr "Contraseña de sistema cambiada."
 
 #: cui/ui/pages/passwords.py:105
 msgid "Admin password"
-msgstr ""
+msgstr "Contraseña de admin"
 
 #: cui/ui/pages/passwords.py:108
 msgid ""
 "Password of the administrator account of the administration web interface."
 msgstr ""
+"Contraseña de la cuenta de administrador de la interfaz web de "
+"administración."
 
 #: cui/ui/pages/passwords.py:114
 msgid "grommunio-admin is not installed."
-msgstr ""
+msgstr "grommunio-admin no está instalado."
 
 #: cui/ui/pages/passwords.py:122
 #, python-format
@@ -861,34 +882,36 @@ msgid ""
 "grommunio-admin on this system is too old for this. Update the system under "
 "\"%s\" and try again."
 msgstr ""
+"La versión de grommunio-admin de este sistema es demasiado antigua para "
+"esto. Actualice el sistema en «%s» y vuelva a intentarlo."
 
 #: cui/ui/pages/passwords.py:124 cui/ui/pages/software.py:26
 msgid "Repository & updates"
-msgstr ""
+msgstr "Actualizaciones"
 
 #: cui/ui/pages/passwords.py:128
 msgid "Admin password changed."
-msgstr ""
+msgstr "Contraseña de admin cambiada."
 
 #: cui/ui/pages/region.py:28
 msgid "Time & language"
-msgstr ""
+msgstr "Hora e idioma"
 
 #: cui/ui/pages/region.py:31
 msgid "Language, keyboard layout, time zone and time servers."
-msgstr ""
+msgstr "Idioma, distribución del teclado, zona horaria y servidores de hora."
 
 #: cui/ui/pages/region.py:48
 msgid "System language"
-msgstr ""
+msgstr "Idioma del sistema"
 
 #: cui/ui/pages/region.py:50
 msgid "Keyboard layout"
-msgstr ""
+msgstr "Teclado"
 
 #: cui/ui/pages/region.py:52
 msgid "Language"
-msgstr "idioma"
+msgstr "Idioma"
 
 #: cui/ui/pages/region.py:54
 msgid "Timezone"
@@ -896,73 +919,75 @@ msgstr "Zona horaria"
 
 #: cui/ui/pages/region.py:56
 msgid "Current time"
-msgstr ""
+msgstr "Hora actual"
 
 #: cui/ui/pages/region.py:60
 msgid "Date and time"
-msgstr ""
+msgstr "Fecha y hora"
 
 #: cui/ui/pages/region.py:63
-#, fuzzy
 msgid "Insert the NTP servers separated by <SPACE> char."
-msgstr "Introduzca los servidores NTP separados por caracteres <SPACE>."
+msgstr "Introduzca los servidores NTP separados por espacios."
 
 #: cui/ui/pages/region.py:69 cui/ui/pages/region.py:125
 msgid "Time servers"
-msgstr ""
+msgstr "Servidores de hora"
 
 #: cui/ui/pages/region.py:80
 msgid "Could not enumerate available locales (is localectl installed?)."
 msgstr ""
+"No se pudieron listar las configuraciones regionales disponibles (¿está "
+"instalado localectl?)."
 
 #: cui/ui/pages/region.py:88
 msgid "Select system language"
-msgstr ""
+msgstr "Seleccionar idioma del sistema"
 
 #: cui/ui/pages/region.py:93 cui/ui/pages/region.py:103
 msgid "Timezone configuration"
-msgstr "Configuración de zona horaria"
+msgstr "Configuración de la zona horaria"
 
 #: cui/ui/pages/region.py:94
 msgid "Could not enumerate timezones (is timedatectl installed?)."
 msgstr ""
+"No se pudieron listar las zonas horarias (¿está instalado timedatectl?)."
 
 #: cui/ui/pages/region.py:104
 msgid "Failed to set the system timezone."
-msgstr ""
+msgstr "No se pudo cambiar la zona horaria del sistema."
 
 #: cui/ui/pages/region.py:107
 #, python-format
 msgid "System timezone set to %s."
-msgstr ""
+msgstr "Zona horaria del sistema cambiada a %s."
 
 #: cui/ui/pages/region.py:110
 msgid "Setting timezone"
-msgstr ""
+msgstr "Cambiando la zona horaria"
 
 #: cui/ui/pages/region.py:114
 msgid "Select system timezone"
-msgstr ""
+msgstr "Seleccionar zona horaria del sistema"
 
 #: cui/ui/pages/region.py:119
 msgid "Enter at least one time server."
-msgstr ""
+msgstr "Introduzca al menos un servidor de hora."
 
 #: cui/ui/pages/region.py:126
 msgid "The time servers could not be saved."
-msgstr ""
+msgstr "No se pudieron guardar los servidores de hora."
 
 #: cui/ui/pages/region.py:128
 msgid "Time servers saved."
-msgstr ""
+msgstr "Servidores de hora guardados."
 
 #: cui/ui/pages/region.py:132
 msgid "Saving time servers"
-msgstr ""
+msgstr "Guardando los servidores de hora"
 
 #: cui/ui/pages/setup.py:33
 msgid "Setup wizard"
-msgstr "Asistente de configuración"
+msgstr "Configuración inicial"
 
 #: cui/ui/pages/setup.py:36
 msgid ""
@@ -971,49 +996,49 @@ msgid ""
 "user interface."
 msgstr ""
 "Ejecuta el script grommunio-setup para la configuración inicial de las bases "
-"de datos grommunio, certificados TLS, servicios y la interface de usuario "
-"web de administración."
+"de datos de grommunio, los certificados TLS, los servicios y la interfaz web "
+"de administración."
 
 #: cui/ui/pages/setup.py:46
-#, fuzzy
 msgid "grommunio-setup is not installed."
-msgstr "grommunio-setup aún no se ha ejecutado."
+msgstr "grommunio-setup no está instalado."
 
 #: cui/ui/pages/setup.py:48
 msgid "Run setup wizard again"
-msgstr ""
+msgstr "Ejecutar asistente de nuevo"
 
 #: cui/ui/pages/setup.py:48
 msgid "Start setup wizard"
-msgstr ""
+msgstr "Iniciar asistente"
 
 #: cui/ui/pages/software.py:29
 msgid "Source of the grommunio packages and system updates."
 msgstr ""
+"Origen de los paquetes de grommunio y de las actualizaciones del sistema."
 
 #: cui/ui/pages/software.py:42
 msgid "Use \"community\" repository"
-msgstr "Utilizar el repositorio \"comunidad\""
+msgstr "Usar el repositorio «community»"
 
 #: cui/ui/pages/software.py:45
 msgid "Use \"supported\" repository"
-msgstr "Utilizar repositorio \"compatible\""
+msgstr "Usar el repositorio «supported»"
 
 #: cui/ui/pages/software.py:52
 msgid "Username"
-msgstr ""
+msgstr "Nombre de usuario"
 
 #: cui/ui/pages/software.py:59
 msgid "Repository"
-msgstr ""
+msgstr "Repositorio"
 
 #: cui/ui/pages/software.py:62
 msgid ""
 "Executes the system package manager for the installation of newer component "
 "versions."
 msgstr ""
-"Ejecuta el gestor de paquetes del sistema para la instalación de nuevas "
-"versiones de los componentes."
+"Ejecuta el gestor de paquetes del sistema para instalar versiones más "
+"recientes de los componentes."
 
 #: cui/ui/pages/software.py:66
 msgid "Update the system"
@@ -1021,15 +1046,15 @@ msgstr "Actualizar el sistema"
 
 #: cui/ui/pages/software.py:67
 msgid "Updates"
-msgstr ""
+msgstr "Actualizaciones"
 
 #: cui/ui/pages/software.py:84
 msgid "Enter the username."
-msgstr ""
+msgstr "Introduzca el nombre de usuario."
 
 #: cui/ui/pages/software.py:86
 msgid "Enter the password."
-msgstr ""
+msgstr "Introduzca la contraseña."
 
 #: cui/ui/pages/software.py:97
 msgid "Software repository selection"
@@ -1042,19 +1067,20 @@ msgstr "Actualización del sistema"
 #: cui/ui/pages/software.py:110
 msgid "No supported package manager (zypper, dnf, apt-get) was found."
 msgstr ""
+"No se encontró ningún gestor de paquetes compatible (zypper, dnf, apt-get)."
 
 #: cui/ui/pages/software.py:115
-#, fuzzy, python-format
+#, python-format
 msgid "Please wait while %s is invoked."
-msgstr "Por favor, espere mientras se ejecuta `yast2 %s`."
+msgstr "Espere mientras se ejecuta %s."
 
 #: cui/ui/pages/software.py:119
 msgid "The update has been cancelled."
-msgstr ""
+msgstr "Se ha cancelado la actualización."
 
 #: cui/ui/pages/software.py:122
 msgid "Press ENTER to return to the CUI."
-msgstr ""
+msgstr "Presione Enter para volver a la CUI."
 
 #: cui/ui/pages/tools.py:21
 msgid "Terminal"
@@ -1062,7 +1088,7 @@ msgstr "Terminal"
 
 #: cui/ui/pages/tools.py:24
 msgid "Starts terminal for advanced system configuration."
-msgstr "Inicia el terminal para la configuración avanzada del sistema."
+msgstr "Abre un terminal para la configuración avanzada del sistema."
 
 #: cui/ui/pages/tools.py:29 cui/ui/pages/tools.py:38
 msgid "To return to the CUI, issue the `exit` command."
@@ -1070,15 +1096,15 @@ msgstr "Para volver a la CUI, ejecute el comando `exit`."
 
 #: cui/ui/pages/tools.py:32
 msgid "Open terminal"
-msgstr ""
+msgstr "Abrir terminal"
 
 #: cui/ui/pages/tools.py:53
 msgid "Power"
-msgstr ""
+msgstr "Reiniciar y apagar"
 
 #: cui/ui/pages/tools.py:56
 msgid "Restart or power off this system."
-msgstr ""
+msgstr "Reiniciar o apagar este sistema."
 
 #: cui/ui/pages/tools.py:59 cui/ui/pages/tools.py:67
 msgid "Reboot"
@@ -1086,27 +1112,27 @@ msgstr "Reiniciar"
 
 #: cui/ui/pages/tools.py:60 cui/ui/pages/tools.py:72 cui/ui/pages/tools.py:73
 msgid "Shutdown"
-msgstr "Cierre"
+msgstr "Apagar"
 
 #: cui/ui/pages/tools.py:67
 msgid "The system will restart now."
-msgstr ""
+msgstr "El sistema se reiniciará ahora."
 
 #: cui/ui/pages/tools.py:72
 msgid "The system will shut down and power off."
-msgstr ""
+msgstr "El sistema se detendrá y se apagará."
 
 #: cui/ui/pages/web.py:32
 msgid "This console in a web browser, over an encrypted connection."
-msgstr ""
+msgstr "Esta consola en un navegador web, a través de una conexión cifrada."
 
 #: cui/ui/pages/web.py:65
 msgid "The web console is not installed on this system."
-msgstr ""
+msgstr "La consola web no está instalada en este sistema."
 
 #: cui/ui/pages/web.py:72
 msgid "off"
-msgstr ""
+msgstr "desactivada"
 
 #: cui/ui/pages/web.py:75
 #, python-format
@@ -1114,154 +1140,175 @@ msgid ""
 "Once switched on, the web console starts with the system and listens on port "
 "%d."
 msgstr ""
+"Una vez activada, la consola web se inicia con el sistema y escucha en el "
+"puerto %d."
 
 #: cui/ui/pages/web.py:79
 msgid "It is switched on but does not run; see Logs, grommunio-cui-web."
 msgstr ""
+"Está activada, pero no se ejecuta; consulte Registros, grommunio-cui-web."
 
 #: cui/ui/pages/web.py:83
 msgid "Switch on"
-msgstr ""
+msgstr "Activar"
 
 #: cui/ui/pages/web.py:90
 msgid "on"
-msgstr ""
+msgstr "activada"
 
 #: cui/ui/pages/web.py:101 cui/ui/pages/web.py:212
 msgid "Firewall"
-msgstr ""
+msgstr "Cortafuegos"
 
 #: cui/ui/pages/web.py:102
 #, python-format
 msgid "%(firewall)s blocks port %(port)d."
-msgstr ""
+msgstr "%(firewall)s bloquea el puerto %(port)d."
 
 #: cui/ui/pages/web.py:105 cui/ui/pages/web.py:109
 msgid "Certificate"
-msgstr ""
+msgstr "Certificado"
 
 #: cui/ui/pages/web.py:106
 msgid ""
 "self-signed: the browser warns about it. Compare the fingerprint it shows "
 "with this one:"
 msgstr ""
+"autofirmado: el navegador muestra una advertencia. Compare la huella digital "
+"que muestra con esta:"
 
 #: cui/ui/pages/web.py:110
 msgid ""
 "the certificate of grommunio (from the setup). If the browser warns about "
 "it, compare the fingerprint it shows with this one:"
 msgstr ""
+"el certificado de grommunio (de la configuración). Si el navegador muestra "
+"una advertencia, compare la huella digital que muestra con esta:"
 
 #: cui/ui/pages/web.py:117
 msgid "Session"
-msgstr ""
+msgstr "Sesión"
 
 #: cui/ui/pages/web.py:118
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter."
 msgstr ""
+"Un comando iniciado en la consola web sigue en ejecución (una actualización, "
+"el asistente de configuración o un shell) o espera a que se presione Enter."
 
 #: cui/ui/pages/web.py:124
 msgid "Open port"
-msgstr ""
+msgstr "Abrir puerto"
 
 #: cui/ui/pages/web.py:126 cui/ui/pages/web.py:231 cui/ui/pages/web.py:234
 msgid "End it"
-msgstr ""
+msgstr "Finalizar"
 
 #: cui/ui/pages/web.py:127 cui/ui/pages/web.py:181
 msgid "Switch off"
-msgstr ""
+msgstr "Desactivar"
 
 #: cui/ui/pages/web.py:136
 msgid ""
 "root has no password yet, so the web console asks for a one-time password. "
 "Each one works once, for 15 minutes."
 msgstr ""
+"root aún no tiene contraseña, por lo que la consola web pide una contraseña "
+"única. Cada una es válida una vez, durante 15 minutos."
 
 #: cui/ui/pages/web.py:147
 msgid "shown here when you ask for one"
-msgstr ""
+msgstr "aparece aquí cuando la solicite"
 
 #: cui/ui/pages/web.py:153 cui/ui/pages/web.py:156
 msgid "Logged in"
-msgstr ""
+msgstr "Sesión iniciada"
 
 #: cui/ui/pages/web.py:153
 msgid "nobody"
-msgstr ""
+msgstr "nadie"
 
 #: cui/ui/pages/web.py:156
 #, python-format
 msgid "from %(address)s since %(time)s"
-msgstr ""
+msgstr "desde %(address)s a las %(time)s"
 
 #: cui/ui/pages/web.py:163 cui/ui/pages/web.py:242
 msgid "Log out web user"
-msgstr ""
+msgstr "Cerrar sesión web"
 
 #: cui/ui/pages/web.py:175
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter. Switching off ends it."
 msgstr ""
+"Un comando iniciado en la consola web sigue en ejecución (una actualización, "
+"el asistente de configuración o un shell) o espera a que se presione Enter. "
+"Al desactivar la consola, el comando termina."
 
 #: cui/ui/pages/web.py:179
 msgid "The web console stops, and whoever is logged in to it is logged out."
 msgstr ""
+"La consola web se detendrá y se cerrará cualquier sesión iniciada en ella."
 
 #: cui/ui/pages/web.py:191
 msgid "The web console could not be switched on."
-msgstr ""
+msgstr "No se pudo activar la consola web."
 
 #: cui/ui/pages/web.py:193
 msgid "The web console could not be switched off."
-msgstr ""
+msgstr "No se pudo desactivar la consola web."
 
 #: cui/ui/pages/web.py:213
 msgid "The port could not be opened."
-msgstr ""
+msgstr "No se pudo abrir el puerto."
 
 #: cui/ui/pages/web.py:232
 msgid ""
 "Ends the command started in the web console, as if its terminal were closed. "
 "An update ended this way may leave the system half updated."
 msgstr ""
+"Finaliza el comando iniciado en la consola web, como si se cerrara su "
+"terminal. Una actualización finalizada así puede dejar el sistema "
+"actualizado a medias."
 
 #: cui/ui/pages/web.py:239
 msgid "The web user has been logged out."
-msgstr ""
+msgstr "Se ha cerrado la sesión del usuario web."
 
 #: cui/ui/pages/web.py:243
 msgid ""
 "The browser has to log in again. Programs started from the web console, such "
 "as an update, are left to finish."
 msgstr ""
+"El navegador tendrá que volver a iniciar sesión. Los programas iniciados "
+"desde la consola web, como una actualización, seguirán ejecutándose hasta "
+"terminar."
 
-#: cui/util.py:190
+#: cui/util.py:246
 msgid "No name found"
-msgstr "No se ha encontrado ningún nombre"
+msgstr "No se encontró ningún nombre"
 
-#: cui/util.py:191 cui/util.py:200
+#: cui/util.py:247 cui/util.py:256
 msgid "No version detectable"
-msgstr "Ninguna versión detectable"
+msgstr "No se detectó ninguna versión"
 
 #: cui/web/server.py:103
 msgid "grommunio console"
-msgstr ""
+msgstr "Consola de grommunio"
 
 #: cui/web/server.py:104 cui/web/server.py:105
 msgid "Log in"
-msgstr ""
+msgstr "Iniciar sesión"
 
 #: cui/web/server.py:106
 msgid "Log in with the password of the system user root."
-msgstr ""
+msgstr "Inicie sesión con la contraseña del usuario de sistema root."
 
 #: cui/web/server.py:107
 msgid "Password of root"
-msgstr ""
+msgstr "Contraseña de root"
 
 #: cui/web/server.py:109
 msgid ""
@@ -1270,6 +1317,10 @@ msgid ""
 "password\" on the start page or under Tools, Web console; or run \"grommunio-"
 "cui --web-otp\" as root."
 msgstr ""
+"El usuario de sistema root aún no tiene contraseña, por lo que la consola "
+"web pide una contraseña única. En la consola de este servidor, elija "
+"«Mostrar contraseña única» en la página de inicio o en Herramientas, Consola "
+"web; o ejecute «grommunio-cui --web-otp» como root."
 
 #: cui/web/server.py:115
 msgid ""
@@ -1277,390 +1328,74 @@ msgid ""
 "shows its fingerprint under Tools, Web console. Compare it with the one your "
 "browser shows before you log in."
 msgstr ""
+"Si su navegador mostró una advertencia sobre el certificado: la consola de "
+"este servidor muestra su huella digital en Herramientas, Consola web. "
+"Compárela con la que muestra su navegador antes de iniciar sesión."
 
 #: cui/web/server.py:119
 msgid "The connection was lost. Connecting again ..."
-msgstr ""
+msgstr "Se ha perdido la conexión. Reconectando…"
 
 #: cui/web/server.py:120
 msgid "If this persists, load the page again."
-msgstr ""
+msgstr "Si el problema persiste, vuelva a cargar la página."
 
 #: cui/web/server.py:121
 msgid "Load again"
-msgstr ""
+msgstr "Recargar"
 
 #: cui/web/server.py:122
 msgid "The console has been closed."
-msgstr ""
+msgstr "Se ha cerrado la consola."
 
 #: cui/web/server.py:123
 msgid "Start again"
-msgstr ""
+msgstr "Iniciar de nuevo"
 
 #: cui/web/server.py:124
 msgid "The console has been opened in another window."
-msgstr ""
+msgstr "La consola se ha abierto en otra ventana."
 
 #: cui/web/server.py:125
 msgid "Use it here"
-msgstr ""
+msgstr "Usarla aquí"
 
 #: cui/web/server.py:126
 msgid ""
 "A console started by an earlier version is still running a command. Finish "
 "it on the console of the server, or wait until it is done, then try again."
 msgstr ""
+"Una consola iniciada por una versión anterior aún está ejecutando un "
+"comando. Finalícelo en la consola del servidor o espere a que termine y "
+"vuelva a intentarlo."
 
 #: cui/web/server.py:129
 msgid "The server cannot be reached."
-msgstr ""
+msgstr "No se puede acceder al servidor."
 
 #: cui/web/server.py:130
 msgid "Try again"
-msgstr ""
+msgstr "Reintentar"
 
 #: cui/web/server.py:131
 msgid "The password is not correct."
-msgstr ""
+msgstr "La contraseña no es correcta."
 
 #: cui/web/server.py:132
 msgid ""
 "The one-time password is not correct, has been used, or is older than 15 "
 "minutes."
 msgstr ""
+"La contraseña única no es correcta, ya se ha usado o tiene más de 15 minutos."
 
 #: cui/web/server.py:134
 #, python-format
 msgid "Too many failed attempts. Try again in %d seconds."
-msgstr ""
+msgstr "Demasiados intentos fallidos. Vuelva a intentarlo en %d s."
 
 #: cui/web/server.py:135
 msgid ""
 "Logging in is not possible: python3-pamela is not installed on this server."
 msgstr ""
-
-#~ msgid "System password is not set."
-#~ msgstr "La contraseña del sistema no está configurada."
-
-#~ msgid "Network configuration is missing."
-#~ msgstr "Falta la configuración de red."
-
-#~ msgid "grommunio-setup has not been run yet."
-#~ msgstr "grommunio-setup aún no se ha ejecutado."
-
-#~ msgid "timesyncd configuration is missing."
-#~ msgstr "Falta la configuración timesyncd."
-
-#~ msgid " Average load: "
-#~ msgstr " Carga promedio: "
-
-#, python-brace-format
-#~ msgid "Memory {used} used of {total} ({available} free)"
-#~ msgstr "Memoria {used} utilizada de {total} ({available} libre)"
-
-#~ msgid "For further configuration, these URLs can be used:"
-#~ msgstr "Para una mayor configuración, se pueden utilizar estas URL:"
-
-#~ msgid "It is generally NOT recommended to use localhost as hostname."
-#~ msgstr ""
-#~ "Generalmente NO se recomienda utilizar localhost como nombre de host."
-
-#~ msgid "Boot Time: "
-#~ msgstr "Tiempo de arranque: "
-
-#, fuzzy, python-format
-#~ msgid "Last login time: %s"
-#~ msgstr "Última hora de conexión: {%s}"
-
-#, fuzzy, python-format
-#~ msgid "Current language / PPID: %(lang)s / %(ppid)d"
-#~ msgstr "Idioma actual / PPID: {locale.getlocale()[0]} / {os.getppid()}"
-
-#~ msgid "Oops!"
-#~ msgstr "¡Ups!"
-
-#~ msgid "There should be nothing."
-#~ msgstr "No debe haber nada."
-
-#~ msgid "Change admin-web password"
-#~ msgstr "Cambiar contraseña admin-web"
-
-#~ msgid "grommunio console user interface"
-#~ msgstr "Interface de usuario de la consola grommunio"
-
-#, fuzzy, python-brace-format
-#~ msgid ""
-#~ "Active keyboard layout: {kbd}; color set: {colormode}{authorized_options}."
-#~ msgstr ""
-#~ "Disposición activa del teclado: {kbd}; conjunto de colores: {colormode}."
-
-#~ msgid "If you need help, press the 'L' key to view logs."
-#~ msgstr "Si necesitas ayuda, pulsa la tecla \"L\" para ver los registros."
-
-#~ msgid "Main Menu"
-#~ msgstr "menú principal"
-
-#~ msgid "Here you can do the main actions"
-#~ msgstr "Aquí puedes realizar las principales acciones"
-
-#~ msgid ""
-#~ "Opens a dialog for selecting the console keyboard layout via localectl."
-#~ msgstr ""
-#~ "Abre un cuadro de diálogo para seleccionar la distribución del teclado de "
-#~ "la consola mediante localectl."
-
-#~ msgid "Change system password"
-#~ msgstr "Cambiar contraseña del sistema"
-
-#~ msgid "Password change"
-#~ msgstr "cambio de contraseña"
-
-#~ msgid ""
-#~ "Opens a dialog for changing the password of the system root user. When a "
-#~ "password is set, you can login via ssh and rerun grommunio-cui."
-#~ msgstr ""
-#~ "Abre un diálogo para cambiar la contraseña del usuario root del sistema. "
-#~ "Cuando se establece una contraseña, puede iniciar sesión a través de ssh "
-#~ "y volver a ejecutar grommunio-cui."
-
-#~ msgid "Network interface configuration"
-#~ msgstr "Configuración de interfaces de red"
-
-#~ msgid "Configuration of network"
-#~ msgstr "Configuración de red"
-
-#~ msgid "Change hostname"
-#~ msgstr "Cambiar nombre de host"
-
-#~ msgid "Opens a dialog for changing the system hostname via hostnamectl."
-#~ msgstr ""
-#~ "Abre un cuadro de diálogo para cambiar el nombre de host del sistema "
-#~ "mediante hostnamectl."
-
-#, fuzzy
-#~ msgid "Opens a dialog for selecting the system timezone via timedatectl."
-#~ msgstr ""
-#~ "Abre un cuadro de diálogo para cambiar la contraseña utilizada por la "
-#~ "interface web de administración."
-
-#~ msgid "timesyncd configuration"
-#~ msgstr "configuración de timesyncd"
-
-#~ msgid "timesyncd"
-#~ msgstr "timesyncd"
-
-#~ msgid ""
-#~ "Opens a simple configurator for configuring systemd-timesyncd as a "
-#~ "lightweight NTP client for time synchronization."
-#~ msgstr ""
-#~ "Abre un sencillo configurador para configurar systemd-timesyncd como "
-#~ "cliente NTP ligero para la sincronización horaria."
-
-#~ msgid "Select software repositories"
-#~ msgstr "Seleccione repositorios de software"
-
-#~ msgid "Software repositories selection"
-#~ msgstr "Selección de los repositorios de software"
-
-#~ msgid "Opens dialog for choosing software repositories."
-#~ msgstr "Abre un diálogo para elegir los repositorios de software."
-
-#~ msgid "grommunio setup wizard"
-#~ msgstr "asistente de configuración de grommunio"
-
-#~ msgid ""
-#~ "Opens a dialog for changing the password used by the administration web "
-#~ "interface."
-#~ msgstr ""
-#~ "Abre un cuadro de diálogo para cambiar la contraseña utilizada por la "
-#~ "interface web de administración."
-
-#~ msgid "Reboot system."
-#~ msgstr "Reinicia el sistema."
-
-#~ msgid "Shutdown system."
-#~ msgstr "Sistema de apagado."
-
-#~ msgid "Shuts down the system and powers off."
-#~ msgstr "Apaga el sistema y se apaga."
-
-#~ msgid "Exit CUI"
-#~ msgstr "Salir del CUI"
-
-#~ msgid "Idle"
-#~ msgstr "Ocioso"
-
-#~ msgid "Username: "
-#~ msgstr "nombre de usuario "
-
-#~ msgid "Password: "
-#~ msgstr "contraseña "
-
-#~ msgid "Close"
-#~ msgstr "cerrar"
-
-#~ msgid "Add"
-#~ msgstr "añada"
-
-#~ msgid "Edit"
-#~ msgstr "editar"
-
-#~ msgid "Details"
-#~ msgstr "Detalles"
-
-#~ msgid "NOTHING"
-#~ msgstr "NADA"
-
-#~ msgid "was successful"
-#~ msgstr "tuvo éxito"
-
-#~ msgid "failed due to mismatching password values"
-#~ msgstr ""
-#~ "Error debido a la falta de coincidencia de los valores de la contraseña"
-
-#~ msgid "failed"
-#~ msgstr "fallido"
-
-#, fuzzy, python-format
-#~ msgid "System password reset %s!"
-#~ msgstr "Restablecimiento de la contraseña del sistema"
-
-#~ msgid "System password reset"
-#~ msgstr "Restablecimiento de la contraseña del sistema"
-
-#, fuzzy
-#~ msgid "cancel"
-#~ msgstr "cancelar"
-
-#, fuzzy, python-format
-#~ msgid "Admin password reset %s!"
-#~ msgstr "Restablecer contraseña de administrador"
-
-#~ msgid "Admin password reset"
-#~ msgstr "Restablecer contraseña de administrador"
-
-#, fuzzy, python-format
-#~ msgid "Timesyncd configuration change %s!"
-#~ msgstr "¡Cambio de configuración de Timesyncd {success_msg}!"
-
-#~ msgid "Timesyncd Configuration"
-#~ msgstr "Configuración de Timesyncd"
-
-#~ msgid "Are you sure?\n"
-#~ msgstr "¿Estás seguro?\n"
-
-#~ msgid "After pressing OK, "
-#~ msgstr "Después de pulsar OK, "
-
-#~ msgid "the system will reboot."
-#~ msgstr "el sistema se reiniciará."
-
-#~ msgid "the system will shut down and power off."
-#~ msgstr "el sistema se apagará y se desconectará."
-
-#~ msgid "You need root privileges to use another user."
-#~ msgstr "Necesitas privilegios de root para utilizar otro usuario."
-
-#, python-format
-#~ msgid "checking user %s with pass "
-#~ msgstr "comprobando usuario %s con pass "
-
-#~ msgid ", <F4> for Main-Menu"
-#~ msgstr ", <F4> para Menú principal"
-
-#~ msgid "Password verification"
-#~ msgstr "Verificación de contraseña"
-
-#, python-format
-#~ msgid "Login wrong! (%s)"
-#~ msgstr "¡Login incorrecto! (%s)"
-
-#~ msgid "UNKNOWN LABEL"
-#~ msgstr "LABEL DESCONOCIDO"
-
-#, fuzzy
-#~ msgid "Opening language selection"
-#~ msgstr "Abrir la selección de repositorios"
-
-#~ msgid "Opening keyboard layout selection"
-#~ msgstr "Abriendo la selección de distribución del teclado"
-
-#, fuzzy
-#~ msgid "Opening timezone selection"
-#~ msgstr "Abrir la selección de repositorios"
-
-#~ msgid "Opening hostname configuration"
-#~ msgstr "Abriendo la configuración del nombre de host"
-
-#~ msgid "Hostname: "
-#~ msgstr "Nombre de host: "
-
-#~ msgid "Configure hostname"
-#~ msgstr "Configurar nombre de host"
-
-#, fuzzy
-#~ msgid "Opening network configuration"
-#~ msgstr "Apertura de la configuración del teclado"
-
-#, fuzzy
-#~ msgid "Network interfaces"
-#~ msgstr "Configuración de interfaces de red"
-
-#, fuzzy
-#~ msgid "Bond name: "
-#~ msgstr "Tiempo de arranque: "
-
-#~ msgid ""
-#~ "If this is not that what you expected to see, you probably have "
-#~ "insufficient permissions."
-#~ msgstr ""
-#~ "Si esto no es lo que esperaba ver, es probable que tenga permisos "
-#~ "insuficientes."
-
-#~ msgid "Changing system password"
-#~ msgstr "Cambiar la contraseña del sistema"
-
-#~ msgid "System Password Change"
-#~ msgstr "Cambio de contraseña del sistema"
-
-#~ msgid "Enter the new system password:"
-#~ msgstr "Introduzca la nueva contraseña del sistema:"
-
-#, python-format
-#~ msgid ""
-#~ "Use the arrow keys to switch between logfiles. <LEFT> and <RIGHT> switch "
-#~ "the logfile, while <+> and <-> changes the line count to view. (%s)"
-#~ msgstr ""
-#~ "Utilice las teclas de flecha para cambiar entre archivos de registro. "
-#~ "<IZQUIERDA> y <DERECHA> cambian de archivo de registro, mientras que <+> "
-#~ "y <-> cambian el recuento de líneas a ver. (%s)"
-
-#, python-format
-#~ msgid "Log file viewer has to open file {%s} ..."
-#~ msgstr ""
-#~ "El visor de archivos de registro tiene que abrir el archivo {%s} ..."
-
-#~ msgid "admin-web Password Change"
-#~ msgstr "admin-web Cambio de contraseña"
-
-#~ msgid "Enter the new admin-web password:"
-#~ msgstr "Introduzca la nueva contraseña admin-web:"
-
-#~ msgid "Opening timesyncd configuration"
-#~ msgstr "Configuración de los horarios de apertura"
-
-#~ msgid "Opening repository selection"
-#~ msgstr "Abrir la selección de repositorios"
-
-#~ msgid "Login successful"
-#~ msgstr "Inicio de sesión correcto"
-
-#~ msgid "Returning to main screen."
-#~ msgstr "Volver a la pantalla principal."
-
-#~ msgid "Opening keyboard configuration"
-#~ msgstr "Apertura de la configuración del teclado"
-
-#~ msgid "Input expected"
-#~ msgstr "Entrada prevista"
+"No es posible iniciar sesión: python3-pamela no está instalado en este "
+"servidor."

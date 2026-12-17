@@ -1,15 +1,13 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# Slovenian translation of grommunio-cui.
+# Copyright (C) 2026 grommunio GmbH
+# This file is distributed under the same license as the grommunio-cui package.
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: grommunio-cui 2.0\n"
 "Report-Msgid-Bugs-To: dev@grommunio.com\n"
-"POT-Creation-Date: 2026-12-10 16:16+0100\n"
-"PO-Revision-Date: 2022-12-10 17:04+0000\n"
-"Last-Translator: Mike Williams <mike.williams@grammm.com>\n"
+"POT-Creation-Date: 2026-12-17 15:03+0100\n"
+"PO-Revision-Date: 2026-12-17 15:09+0100\n"
+"Last-Translator: grommunio <dev@grommunio.com>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/grommunio/"
 "grommunio-cui/sl/>\n"
 "Language: sl\n"
@@ -23,73 +21,75 @@ msgstr ""
 #: cui/__init__.py:20
 #, python-format
 msgid "Usage: %s [OPTIONS]"
-msgstr ""
+msgstr "Uporaba: %s [MOŽNOSTI]"
 
 #: cui/__init__.py:21
 msgid "\tOPTIONS:"
-msgstr ""
+msgstr "\tMOŽNOSTI:"
 
 #: cui/__init__.py:22
 msgid "\t\t--help: Show this message."
-msgstr ""
+msgstr "\t\t--help: Prikaže to sporočilo."
 
 #: cui/__init__.py:23
 msgid "\t\t-v/--debug: Verbose/Debugging mode."
-msgstr ""
+msgstr "\t\t-v/--debug: Podrobni način/način razhroščevanja."
 
 #: cui/__init__.py:25
 #, python-format
 msgid "\t\t--web: Run the web console (port %d)."
-msgstr ""
+msgstr "\t\t--web: Zažene spletno konzolo (vrata %d)."
 
 #: cui/__init__.py:26
 msgid "\t\t--web-otp: Make a one-time password for the web console."
-msgstr ""
+msgstr "\t\t--web-otp: Ustvari enkratno geslo za spletno konzolo."
 
 #: cui/__init__.py:44
 msgid "Only root can see the one-time password."
-msgstr ""
+msgstr "Enkratno geslo lahko vidi samo root."
 
 #: cui/__init__.py:48
 msgid "The web console is not running."
-msgstr ""
+msgstr "Spletna konzola se ne izvaja."
 
 #: cui/__init__.py:51 cui/ui/pages/web.py:150
 msgid "The web console asks for the password of root."
-msgstr ""
+msgstr "Spletna konzola zahteva geslo uporabnika root."
 
 #: cui/__init__.py:55 cui/ui/pages/overview.py:112 cui/ui/pages/web.py:222
 msgid "No one-time password could be made."
-msgstr ""
+msgstr "Enkratnega gesla ni bilo mogoče ustvariti."
 
 #: cui/__init__.py:57
 #, python-format
 msgid ""
 "One-time password for the web console: %(otp)s (works once, for 15 minutes)"
-msgstr ""
+msgstr "Enkratno geslo za spletno konzolo: %(otp)s (velja enkrat, 15 minut)"
 
 #: cui/repo.py:116
 msgid ""
 "Software repository selection has not been updated. Something went wrong "
 "while importing key file."
 msgstr ""
+"Izbira repozitorija programske opreme ni bila posodobljena. Pri uvozu "
+"datoteke s ključem je prišlo do napake."
 
 #: cui/repo.py:119
 msgid ""
 "The \"requests\" Python package is required to download the repository key "
 "but is not installed."
 msgstr ""
-"Za prenos ključa repozitorija je potreben paket Python \"requests\", ki pa "
-"ni nameščen."
+"Za prenos ključa repozitorija je potreben paket Python »requests«, ki pa ni "
+"nameščen."
 
 #: cui/repo.py:128
 #, python-format
 msgid "The grommunio repository is already set up in %s. Change it there."
-msgstr ""
+msgstr "Repozitorij grommunio je že nastavljen (%s). Spremenite ga tam."
 
 #: cui/repo.py:132
 msgid "download.grommunio.com cannot be reached."
-msgstr ""
+msgstr "Strežnik download.grommunio.com ni dosegljiv."
 
 #: cui/repo.py:134
 #, python-format
@@ -97,41 +97,48 @@ msgid ""
 "grommunio publishes no packages for this version of the operating system "
 "(%s)."
 msgstr ""
+"grommunio za to različico operacijskega sistema ne objavlja paketov (%s)."
 
 #: cui/repo.py:137
 msgid ""
 "Please check the credentials for \"supported\"-version or use \"community\"-"
 "version."
 msgstr ""
+"Preverite poverilnice za različico »supported« ali uporabite različico "
+"»community«."
 
 #: cui/repo.py:140
 #, python-format
 msgid "download.grommunio.com answered with HTTP status %d; try again later."
 msgstr ""
+"Strežnik download.grommunio.com je vrnil stanje HTTP %d; poskusite znova "
+"pozneje."
 
 #: cui/repo.py:165 cui/repo.py:194
 #, python-format
 msgid "Failed to write repo file %(path)s: %(err)s"
-msgstr ""
+msgstr "Datoteke repozitorija %(path)s ni bilo mogoče zapisati: %(err)s"
 
 #: cui/repo.py:168
 msgid "The repo file has not been changed."
-msgstr ""
+msgstr "Datoteka repozitorija ni bila spremenjena."
 
 #: cui/repo.py:171
 msgid ""
 "Fetching GPG-KEY file and refreshing repositories. This may take a while ..."
 msgstr ""
+"Prenašanje ključa GPG in osveževanje repozitorijev. To lahko nekaj časa "
+"traja …"
 
 #: cui/repo.py:176
 #, python-format
 msgid "Could not download the grommunio GPG key from %s."
-msgstr ""
+msgstr "Ključa GPG za grommunio ni bilo mogoče prenesti z naslova %s."
 
 #: cui/repo.py:184
 #, python-format
 msgid "Failed to write key file %(path)s: %(err)s"
-msgstr ""
+msgstr "Datoteke s ključem %(path)s ni bilo mogoče zapisati: %(err)s"
 
 #: cui/repo.py:202
 #, python-format
@@ -139,35 +146,37 @@ msgid ""
 "The repository has been set up, but the package lists could not be refreshed "
 "(%s)."
 msgstr ""
+"Repozitorij je nastavljen, vendar seznamov paketov ni bilo mogoče osvežiti "
+"(%s)."
 
 #: cui/repo.py:204
 msgid "Software repository selection has been updated."
-msgstr ""
+msgstr "Izbira repozitorija programske opreme je posodobljena."
 
 #: cui/status.py:92 cui/status.py:95 cui/status.py:97
 #: cui/ui/pages/passwords.py:79
 msgid "System password"
-msgstr ""
+msgstr "Sistemsko geslo"
 
 #: cui/status.py:92 cui/ui/pages/passwords.py:86
 msgid "set"
-msgstr ""
+msgstr "nastavljeno"
 
 #: cui/status.py:95 cui/ui/pages/passwords.py:87
 msgid "disabled"
-msgstr ""
+msgstr "onemogočeno"
 
 #: cui/status.py:97 cui/ui/pages/passwords.py:88
 msgid "not set"
-msgstr ""
+msgstr "ni nastavljeno"
 
-#: cui/status.py:100 cui/ui/pages/net.py:31 cui/ui/pages/net.py:34
+#: cui/status.py:100 cui/ui/pages/net.py:36 cui/ui/pages/net.py:39
 msgid "Network"
-msgstr ""
+msgstr "Omrežje"
 
 #: cui/status.py:101 cui/ui/pages/overview.py:166
 msgid "no address"
-msgstr ""
+msgstr "brez naslova"
 
 #: cui/status.py:105 cui/ui/pages/hostname.py:38 cui/ui/pages/hostname.py:54
 #: cui/ui/pages/hostname.py:79
@@ -177,217 +186,219 @@ msgstr "Ime gostitelja"
 #: cui/status.py:106
 #, python-format
 msgid "%s is not recommended"
-msgstr ""
+msgstr "Ime %s ni priporočljivo"
 
 #: cui/status.py:109 cui/ui/pages/region.py:57
 msgid "Time synchronization"
-msgstr ""
+msgstr "Sinhronizacija časa"
 
 #: cui/status.py:110 cui/ui/pages/region.py:58
 msgid "synchronized"
-msgstr ""
+msgstr "sinhroniziran"
 
 #: cui/status.py:110 cui/ui/pages/region.py:59
 msgid "not synchronized"
-msgstr ""
+msgstr "ni sinhroniziran"
 
 #: cui/status.py:113
 msgid "grommunio setup"
-msgstr ""
+msgstr "Nastavitev grommunio"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "completed"
-msgstr ""
+msgstr "končana"
 
 #: cui/status.py:114 cui/ui/pages/setup.py:42
 msgid "not run yet"
-msgstr ""
+msgstr "še ni izvedena"
 
 #: cui/status.py:117
 msgid "Web server"
-msgstr ""
+msgstr "Spletni strežnik"
 
 #: cui/status.py:118
 msgid "running"
-msgstr ""
+msgstr "se izvaja"
 
 #: cui/status.py:118
 msgid "not running"
-msgstr ""
+msgstr "se ne izvaja"
 
 #: cui/status.py:121
 msgid "Administration tools"
-msgstr ""
+msgstr "Skrbniška orodja"
 
 #: cui/status.py:122
 msgid "installed"
-msgstr ""
+msgstr "nameščena"
 
 #: cui/status.py:122
 msgid "not installed"
-msgstr ""
+msgstr "niso nameščena"
 
 #: cui/ui/app.py:110
 msgid "The terminal is too small."
-msgstr ""
+msgstr "Terminal je premajhen."
 
-#: cui/ui/app.py:546
+#: cui/ui/app.py:547
 msgid "locked"
-msgstr ""
+msgstr "zaklenjeno"
 
-#: cui/ui/app.py:548
+#: cui/ui/app.py:549
 msgid "read-only"
-msgstr ""
+msgstr "samo za branje"
 
-#: cui/ui/app.py:582 cui/ui/dialogs.py:224
+#: cui/ui/app.py:583 cui/ui/dialogs.py:224
 msgid "Select"
-msgstr ""
+msgstr "Izberi"
 
-#: cui/ui/app.py:583
+#: cui/ui/app.py:584
 msgid "Open"
-msgstr ""
+msgstr "Odpri"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:87
+#: cui/ui/app.py:587 cui/ui/dialogs.py:87
 msgid "Next"
-msgstr ""
+msgstr "Naprej"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:36
+#: cui/ui/app.py:587 cui/ui/dialogs.py:36
 msgid "Confirm"
-msgstr ""
+msgstr "Potrdi"
 
-#: cui/ui/app.py:587
+#: cui/ui/app.py:588
 msgid "Back"
-msgstr ""
+msgstr "Nazaj"
 
-#: cui/ui/app.py:589 cui/ui/app.py:626 cui/ui/dialogs.py:160
+#: cui/ui/app.py:590 cui/ui/app.py:627 cui/ui/dialogs.py:160
 #: cui/ui/dialogs.py:166 cui/ui/pages/web.py:166
 msgid "Login"
-msgstr ""
+msgstr "Prijava"
 
-#: cui/ui/app.py:592
+#: cui/ui/app.py:593
 msgid "Keyboard"
-msgstr ""
+msgstr "Tipkovnica"
 
-#: cui/ui/app.py:594
+#: cui/ui/app.py:595
 msgid "Color"
-msgstr ""
+msgstr "Barve"
 
-#: cui/ui/app.py:596 cui/ui/pages/tools.py:62
+#: cui/ui/app.py:597 cui/ui/pages/tools.py:62
 msgid "Exit"
-msgstr ""
+msgstr "Izhod"
 
-#: cui/ui/app.py:598 cui/ui/pages/web.py:245 cui/web/server.py:118
+#: cui/ui/app.py:599 cui/ui/pages/web.py:245 cui/web/server.py:118
 msgid "Log out"
-msgstr ""
+msgstr "Odjava"
 
-#: cui/ui/app.py:622
+#: cui/ui/app.py:623
 msgid "This page needs root privileges. Start grommunio-cui as root."
 msgstr ""
+"Ta stran zahteva pravice uporabnika root. Zaženite grommunio-cui kot root."
 
-#: cui/ui/app.py:625
+#: cui/ui/app.py:626
 msgid "Log in to view and change these settings."
-msgstr ""
+msgstr "Za ogled in spreminjanje teh nastavitev se prijavite."
 
-#: cui/ui/app.py:630
+#: cui/ui/app.py:631
 msgid "This page could not be displayed."
-msgstr ""
+msgstr "Te strani ni bilo mogoče prikazati."
 
-#: cui/ui/app.py:784
+#: cui/ui/app.py:785
 msgid "Unexpected error"
-msgstr ""
+msgstr "Nepričakovana napaka"
 
-#: cui/ui/app.py:858
+#: cui/ui/app.py:859
 msgid "Logged out."
-msgstr ""
+msgstr "Odjavljeni ste."
 
-#: cui/ui/app.py:877 cui/ui/app.py:887
+#: cui/ui/app.py:878 cui/ui/app.py:888
 msgid "Keyboard configuration"
-msgstr "Nastavitev tipkovnice"
+msgstr "Nastavitve tipkovnice"
 
-#: cui/ui/app.py:878
+#: cui/ui/app.py:879
 msgid "Could not enumerate keymaps (is localectl installed?)."
 msgstr ""
-"Razporeditev tipkovnice ni bilo mogoče našteti (ali je localectl nameščen?)."
+"Seznama razporeditev tipk ni bilo mogoče pridobiti (ali je localectl "
+"nameščen?)."
 
-#: cui/ui/app.py:888
+#: cui/ui/app.py:889
 msgid "Failed to set the keyboard layout."
-msgstr ""
+msgstr "Razporeditve tipk ni bilo mogoče nastaviti."
 
-#: cui/ui/app.py:890
+#: cui/ui/app.py:891
 #, python-format
 msgid "Keyboard layout set to %s."
-msgstr "Razporeditev tipkovnice nastavljena na %s."
+msgstr "Razporeditev tipk je nastavljena na %s."
 
-#: cui/ui/app.py:894
+#: cui/ui/app.py:895
 msgid "Setting keyboard layout"
-msgstr ""
+msgstr "Nastavljanje razporeditve tipk"
 
-#: cui/ui/app.py:898
+#: cui/ui/app.py:899
 msgid "Select keyboard layout"
-msgstr "Izberite razporeditev tipkovnice"
+msgstr "Izberite razporeditev tipk"
 
-#: cui/ui/app.py:905 cui/ui/pages/region.py:79
+#: cui/ui/app.py:906 cui/ui/pages/region.py:79
 msgid "Language configuration"
-msgstr ""
+msgstr "Nastavitve jezika"
 
-#: cui/ui/app.py:906
+#: cui/ui/app.py:907
 msgid "Failed to set the system language."
-msgstr ""
+msgstr "Sistemskega jezika ni bilo mogoče nastaviti."
 
-#: cui/ui/app.py:912
+#: cui/ui/app.py:913
 #, python-format
 msgid "System language set to %s."
-msgstr ""
+msgstr "Sistemski jezik je nastavljen na %s."
 
-#: cui/ui/app.py:914
+#: cui/ui/app.py:915
 msgid "Setting system language"
-msgstr ""
+msgstr "Nastavljanje sistemskega jezika"
 
 #: cui/ui/dialogs.py:36 cui/ui/dialogs.py:70 cui/ui/dialogs.py:86
 #: cui/ui/dialogs.py:87 cui/ui/dialogs.py:161 cui/ui/dialogs.py:225
-#: cui/ui/pages/net.py:194 cui/ui/pages/net.py:284 cui/ui/pages/net.py:307
+#: cui/ui/pages/net.py:202 cui/ui/pages/net.py:292 cui/ui/pages/net.py:315
 msgid "Cancel"
-msgstr ""
+msgstr "Prekliči"
 
 #: cui/ui/dialogs.py:48 cui/ui/dialogs.py:58
 msgid "OK"
-msgstr ""
+msgstr "V redu"
 
 #: cui/ui/dialogs.py:150
 msgid "User"
-msgstr ""
+msgstr "Uporabnik"
 
 #: cui/ui/dialogs.py:151 cui/ui/pages/software.py:53
 msgid "Password"
-msgstr ""
+msgstr "Geslo"
 
 #: cui/ui/dialogs.py:155
 msgid "Log in to change settings."
-msgstr ""
+msgstr "Za spreminjanje nastavitev se prijavite."
 
 #: cui/ui/dialogs.py:185
 msgid "Checking credentials"
-msgstr ""
+msgstr "Preverjanje poverilnic"
 
 #: cui/ui/dialogs.py:190
 msgid "Logging in is not possible: python3-pamela is not installed."
-msgstr ""
+msgstr "Prijava ni mogoča: paket python3-pamela ni nameščen."
 
 #: cui/ui/dialogs.py:202
 msgid "Incorrect credentials. Access denied!"
-msgstr ""
+msgstr "Napačne poverilnice. Dostop zavrnjen!"
 
 #: cui/ui/dialogs.py:225 cui/ui/dialogs.py:296
 msgid "Filter"
-msgstr ""
+msgstr "Filter"
 
 #: cui/ui/dialogs.py:225
 msgid "Apply"
-msgstr ""
+msgstr "Uporabi"
 
 #: cui/ui/dialogs.py:294
 msgid "No matches"
-msgstr ""
+msgstr "Ni zadetkov"
 
 #: cui/ui/pages/hostname.py:20
 msgid "The hostname must not be empty."
@@ -399,14 +410,14 @@ msgstr "Ime gostitelja ne sme biti daljše od 253 znakov."
 
 #: cui/ui/pages/hostname.py:25
 msgid "Each hostname label must be 1 to 63 characters long."
-msgstr "Vsaka oznaka imena gostitelja mora biti dolga od 1 do 63 znakov."
+msgstr "Vsak del imena gostitelja mora biti dolg od 1 do 63 znakov."
 
 #: cui/ui/pages/hostname.py:27
 msgid ""
 "Hostname labels may only contain letters, digits and hyphens, and must not "
 "start or end with a hyphen."
 msgstr ""
-"Oznake imena gostitelja smejo vsebovati le črke, števke in vezaje ter se ne "
+"Deli imena gostitelja smejo vsebovati le črke, števke in vezaje ter se ne "
 "smejo začeti ali končati z vezajem."
 
 #: cui/ui/pages/hostname.py:41
@@ -417,12 +428,12 @@ msgstr ""
 
 #: cui/ui/pages/hostname.py:52
 msgid "No hostname has been set yet. The current name is temporary."
-msgstr ""
+msgstr "Ime gostitelja še ni nastavljeno. Trenutno ime je začasno."
 
-#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:193 cui/ui/pages/net.py:306
+#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:201 cui/ui/pages/net.py:314
 #: cui/ui/pages/region.py:68 cui/ui/pages/software.py:57
 msgid "Save"
-msgstr ""
+msgstr "Shrani"
 
 #: cui/ui/pages/hostname.py:71
 msgid "Failed to set the hostname."
@@ -431,422 +442,435 @@ msgstr "Imena gostitelja ni bilo mogoče nastaviti."
 #: cui/ui/pages/hostname.py:74
 msgid "Hostname set, but /etc/hosts could not be updated."
 msgstr ""
-"Ime gostitelja je nastavljeno, vendar /etc/hosts ni bilo mogoče posodobiti."
+"Ime gostitelja je nastavljeno, vendar datoteke /etc/hosts ni bilo mogoče "
+"posodobiti."
 
 #: cui/ui/pages/hostname.py:81
 #, python-format
 msgid "Hostname set to %s."
-msgstr ""
+msgstr "Ime gostitelja je nastavljeno na %s."
 
 #: cui/ui/pages/hostname.py:84
 msgid "Setting hostname"
-msgstr ""
+msgstr "Nastavljanje imena gostitelja"
 
 #: cui/ui/pages/__init__.py:22 cui/ui/pages/overview.py:223
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 #: cui/ui/pages/__init__.py:25
 msgid "Tools"
-msgstr ""
+msgstr "Orodja"
 
 #: cui/ui/pages/logs.py:164
 msgid "Logs"
-msgstr ""
+msgstr "Dnevniki"
 
 #: cui/ui/pages/logs.py:167
 msgid "Messages of the grommunio services since the last boot."
-msgstr ""
+msgstr "Sporočila storitev grommunio od zadnjega zagona sistema."
 
 #: cui/ui/pages/logs.py:174
 msgid "Service"
-msgstr ""
+msgstr "Storitev"
 
 #: cui/ui/pages/logs.py:174
 msgid "Lines"
-msgstr ""
+msgstr "Vrstice"
 
 #: cui/ui/pages/logs.py:174
 msgid "Reload"
-msgstr ""
+msgstr "Osveži"
 
 #: cui/ui/pages/logs.py:194
 msgid "The Python module for the systemd journal is not installed."
-msgstr ""
+msgstr "Modul Python za dnevnik systemd ni nameščen."
 
 #: cui/ui/pages/logs.py:197 cui/ui/pages/software.py:100 cui/ui/pages/web.py:62
 #: cui/ui/pages/web.py:207 cui/ui/pages/web.py:217 cui/ui/pages/web.py:227
 msgid "One moment, please ..."
-msgstr ""
+msgstr "Trenutek, prosim …"
 
 #: cui/ui/pages/logs.py:220
 #, python-format
 msgid "%d lines"
-msgstr ""
+msgstr "Vrstice: %d"
 
 #: cui/ui/pages/logs.py:227
 msgid "No messages."
-msgstr ""
+msgstr "Ni sporočil."
 
-#: cui/ui/pages/net.py:36 cui/ui/pages/net.py:132
+#: cui/ui/pages/net.py:41 cui/ui/pages/net.py:140
 msgid "Create bond device"
-msgstr ""
+msgstr "Ustvari napravo bond"
 
-#: cui/ui/pages/net.py:43
+#: cui/ui/pages/net.py:48
 msgid ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
 msgstr ""
+"Ustvarite novo napravo bond. Izberite način, interval MIIMON in vsaj en "
+"fizični vmesnik."
 
-#: cui/ui/pages/net.py:46
+#: cui/ui/pages/net.py:51
 msgid "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
 msgstr ""
+"Ena vrednost na vrstico. Naslovi v zapisu CIDR; poti kot »<cilj> via "
+"<prehod>«."
 
-#: cui/ui/pages/net.py:48
+#: cui/ui/pages/net.py:53
 msgid "Interfaces, addresses, routes and name servers."
-msgstr ""
+msgstr "Vmesniki, naslovi, poti in imenski strežniki."
 
-#: cui/ui/pages/net.py:96
+#: cui/ui/pages/net.py:101 cui/ui/pages/net.py:118
 msgid "static"
-msgstr ""
+msgstr "statično"
 
-#: cui/ui/pages/net.py:117
-msgid "Interface"
-msgstr ""
-
-#: cui/ui/pages/net.py:117
-msgid "Type"
-msgstr ""
-
-#: cui/ui/pages/net.py:118 cui/ui/pages/web.py:72 cui/ui/pages/web.py:90
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:126 cui/ui/pages/web.py:72
+#: cui/ui/pages/web.py:90
 msgid "State"
-msgstr ""
+msgstr "Stanje"
 
-#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:158
-msgid "Addresses"
-msgstr ""
-
-#: cui/ui/pages/net.py:119 cui/ui/pages/net.py:295
-msgid "Mode"
-msgstr ""
-
-#: cui/ui/pages/net.py:121
-msgid "No network interfaces found."
-msgstr ""
-
-#: cui/ui/pages/net.py:124
-msgid "no IPv4"
-msgstr ""
-
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "up"
-msgstr ""
+msgstr "aktiven"
 
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "down"
-msgstr ""
+msgstr "neaktiven"
 
-#: cui/ui/pages/net.py:136
+#: cui/ui/pages/net.py:112 cui/ui/pages/net.py:114 cui/ui/pages/net.py:125
+msgid "Interface"
+msgstr "Vmesnik"
+
+#: cui/ui/pages/net.py:116 cui/ui/pages/net.py:125
+msgid "Type"
+msgstr "Vrsta"
+
+#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:127 cui/ui/pages/net.py:303
+msgid "Mode"
+msgstr "Način"
+
+#: cui/ui/pages/net.py:126 cui/ui/pages/net.py:166
+msgid "Addresses"
+msgstr "Naslovi"
+
+#: cui/ui/pages/net.py:129
+msgid "No network interfaces found."
+msgstr "Ni bilo najdenih omrežnih vmesnikov."
+
+#: cui/ui/pages/net.py:132
+msgid "no IPv4"
+msgstr "brez IPv4"
+
+#: cui/ui/pages/net.py:144
 msgid "Interfaces"
-msgstr ""
+msgstr "Vmesniki"
 
-#: cui/ui/pages/net.py:138
+#: cui/ui/pages/net.py:146
 msgid "Default gateway"
-msgstr ""
+msgstr "Privzeti prehod"
 
-#: cui/ui/pages/net.py:140 cui/ui/pages/net.py:166
+#: cui/ui/pages/net.py:148 cui/ui/pages/net.py:174
 msgid "DNS servers"
-msgstr ""
+msgstr "Strežniki DNS"
 
-#: cui/ui/pages/net.py:142
+#: cui/ui/pages/net.py:150
 msgid "Backend"
-msgstr ""
+msgstr "Zaledje"
 
-#: cui/ui/pages/net.py:143
+#: cui/ui/pages/net.py:151
 msgid "Routes and name servers"
-msgstr ""
+msgstr "Poti in imenski strežniki"
 
-#: cui/ui/pages/net.py:159
+#: cui/ui/pages/net.py:167 cui/ui/pages/net.py:222
 msgid "Gateway IPv4"
-msgstr ""
+msgstr "Prehod IPv4"
 
-#: cui/ui/pages/net.py:160
+#: cui/ui/pages/net.py:168 cui/ui/pages/net.py:223
 msgid "Gateway IPv6"
-msgstr ""
+msgstr "Prehod IPv6"
 
-#: cui/ui/pages/net.py:162
+#: cui/ui/pages/net.py:170
 msgid "Static routes"
-msgstr ""
+msgstr "Statične poti"
 
-#: cui/ui/pages/net.py:175
+#: cui/ui/pages/net.py:183
 msgid "Device"
-msgstr ""
+msgstr "Naprava"
 
-#: cui/ui/pages/net.py:187
+#: cui/ui/pages/net.py:195
 #, python-format
 msgid "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
 msgstr ""
+"Način bondinga: %(mode)s   MIIMON: %(miimon)d ms   Članski vmesniki: "
+"%(members)s"
 
-#: cui/ui/pages/net.py:190
+#: cui/ui/pages/net.py:198
 msgid "(none)"
-msgstr ""
+msgstr "(brez)"
 
-#: cui/ui/pages/net.py:210
+#: cui/ui/pages/net.py:218
 #, python-format
 msgid "Invalid address '%(addr)s': %(err)s"
-msgstr ""
-
-#: cui/ui/pages/net.py:219
-#, python-format
-msgid "Invalid %(label)s '%(gw)s': %(err)s"
-msgstr ""
+msgstr "Neveljaven naslov »%(addr)s«: %(err)s"
 
 #: cui/ui/pages/net.py:227
 #, python-format
-msgid "Invalid route '%(line)s': %(err)s"
-msgstr ""
+msgid "Invalid %(label)s '%(gw)s': %(err)s"
+msgstr "%(label)s: neveljavna vrednost »%(gw)s«: %(err)s"
 
-#: cui/ui/pages/net.py:237
+#: cui/ui/pages/net.py:235
+#, python-format
+msgid "Invalid route '%(line)s': %(err)s"
+msgstr "Neveljavna pot »%(line)s«: %(err)s"
+
+#: cui/ui/pages/net.py:245
 #, python-format
 msgid "Invalid DNS server '%(d)s': %(err)s"
-msgstr ""
+msgstr "Neveljaven strežnik DNS »%(d)s«: %(err)s"
 
-#: cui/ui/pages/net.py:266
+#: cui/ui/pages/net.py:274
 msgid "Network configuration"
-msgstr ""
+msgstr "Nastavitve omrežja"
 
-#: cui/ui/pages/net.py:267
+#: cui/ui/pages/net.py:275
 msgid "Failed to write the interface configuration."
-msgstr ""
+msgstr "Nastavitev vmesnika ni bilo mogoče zapisati."
 
-#: cui/ui/pages/net.py:269
+#: cui/ui/pages/net.py:277
 #, python-format
 msgid "Interface %(iface)s saved."
-msgstr ""
+msgstr "Vmesnik %(iface)s je shranjen."
 
-#: cui/ui/pages/net.py:272 cui/ui/pages/net.py:347
+#: cui/ui/pages/net.py:280 cui/ui/pages/net.py:355
 msgid "Applying network configuration"
-msgstr ""
-
-#: cui/ui/pages/net.py:282
-msgid "No physical interfaces available for bonding."
-msgstr ""
+msgstr "Uveljavljanje nastavitev omrežja"
 
 #: cui/ui/pages/net.py:290
-msgid "Bond name"
-msgstr ""
+msgid "No physical interfaces available for bonding."
+msgstr "Za bonding ni na voljo nobenega fizičnega vmesnika."
 
-#: cui/ui/pages/net.py:291
-msgid "MIIMON (ms)"
-msgstr ""
+#: cui/ui/pages/net.py:298
+msgid "Bond name"
+msgstr "Ime naprave"
 
 #: cui/ui/pages/net.py:299
-msgid "Members"
-msgstr ""
+msgid "MIIMON (ms)"
+msgstr "MIIMON (ms)"
 
-#: cui/ui/pages/net.py:317
-msgid "Bond name must look like 'bond0', 'bond1', ..."
-msgstr ""
+#: cui/ui/pages/net.py:307
+msgid "Members"
+msgstr "Članski vmesniki"
 
 #: cui/ui/pages/net.py:325
+msgid "Bond name must look like 'bond0', 'bond1', ..."
+msgstr "Ime naprave mora biti oblike »bond0«, »bond1« itd."
+
+#: cui/ui/pages/net.py:333
 msgid "MIIMON must be a positive integer (milliseconds)."
-msgstr ""
+msgstr "MIIMON mora biti pozitivno celo število (v milisekundah)."
 
-#: cui/ui/pages/net.py:331 cui/ui/pages/net.py:340
+#: cui/ui/pages/net.py:339 cui/ui/pages/net.py:348
 msgid "Bond creation"
-msgstr ""
+msgstr "Ustvarjanje naprave bond"
 
-#: cui/ui/pages/net.py:332
+#: cui/ui/pages/net.py:340
 msgid "Select at least one physical member."
-msgstr ""
+msgstr "Izberite vsaj en fizični vmesnik."
 
-#: cui/ui/pages/net.py:341
+#: cui/ui/pages/net.py:349
 msgid "Failed to create the bond device."
-msgstr ""
+msgstr "Naprave bond ni bilo mogoče ustvariti."
 
-#: cui/ui/pages/net.py:343
+#: cui/ui/pages/net.py:351
 #, python-format
 msgid "Bond %(name)s created with %(count)d members."
-msgstr ""
+msgstr "Naprava bond %(name)s je ustvarjena (članski vmesniki: %(count)d)."
 
 #: cui/ui/pages/overview.py:50
 msgid "Overview"
-msgstr ""
+msgstr "Pregled"
 
 #: cui/ui/pages/overview.py:56
 msgid "There are still some tasks missing to run/use grommunio."
-msgstr ""
+msgstr "Za uporabo grommunio je treba opraviti še nekaj korakov."
 
 #: cui/ui/pages/overview.py:57
 msgid "grommunio is set up on this system."
-msgstr ""
+msgstr "Nastavitev grommunio v tem sistemu je končana."
 
 #: cui/ui/pages/overview.py:87 cui/ui/pages/overview.py:92
 #: cui/ui/pages/overview.py:95 cui/ui/pages/overview.py:111
 #: cui/ui/pages/web.py:29 cui/ui/pages/web.py:84 cui/ui/pages/web.py:130
 #: cui/ui/pages/web.py:194 cui/ui/pages/web.py:222
 msgid "Web console"
-msgstr ""
+msgstr "Spletna konzola"
 
 #: cui/ui/pages/overview.py:88 cui/ui/pages/overview.py:99
 #: cui/ui/pages/web.py:141 cui/ui/pages/web.py:146 cui/web/server.py:113
 msgid "One-time password"
-msgstr ""
+msgstr "Enkratno geslo"
 
 #: cui/ui/pages/overview.py:101 cui/ui/pages/web.py:143
 #, python-format
 msgid "works once, until %s"
-msgstr ""
+msgstr "velja enkrat, do %s"
 
 #: cui/ui/pages/overview.py:106 cui/ui/pages/web.py:160
 msgid "Show one-time password"
-msgstr ""
+msgstr "Pokaži enkratno geslo"
 
 #: cui/ui/pages/overview.py:119
 msgid "Set system password"
-msgstr ""
+msgstr "Nastavi sistemsko geslo"
 
 #: cui/ui/pages/overview.py:120
 msgid "Configure network"
-msgstr ""
+msgstr "Nastavi omrežje"
 
 #: cui/ui/pages/overview.py:121
 msgid "Set hostname"
-msgstr ""
+msgstr "Nastavi ime gostitelja"
 
 #: cui/ui/pages/overview.py:122
 msgid "Run setup wizard"
-msgstr ""
+msgstr "Zaženi nastavitveni čarovnik"
 
 #: cui/ui/pages/overview.py:154
 msgid "Ready"
-msgstr ""
+msgstr "Pripravljeno"
 
 #: cui/ui/pages/overview.py:156
 msgid "Action needed"
-msgstr ""
+msgstr "Potrebno ukrepanje"
 
 #: cui/ui/pages/overview.py:158
 msgid "Warning"
-msgstr ""
+msgstr "Opozorilo"
 
 #: cui/ui/pages/overview.py:159 cui/ui/pages/passwords.py:89
 #: cui/ui/pages/setup.py:43
 msgid "Status"
-msgstr ""
+msgstr "Stanje"
 
 #: cui/ui/pages/overview.py:160
 #, python-format
 msgid "%(passed)d of %(all)d checks passed"
-msgstr ""
+msgstr "Uspešna preverjanja: %(passed)d od %(all)d"
 
 #: cui/ui/pages/overview.py:165 cui/ui/pages/web.py:93 cui/ui/pages/web.py:96
 msgid "Address"
-msgstr ""
+msgstr "Naslov"
 
 #: cui/ui/pages/overview.py:170
 msgid "Web interface"
-msgstr ""
+msgstr "Spletni vmesnik"
 
 #: cui/ui/pages/overview.py:172
 msgid "after setup"
-msgstr ""
+msgstr "po nastavitvi"
 
 #: cui/ui/pages/overview.py:174
 msgid "nginx is not running."
-msgstr ""
+msgstr "nginx se ne izvaja."
 
 #: cui/ui/pages/overview.py:179
 msgid "Administration"
-msgstr ""
+msgstr "Skrbništvo"
 
 #: cui/ui/pages/overview.py:202
 msgid "Setup"
-msgstr ""
+msgstr "Nastavitev"
 
 #: cui/ui/pages/overview.py:209
 msgid "Version"
-msgstr ""
+msgstr "Različica"
 
 #: cui/ui/pages/overview.py:210
 msgid "Kernel"
-msgstr ""
+msgstr "Jedro"
 
 #: cui/ui/pages/overview.py:211
 msgid "Processor"
-msgstr ""
+msgstr "Procesor"
 
 #: cui/ui/pages/overview.py:212
 msgid "Memory"
-msgstr ""
+msgstr "Pomnilnik"
 
 #: cui/ui/pages/overview.py:213
 msgid "Load"
-msgstr ""
+msgstr "Obremenitev"
 
 #: cui/ui/pages/overview.py:214
 msgid "Running since"
-msgstr ""
+msgstr "Deluje od"
 
 #: cui/ui/pages/overview.py:215
 msgid "Last login"
-msgstr ""
+msgstr "Zadnja prijava"
+
+#: cui/ui/pages/overview.py:215
+msgid "Unknown"
+msgstr "Neznano"
 
 #: cui/ui/pages/overview.py:228
 #, python-format
 msgid "%(used)s of %(total)s"
-msgstr ""
+msgstr "%(used)s od %(total)s"
 
 #: cui/ui/pages/passwords.py:28
 msgid "New password"
-msgstr ""
+msgstr "Novo geslo"
 
 #: cui/ui/pages/passwords.py:30
 msgid "Repeat password"
-msgstr ""
+msgstr "Ponovite geslo"
 
 #: cui/ui/pages/passwords.py:36
 msgid "Change password"
-msgstr ""
+msgstr "Spremeni geslo"
 
 #: cui/ui/pages/passwords.py:44
 msgid "The password must not be empty."
-msgstr ""
+msgstr "Geslo ne sme biti prazno."
 
 #: cui/ui/pages/passwords.py:49
 msgid "The passwords do not match."
-msgstr ""
+msgstr "Gesli se ne ujemata."
 
 #: cui/ui/pages/passwords.py:58
 msgid "The password could not be changed."
-msgstr ""
+msgstr "Gesla ni bilo mogoče spremeniti."
 
 #: cui/ui/pages/passwords.py:69
 msgid "Changing password"
-msgstr ""
+msgstr "Spreminjanje gesla"
 
 #: cui/ui/pages/passwords.py:82
 msgid ""
 "Password of the system user root. It protects this console and the web "
 "console."
 msgstr ""
+"Geslo sistemskega uporabnika root. Ščiti to konzolo in spletno konzolo."
 
 #: cui/ui/pages/passwords.py:96
 msgid "System password changed."
-msgstr ""
+msgstr "Sistemsko geslo je spremenjeno."
 
 #: cui/ui/pages/passwords.py:105
 msgid "Admin password"
-msgstr ""
+msgstr "Skrbniško geslo"
 
 #: cui/ui/pages/passwords.py:108
 msgid ""
 "Password of the administrator account of the administration web interface."
-msgstr ""
+msgstr "Geslo skrbniškega računa v skrbniškem spletnem vmesniku."
 
 #: cui/ui/pages/passwords.py:114
 msgid "grommunio-admin is not installed."
-msgstr ""
+msgstr "grommunio-admin ni nameščen."
 
 #: cui/ui/pages/passwords.py:122
 #, python-format
@@ -854,107 +878,113 @@ msgid ""
 "grommunio-admin on this system is too old for this. Update the system under "
 "\"%s\" and try again."
 msgstr ""
+"grommunio-admin v tem sistemu je za to prestar. Posodobite sistem na strani "
+"»%s« in poskusite znova."
 
 #: cui/ui/pages/passwords.py:124 cui/ui/pages/software.py:26
 msgid "Repository & updates"
-msgstr ""
+msgstr "Viri in posodobitve"
 
 #: cui/ui/pages/passwords.py:128
 msgid "Admin password changed."
-msgstr ""
+msgstr "Skrbniško geslo je spremenjeno."
 
 #: cui/ui/pages/region.py:28
 msgid "Time & language"
-msgstr ""
+msgstr "Čas in jezik"
 
 #: cui/ui/pages/region.py:31
 msgid "Language, keyboard layout, time zone and time servers."
-msgstr ""
+msgstr "Jezik, razporeditev tipk, časovni pas in časovni strežniki."
 
 #: cui/ui/pages/region.py:48
 msgid "System language"
-msgstr ""
+msgstr "Sistemski jezik"
 
 #: cui/ui/pages/region.py:50
 msgid "Keyboard layout"
-msgstr ""
+msgstr "Razporeditev tipk"
 
 #: cui/ui/pages/region.py:52
 msgid "Language"
-msgstr ""
+msgstr "Jezik"
 
 #: cui/ui/pages/region.py:54
 msgid "Timezone"
-msgstr ""
+msgstr "Časovni pas"
 
 #: cui/ui/pages/region.py:56
 msgid "Current time"
-msgstr ""
+msgstr "Trenutni čas"
 
 #: cui/ui/pages/region.py:60
 msgid "Date and time"
-msgstr ""
+msgstr "Datum in čas"
 
 #: cui/ui/pages/region.py:63
 msgid "Insert the NTP servers separated by <SPACE> char."
-msgstr ""
+msgstr "Vnesite strežnike NTP, ločene s presledki."
 
 #: cui/ui/pages/region.py:69 cui/ui/pages/region.py:125
 msgid "Time servers"
-msgstr ""
+msgstr "Časovni strežniki"
 
 #: cui/ui/pages/region.py:80
 msgid "Could not enumerate available locales (is localectl installed?)."
 msgstr ""
+"Seznama razpoložljivih krajevnih nastavitev ni bilo mogoče pridobiti (ali je "
+"localectl nameščen?)."
 
 #: cui/ui/pages/region.py:88
 msgid "Select system language"
-msgstr ""
+msgstr "Izberite sistemski jezik"
 
 #: cui/ui/pages/region.py:93 cui/ui/pages/region.py:103
 msgid "Timezone configuration"
-msgstr ""
+msgstr "Nastavitve časovnega pasu"
 
 #: cui/ui/pages/region.py:94
 msgid "Could not enumerate timezones (is timedatectl installed?)."
 msgstr ""
+"Seznama časovnih pasov ni bilo mogoče pridobiti (ali je timedatectl "
+"nameščen?)."
 
 #: cui/ui/pages/region.py:104
 msgid "Failed to set the system timezone."
-msgstr ""
+msgstr "Sistemskega časovnega pasu ni bilo mogoče nastaviti."
 
 #: cui/ui/pages/region.py:107
 #, python-format
 msgid "System timezone set to %s."
-msgstr ""
+msgstr "Sistemski časovni pas je nastavljen na %s."
 
 #: cui/ui/pages/region.py:110
 msgid "Setting timezone"
-msgstr ""
+msgstr "Nastavljanje časovnega pasu"
 
 #: cui/ui/pages/region.py:114
 msgid "Select system timezone"
-msgstr ""
+msgstr "Izberite sistemski časovni pas"
 
 #: cui/ui/pages/region.py:119
 msgid "Enter at least one time server."
-msgstr ""
+msgstr "Vnesite vsaj en časovni strežnik."
 
 #: cui/ui/pages/region.py:126
 msgid "The time servers could not be saved."
-msgstr ""
+msgstr "Časovnih strežnikov ni bilo mogoče shraniti."
 
 #: cui/ui/pages/region.py:128
 msgid "Time servers saved."
-msgstr ""
+msgstr "Časovni strežniki so shranjeni."
 
 #: cui/ui/pages/region.py:132
 msgid "Saving time servers"
-msgstr ""
+msgstr "Shranjevanje časovnih strežnikov"
 
 #: cui/ui/pages/setup.py:33
 msgid "Setup wizard"
-msgstr ""
+msgstr "Nastavitveni čarovnik"
 
 #: cui/ui/pages/setup.py:36
 msgid ""
@@ -962,137 +992,142 @@ msgid ""
 "grommunio databases, TLS certificates, services and the administration web "
 "user interface."
 msgstr ""
+"Zažene skript grommunio-setup za začetno nastavitev podatkovnih zbirk "
+"grommunio, potrdil TLS, storitev in skrbniškega spletnega vmesnika."
 
 #: cui/ui/pages/setup.py:46
 msgid "grommunio-setup is not installed."
-msgstr ""
+msgstr "grommunio-setup ni nameščen."
 
 #: cui/ui/pages/setup.py:48
 msgid "Run setup wizard again"
-msgstr ""
+msgstr "Ponovno zaženi čarovnik"
 
 #: cui/ui/pages/setup.py:48
 msgid "Start setup wizard"
-msgstr ""
+msgstr "Zaženi nastavitveni čarovnik"
 
 #: cui/ui/pages/software.py:29
 msgid "Source of the grommunio packages and system updates."
-msgstr ""
+msgstr "Vir paketov grommunio in sistemskih posodobitev."
 
 #: cui/ui/pages/software.py:42
 msgid "Use \"community\" repository"
-msgstr ""
+msgstr "Uporabi repozitorij »community«"
 
 #: cui/ui/pages/software.py:45
 msgid "Use \"supported\" repository"
-msgstr ""
+msgstr "Uporabi repozitorij »supported«"
 
 #: cui/ui/pages/software.py:52
 msgid "Username"
-msgstr ""
+msgstr "Uporabniško ime"
 
 #: cui/ui/pages/software.py:59
 msgid "Repository"
-msgstr ""
+msgstr "Repozitorij"
 
 #: cui/ui/pages/software.py:62
 msgid ""
 "Executes the system package manager for the installation of newer component "
 "versions."
 msgstr ""
+"Zažene sistemski upravljalnik paketov za namestitev novejših različic "
+"komponent."
 
 #: cui/ui/pages/software.py:66
 msgid "Update the system"
-msgstr ""
+msgstr "Posodobi sistem"
 
 #: cui/ui/pages/software.py:67
 msgid "Updates"
-msgstr ""
+msgstr "Posodobitve"
 
 #: cui/ui/pages/software.py:84
 msgid "Enter the username."
-msgstr ""
+msgstr "Vnesite uporabniško ime."
 
 #: cui/ui/pages/software.py:86
 msgid "Enter the password."
-msgstr ""
+msgstr "Vnesite geslo."
 
 #: cui/ui/pages/software.py:97
 msgid "Software repository selection"
-msgstr ""
+msgstr "Izbira repozitorija programske opreme"
 
 #: cui/ui/pages/software.py:109
 msgid "System update"
-msgstr ""
+msgstr "Posodobitev sistema"
 
 #: cui/ui/pages/software.py:110
 msgid "No supported package manager (zypper, dnf, apt-get) was found."
 msgstr ""
+"Podprtega upravljalnika paketov (zypper, dnf, apt-get) ni bilo mogoče najti."
 
 #: cui/ui/pages/software.py:115
 #, python-format
 msgid "Please wait while %s is invoked."
-msgstr ""
+msgstr "Počakajte, izvaja se %s."
 
 #: cui/ui/pages/software.py:119
 msgid "The update has been cancelled."
-msgstr ""
+msgstr "Posodobitev je bila preklicana."
 
 #: cui/ui/pages/software.py:122
 msgid "Press ENTER to return to the CUI."
-msgstr ""
+msgstr "Pritisnite Enter za vrnitev v CUI."
 
 #: cui/ui/pages/tools.py:21
 msgid "Terminal"
-msgstr ""
+msgstr "Terminal"
 
 #: cui/ui/pages/tools.py:24
 msgid "Starts terminal for advanced system configuration."
-msgstr ""
+msgstr "Zažene terminal za napredno nastavljanje sistema."
 
 #: cui/ui/pages/tools.py:29 cui/ui/pages/tools.py:38
 msgid "To return to the CUI, issue the `exit` command."
-msgstr ""
+msgstr "Za vrnitev v CUI vnesite ukaz `exit`."
 
 #: cui/ui/pages/tools.py:32
 msgid "Open terminal"
-msgstr ""
+msgstr "Odpri terminal"
 
 #: cui/ui/pages/tools.py:53
 msgid "Power"
-msgstr ""
+msgstr "Napajanje"
 
 #: cui/ui/pages/tools.py:56
 msgid "Restart or power off this system."
-msgstr ""
+msgstr "Ponovni zagon ali izklop tega sistema."
 
 #: cui/ui/pages/tools.py:59 cui/ui/pages/tools.py:67
 msgid "Reboot"
-msgstr ""
+msgstr "Znova zaženi"
 
 #: cui/ui/pages/tools.py:60 cui/ui/pages/tools.py:72 cui/ui/pages/tools.py:73
 msgid "Shutdown"
-msgstr ""
+msgstr "Izklopi"
 
 #: cui/ui/pages/tools.py:67
 msgid "The system will restart now."
-msgstr ""
+msgstr "Sistem se bo zdaj znova zagnal."
 
 #: cui/ui/pages/tools.py:72
 msgid "The system will shut down and power off."
-msgstr ""
+msgstr "Sistem se bo zaustavil in izklopil."
 
 #: cui/ui/pages/web.py:32
 msgid "This console in a web browser, over an encrypted connection."
-msgstr ""
+msgstr "Ta konzola v spletnem brskalniku prek šifrirane povezave."
 
 #: cui/ui/pages/web.py:65
 msgid "The web console is not installed on this system."
-msgstr ""
+msgstr "Spletna konzola v tem sistemu ni nameščena."
 
 #: cui/ui/pages/web.py:72
 msgid "off"
-msgstr ""
+msgstr "izklopljeno"
 
 #: cui/ui/pages/web.py:75
 #, python-format
@@ -1100,154 +1135,173 @@ msgid ""
 "Once switched on, the web console starts with the system and listens on port "
 "%d."
 msgstr ""
+"Ko jo vklopite, se spletna konzola zažene skupaj s sistemom in posluša na "
+"vratih %d."
 
 #: cui/ui/pages/web.py:79
 msgid "It is switched on but does not run; see Logs, grommunio-cui-web."
 msgstr ""
+"Vklopljena je, vendar se ne izvaja; glejte Dnevniki, grommunio-cui-web."
 
 #: cui/ui/pages/web.py:83
 msgid "Switch on"
-msgstr ""
+msgstr "Vklopi"
 
 #: cui/ui/pages/web.py:90
 msgid "on"
-msgstr ""
+msgstr "vklopljeno"
 
 #: cui/ui/pages/web.py:101 cui/ui/pages/web.py:212
 msgid "Firewall"
-msgstr ""
+msgstr "Požarni zid"
 
 #: cui/ui/pages/web.py:102
 #, python-format
 msgid "%(firewall)s blocks port %(port)d."
-msgstr ""
+msgstr "%(firewall)s blokira vrata %(port)d."
 
 #: cui/ui/pages/web.py:105 cui/ui/pages/web.py:109
 msgid "Certificate"
-msgstr ""
+msgstr "Potrdilo"
 
 #: cui/ui/pages/web.py:106
 msgid ""
 "self-signed: the browser warns about it. Compare the fingerprint it shows "
 "with this one:"
 msgstr ""
+"samopodpisano: brskalnik opozori nanj. Primerjajte prstni odtis, ki ga "
+"prikaže, s tem:"
 
 #: cui/ui/pages/web.py:110
 msgid ""
 "the certificate of grommunio (from the setup). If the browser warns about "
 "it, compare the fingerprint it shows with this one:"
 msgstr ""
+"potrdilo grommunio (iz nastavitvenega čarovnika). Če brskalnik opozori nanj, "
+"primerjajte prstni odtis, ki ga prikaže, s tem:"
 
 #: cui/ui/pages/web.py:117
 msgid "Session"
-msgstr ""
+msgstr "Seja"
 
 #: cui/ui/pages/web.py:118
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter."
 msgstr ""
+"Ukaz, zagnan v spletni konzoli, se še izvaja (posodobitev, nastavitveni "
+"čarovnik ali lupina) ali čaka na Enter."
 
 #: cui/ui/pages/web.py:124
 msgid "Open port"
-msgstr ""
+msgstr "Odpri vrata"
 
 #: cui/ui/pages/web.py:126 cui/ui/pages/web.py:231 cui/ui/pages/web.py:234
 msgid "End it"
-msgstr ""
+msgstr "Končaj ukaz"
 
 #: cui/ui/pages/web.py:127 cui/ui/pages/web.py:181
 msgid "Switch off"
-msgstr ""
+msgstr "Izklopi"
 
 #: cui/ui/pages/web.py:136
 msgid ""
 "root has no password yet, so the web console asks for a one-time password. "
 "Each one works once, for 15 minutes."
 msgstr ""
+"Uporabnik root še nima gesla, zato spletna konzola zahteva enkratno geslo. "
+"Vsako lahko uporabite enkrat v 15 minutah."
 
 #: cui/ui/pages/web.py:147
 msgid "shown here when you ask for one"
-msgstr ""
+msgstr "prikazano tukaj, ko ga zahtevate"
 
 #: cui/ui/pages/web.py:153 cui/ui/pages/web.py:156
 msgid "Logged in"
-msgstr ""
+msgstr "Prijavljen"
 
 #: cui/ui/pages/web.py:153
 msgid "nobody"
-msgstr ""
+msgstr "nihče"
 
 #: cui/ui/pages/web.py:156
 #, python-format
 msgid "from %(address)s since %(time)s"
-msgstr ""
+msgstr "z naslova %(address)s od %(time)s"
 
 #: cui/ui/pages/web.py:163 cui/ui/pages/web.py:242
 msgid "Log out web user"
-msgstr ""
+msgstr "Odjavi spletnega uporabnika"
 
 #: cui/ui/pages/web.py:175
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter. Switching off ends it."
 msgstr ""
+"Ukaz, zagnan v spletni konzoli, se še izvaja (posodobitev, nastavitveni "
+"čarovnik ali lupina) ali čaka na Enter. Izklop ga bo končal."
 
 #: cui/ui/pages/web.py:179
 msgid "The web console stops, and whoever is logged in to it is logged out."
 msgstr ""
+"Spletna konzola se bo ustavila, kdor koli je prijavljen vanjo, pa bo "
+"odjavljen."
 
 #: cui/ui/pages/web.py:191
 msgid "The web console could not be switched on."
-msgstr ""
+msgstr "Spletne konzole ni bilo mogoče vklopiti."
 
 #: cui/ui/pages/web.py:193
 msgid "The web console could not be switched off."
-msgstr ""
+msgstr "Spletne konzole ni bilo mogoče izklopiti."
 
 #: cui/ui/pages/web.py:213
 msgid "The port could not be opened."
-msgstr ""
+msgstr "Vrat ni bilo mogoče odpreti."
 
 #: cui/ui/pages/web.py:232
 msgid ""
 "Ends the command started in the web console, as if its terminal were closed. "
 "An update ended this way may leave the system half updated."
 msgstr ""
+"Konča ukaz, zagnan v spletni konzoli, kot da bi se njegov terminal zaprl. "
+"Tako prekinjena posodobitev lahko pusti sistem le delno posodobljen."
 
 #: cui/ui/pages/web.py:239
 msgid "The web user has been logged out."
-msgstr ""
+msgstr "Spletni uporabnik je bil odjavljen."
 
 #: cui/ui/pages/web.py:243
 msgid ""
 "The browser has to log in again. Programs started from the web console, such "
 "as an update, are left to finish."
 msgstr ""
+"Brskalnik se bo moral znova prijaviti. Programi, zagnani iz spletne konzole, "
+"na primer posodobitev, se bodo izvajali do konca."
 
-#: cui/util.py:190
+#: cui/util.py:246
 msgid "No name found"
-msgstr ""
+msgstr "Ime ni najdeno"
 
-#: cui/util.py:191 cui/util.py:200
+#: cui/util.py:247 cui/util.py:256
 msgid "No version detectable"
-msgstr ""
+msgstr "Različice ni mogoče zaznati"
 
 #: cui/web/server.py:103
 msgid "grommunio console"
-msgstr ""
+msgstr "Konzola grommunio"
 
 #: cui/web/server.py:104 cui/web/server.py:105
 msgid "Log in"
-msgstr ""
+msgstr "Prijava"
 
 #: cui/web/server.py:106
 msgid "Log in with the password of the system user root."
-msgstr ""
+msgstr "Prijavite se z geslom sistemskega uporabnika root."
 
 #: cui/web/server.py:107
 msgid "Password of root"
-msgstr ""
+msgstr "Geslo uporabnika root"
 
 #: cui/web/server.py:109
 msgid ""
@@ -1256,6 +1310,10 @@ msgid ""
 "password\" on the start page or under Tools, Web console; or run \"grommunio-"
 "cui --web-otp\" as root."
 msgstr ""
+"Sistemski uporabnik root še nima gesla, zato spletna konzola zahteva "
+"enkratno geslo. Na konzoli tega strežnika izberite »Pokaži enkratno geslo« "
+"na začetni strani ali pod Orodja, Spletna konzola; lahko pa kot root "
+"zaženete »grommunio-cui --web-otp«."
 
 #: cui/web/server.py:115
 msgid ""
@@ -1263,94 +1321,72 @@ msgid ""
 "shows its fingerprint under Tools, Web console. Compare it with the one your "
 "browser shows before you log in."
 msgstr ""
+"Če vas je brskalnik opozoril na potrdilo: konzola tega strežnika prikaže "
+"njegov prstni odtis pod Orodja, Spletna konzola. Pred prijavo ga primerjajte "
+"s tistim, ki ga prikaže vaš brskalnik."
 
 #: cui/web/server.py:119
 msgid "The connection was lost. Connecting again ..."
-msgstr ""
+msgstr "Povezava je bila prekinjena. Vnovično povezovanje …"
 
 #: cui/web/server.py:120
 msgid "If this persists, load the page again."
-msgstr ""
+msgstr "Če se to ponavlja, znova naložite stran."
 
 #: cui/web/server.py:121
 msgid "Load again"
-msgstr ""
+msgstr "Znova naloži"
 
 #: cui/web/server.py:122
 msgid "The console has been closed."
-msgstr ""
+msgstr "Konzola je bila zaprta."
 
 #: cui/web/server.py:123
 msgid "Start again"
-msgstr ""
+msgstr "Znova odpri"
 
 #: cui/web/server.py:124
 msgid "The console has been opened in another window."
-msgstr ""
+msgstr "Konzola je bila odprta v drugem oknu."
 
 #: cui/web/server.py:125
 msgid "Use it here"
-msgstr ""
+msgstr "Uporabi tukaj"
 
 #: cui/web/server.py:126
 msgid ""
 "A console started by an earlier version is still running a command. Finish "
 "it on the console of the server, or wait until it is done, then try again."
 msgstr ""
+"Konzola, ki jo je zagnala starejša različica, še izvaja ukaz. Končajte ga na "
+"konzoli strežnika ali počakajte, da se konča, nato poskusite znova."
 
 #: cui/web/server.py:129
 msgid "The server cannot be reached."
-msgstr ""
+msgstr "Strežnik ni dosegljiv."
 
 #: cui/web/server.py:130
 msgid "Try again"
-msgstr ""
+msgstr "Poskusi znova"
 
 #: cui/web/server.py:131
 msgid "The password is not correct."
-msgstr ""
+msgstr "Geslo ni pravilno."
 
 #: cui/web/server.py:132
 msgid ""
 "The one-time password is not correct, has been used, or is older than 15 "
 "minutes."
 msgstr ""
+"Enkratno geslo ni pravilno, je bilo že uporabljeno ali je starejše od 15 "
+"minut."
 
 #: cui/web/server.py:134
 #, python-format
 msgid "Too many failed attempts. Try again in %d seconds."
-msgstr ""
+msgstr "Preveč neuspešnih poskusov. Poskusite znova čez %d s."
 
 #: cui/web/server.py:135
 msgid ""
 "Logging in is not possible: python3-pamela is not installed on this server."
-msgstr ""
-
-#~ msgid ""
-#~ "Opens a dialog for selecting the console keyboard layout via localectl."
-#~ msgstr ""
-#~ "Odpre pogovorno okno za izbiro razporeditve tipkovnice konzole prek "
-#~ "localectl."
-
-#~ msgid "Change hostname"
-#~ msgstr "Spremeni ime gostitelja"
-
-#~ msgid "Opens a dialog for changing the system hostname via hostnamectl."
-#~ msgstr ""
-#~ "Odpre pogovorno okno za spremembo imena gostitelja sistema prek "
-#~ "hostnamectl."
-
-#~ msgid "Idle"
-#~ msgstr "Brez dela"
-
-#~ msgid "Opening keyboard layout selection"
-#~ msgstr "Odpiranje izbire razporeditve tipkovnice"
-
-#~ msgid "Opening hostname configuration"
-#~ msgstr "Odpiranje nastavitve imena gostitelja"
-
-#~ msgid "Hostname: "
-#~ msgstr "Ime gostitelja: "
-
-#~ msgid "Configure hostname"
-#~ msgstr "Nastavi ime gostitelja"
+msgstr "Prijava ni mogoča: paket python3-pamela na tem strežniku ni nameščen."

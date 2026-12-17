@@ -1,21 +1,19 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
-#, fuzzy
+# English translation of grommunio-cui.
+# Copyright (C) 2026 grommunio GmbH
+# This file is distributed under the same license as the grommunio-cui package.
 msgid ""
 msgstr ""
-"Project-Id-Version: grommunio CUI English\n"
+"Project-Id-Version: grommunio-cui 2.0\n"
 "Report-Msgid-Bugs-To: dev@grommunio.com\n"
-"POT-Creation-Date: 2026-12-10 16:16+0100\n"
-"PO-Revision-Date: 2022-10-25 22:45+0200\n"
-"Last-Translator: Noah Schmidt <noah.schmidt@grommunio.com>\n"
+"POT-Creation-Date: 2026-12-17 15:03+0100\n"
+"PO-Revision-Date: 2026-12-17 15:09+0100\n"
+"Last-Translator: grommunio <dev@grommunio.com>\n"
 "Language-Team: English <https://hosted.weblate.org/projects/>\n"
 "Language: en\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=ASCII\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: cui/__init__.py:20
 #, python-format
@@ -37,39 +35,42 @@ msgstr "\t\t-v/--debug: Verbose/Debugging mode."
 #: cui/__init__.py:25
 #, python-format
 msgid "\t\t--web: Run the web console (port %d)."
-msgstr ""
+msgstr "\t\t--web: Run the web console (port %d)."
 
 #: cui/__init__.py:26
 msgid "\t\t--web-otp: Make a one-time password for the web console."
-msgstr ""
+msgstr "\t\t--web-otp: Make a one-time password for the web console."
 
 #: cui/__init__.py:44
 msgid "Only root can see the one-time password."
-msgstr ""
+msgstr "Only root can see the one-time password."
 
 #: cui/__init__.py:48
 msgid "The web console is not running."
-msgstr ""
+msgstr "The web console is not running."
 
 #: cui/__init__.py:51 cui/ui/pages/web.py:150
 msgid "The web console asks for the password of root."
-msgstr ""
+msgstr "The web console asks for the password of root."
 
 #: cui/__init__.py:55 cui/ui/pages/overview.py:112 cui/ui/pages/web.py:222
 msgid "No one-time password could be made."
-msgstr ""
+msgstr "No one-time password could be made."
 
 #: cui/__init__.py:57
 #, python-format
 msgid ""
 "One-time password for the web console: %(otp)s (works once, for 15 minutes)"
 msgstr ""
+"One-time password for the web console: %(otp)s (works once, for 15 minutes)"
 
 #: cui/repo.py:116
 msgid ""
 "Software repository selection has not been updated. Something went wrong "
 "while importing key file."
-msgstr "Software repository selection has been updated."
+msgstr ""
+"Software repository selection has not been updated. Something went wrong "
+"while importing key file."
 
 #: cui/repo.py:119
 msgid ""
@@ -82,11 +83,11 @@ msgstr ""
 #: cui/repo.py:128
 #, python-format
 msgid "The grommunio repository is already set up in %s. Change it there."
-msgstr ""
+msgstr "The grommunio repository is already set up in %s. Change it there."
 
 #: cui/repo.py:132
 msgid "download.grommunio.com cannot be reached."
-msgstr ""
+msgstr "download.grommunio.com cannot be reached."
 
 #: cui/repo.py:134
 #, python-format
@@ -94,6 +95,8 @@ msgid ""
 "grommunio publishes no packages for this version of the operating system "
 "(%s)."
 msgstr ""
+"grommunio publishes no packages for this version of the operating system "
+"(%s)."
 
 #: cui/repo.py:137
 msgid ""
@@ -106,7 +109,7 @@ msgstr ""
 #: cui/repo.py:140
 #, python-format
 msgid "download.grommunio.com answered with HTTP status %d; try again later."
-msgstr ""
+msgstr "download.grommunio.com answered with HTTP status %d; try again later."
 
 #: cui/repo.py:165 cui/repo.py:194
 #, python-format
@@ -139,6 +142,8 @@ msgid ""
 "The repository has been set up, but the package lists could not be refreshed "
 "(%s)."
 msgstr ""
+"The repository has been set up, but the package lists could not be refreshed "
+"(%s)."
 
 #: cui/repo.py:204
 msgid "Software repository selection has been updated."
@@ -155,13 +160,13 @@ msgstr "set"
 
 #: cui/status.py:95 cui/ui/pages/passwords.py:87
 msgid "disabled"
-msgstr ""
+msgstr "disabled"
 
 #: cui/status.py:97 cui/ui/pages/passwords.py:88
 msgid "not set"
 msgstr "not set"
 
-#: cui/status.py:100 cui/ui/pages/net.py:31 cui/ui/pages/net.py:34
+#: cui/status.py:100 cui/ui/pages/net.py:36 cui/ui/pages/net.py:39
 msgid "Network"
 msgstr "Network"
 
@@ -231,120 +236,120 @@ msgstr "not installed"
 msgid "The terminal is too small."
 msgstr "The terminal is too small."
 
-#: cui/ui/app.py:546
+#: cui/ui/app.py:547
 msgid "locked"
 msgstr "locked"
 
-#: cui/ui/app.py:548
+#: cui/ui/app.py:549
 msgid "read-only"
 msgstr "read-only"
 
-#: cui/ui/app.py:582 cui/ui/dialogs.py:224
+#: cui/ui/app.py:583 cui/ui/dialogs.py:224
 msgid "Select"
 msgstr "Select"
 
-#: cui/ui/app.py:583
+#: cui/ui/app.py:584
 msgid "Open"
 msgstr "Open"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:87
+#: cui/ui/app.py:587 cui/ui/dialogs.py:87
 msgid "Next"
 msgstr "Next"
 
-#: cui/ui/app.py:586 cui/ui/dialogs.py:36
+#: cui/ui/app.py:587 cui/ui/dialogs.py:36
 msgid "Confirm"
 msgstr "Confirm"
 
-#: cui/ui/app.py:587
+#: cui/ui/app.py:588
 msgid "Back"
 msgstr "Back"
 
-#: cui/ui/app.py:589 cui/ui/app.py:626 cui/ui/dialogs.py:160
+#: cui/ui/app.py:590 cui/ui/app.py:627 cui/ui/dialogs.py:160
 #: cui/ui/dialogs.py:166 cui/ui/pages/web.py:166
 msgid "Login"
 msgstr "Login"
 
-#: cui/ui/app.py:592
+#: cui/ui/app.py:593
 msgid "Keyboard"
 msgstr "Keyboard"
 
-#: cui/ui/app.py:594
+#: cui/ui/app.py:595
 msgid "Color"
 msgstr "Color"
 
-#: cui/ui/app.py:596 cui/ui/pages/tools.py:62
+#: cui/ui/app.py:597 cui/ui/pages/tools.py:62
 msgid "Exit"
 msgstr "Exit"
 
-#: cui/ui/app.py:598 cui/ui/pages/web.py:245 cui/web/server.py:118
+#: cui/ui/app.py:599 cui/ui/pages/web.py:245 cui/web/server.py:118
 msgid "Log out"
 msgstr "Log out"
 
-#: cui/ui/app.py:622
+#: cui/ui/app.py:623
 msgid "This page needs root privileges. Start grommunio-cui as root."
 msgstr "This page needs root privileges. Start grommunio-cui as root."
 
-#: cui/ui/app.py:625
+#: cui/ui/app.py:626
 msgid "Log in to view and change these settings."
 msgstr "Log in to view and change these settings."
 
-#: cui/ui/app.py:630
+#: cui/ui/app.py:631
 msgid "This page could not be displayed."
 msgstr "This page could not be displayed."
 
-#: cui/ui/app.py:784
+#: cui/ui/app.py:785
 msgid "Unexpected error"
 msgstr "Unexpected error"
 
-#: cui/ui/app.py:858
+#: cui/ui/app.py:859
 msgid "Logged out."
 msgstr "Logged out."
 
-#: cui/ui/app.py:877 cui/ui/app.py:887
+#: cui/ui/app.py:878 cui/ui/app.py:888
 msgid "Keyboard configuration"
 msgstr "Keyboard configuration"
 
-#: cui/ui/app.py:878
+#: cui/ui/app.py:879
 msgid "Could not enumerate keymaps (is localectl installed?)."
 msgstr "Could not enumerate keymaps (is localectl installed?)."
 
-#: cui/ui/app.py:888
+#: cui/ui/app.py:889
 msgid "Failed to set the keyboard layout."
 msgstr "Failed to set the keyboard layout."
 
-#: cui/ui/app.py:890
+#: cui/ui/app.py:891
 #, python-format
 msgid "Keyboard layout set to %s."
 msgstr "Keyboard layout set to %s."
 
-#: cui/ui/app.py:894
+#: cui/ui/app.py:895
 msgid "Setting keyboard layout"
 msgstr "Setting keyboard layout"
 
-#: cui/ui/app.py:898
+#: cui/ui/app.py:899
 msgid "Select keyboard layout"
 msgstr "Select keyboard layout"
 
-#: cui/ui/app.py:905 cui/ui/pages/region.py:79
+#: cui/ui/app.py:906 cui/ui/pages/region.py:79
 msgid "Language configuration"
 msgstr "Language configuration"
 
-#: cui/ui/app.py:906
+#: cui/ui/app.py:907
 msgid "Failed to set the system language."
 msgstr "Failed to set the system language."
 
-#: cui/ui/app.py:912
+#: cui/ui/app.py:913
 #, python-format
 msgid "System language set to %s."
 msgstr "System language set to %s."
 
-#: cui/ui/app.py:914
+#: cui/ui/app.py:915
 msgid "Setting system language"
 msgstr "Setting system language"
 
 #: cui/ui/dialogs.py:36 cui/ui/dialogs.py:70 cui/ui/dialogs.py:86
 #: cui/ui/dialogs.py:87 cui/ui/dialogs.py:161 cui/ui/dialogs.py:225
-#: cui/ui/pages/net.py:194 cui/ui/pages/net.py:284 cui/ui/pages/net.py:307
+#: cui/ui/pages/net.py:202 cui/ui/pages/net.py:292 cui/ui/pages/net.py:315
 msgid "Cancel"
 msgstr "Cancel"
 
@@ -370,7 +375,7 @@ msgstr "Checking credentials"
 
 #: cui/ui/dialogs.py:190
 msgid "Logging in is not possible: python3-pamela is not installed."
-msgstr ""
+msgstr "Logging in is not possible: python3-pamela is not installed."
 
 #: cui/ui/dialogs.py:202
 msgid "Incorrect credentials. Access denied!"
@@ -386,7 +391,7 @@ msgstr "Apply"
 
 #: cui/ui/dialogs.py:294
 msgid "No matches"
-msgstr ""
+msgstr "No matches"
 
 #: cui/ui/pages/hostname.py:20
 msgid "The hostname must not be empty."
@@ -418,7 +423,7 @@ msgstr ""
 msgid "No hostname has been set yet. The current name is temporary."
 msgstr "No hostname has been set yet. The current name is temporary."
 
-#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:193 cui/ui/pages/net.py:306
+#: cui/ui/pages/hostname.py:58 cui/ui/pages/net.py:201 cui/ui/pages/net.py:314
 #: cui/ui/pages/region.py:68 cui/ui/pages/software.py:57
 msgid "Save"
 msgstr "Save"
@@ -486,11 +491,11 @@ msgstr "%d lines"
 msgid "No messages."
 msgstr "No messages."
 
-#: cui/ui/pages/net.py:36 cui/ui/pages/net.py:132
+#: cui/ui/pages/net.py:41 cui/ui/pages/net.py:140
 msgid "Create bond device"
 msgstr "Create bond device"
 
-#: cui/ui/pages/net.py:43
+#: cui/ui/pages/net.py:48
 msgid ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
@@ -498,173 +503,174 @@ msgstr ""
 "Create a new bond device. Pick the mode, the MIIMON interval and at least "
 "one physical member."
 
-#: cui/ui/pages/net.py:46
+#: cui/ui/pages/net.py:51
 msgid "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
 msgstr "One value per line. CIDR for addresses; '<dest> via <gw>' for routes."
 
-#: cui/ui/pages/net.py:48
+#: cui/ui/pages/net.py:53
 msgid "Interfaces, addresses, routes and name servers."
 msgstr "Interfaces, addresses, routes and name servers."
 
-#: cui/ui/pages/net.py:96
+#: cui/ui/pages/net.py:101 cui/ui/pages/net.py:118
 msgid "static"
 msgstr "static"
 
-#: cui/ui/pages/net.py:117
-msgid "Interface"
-msgstr "Interface"
-
-#: cui/ui/pages/net.py:117
-msgid "Type"
-msgstr "Type"
-
-#: cui/ui/pages/net.py:118 cui/ui/pages/web.py:72 cui/ui/pages/web.py:90
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:126 cui/ui/pages/web.py:72
+#: cui/ui/pages/web.py:90
 msgid "State"
 msgstr "State"
 
-#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:158
-msgid "Addresses"
-msgstr "Addresses"
-
-#: cui/ui/pages/net.py:119 cui/ui/pages/net.py:295
-msgid "Mode"
-msgstr "Mode"
-
-#: cui/ui/pages/net.py:121
-msgid "No network interfaces found."
-msgstr "No network interfaces found."
-
-#: cui/ui/pages/net.py:124
-msgid "no IPv4"
-msgstr "no IPv4"
-
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "up"
 msgstr "up"
 
-#: cui/ui/pages/net.py:125 cui/ui/pages/net.py:152
+#: cui/ui/pages/net.py:110 cui/ui/pages/net.py:133 cui/ui/pages/net.py:160
 msgid "down"
 msgstr "down"
 
-#: cui/ui/pages/net.py:136
+#: cui/ui/pages/net.py:112 cui/ui/pages/net.py:114 cui/ui/pages/net.py:125
+msgid "Interface"
+msgstr "Interface"
+
+#: cui/ui/pages/net.py:116 cui/ui/pages/net.py:125
+msgid "Type"
+msgstr "Type"
+
+#: cui/ui/pages/net.py:118 cui/ui/pages/net.py:127 cui/ui/pages/net.py:303
+msgid "Mode"
+msgstr "Mode"
+
+#: cui/ui/pages/net.py:126 cui/ui/pages/net.py:166
+msgid "Addresses"
+msgstr "Addresses"
+
+#: cui/ui/pages/net.py:129
+msgid "No network interfaces found."
+msgstr "No network interfaces found."
+
+#: cui/ui/pages/net.py:132
+msgid "no IPv4"
+msgstr "no IPv4"
+
+#: cui/ui/pages/net.py:144
 msgid "Interfaces"
 msgstr "Interfaces"
 
-#: cui/ui/pages/net.py:138
+#: cui/ui/pages/net.py:146
 msgid "Default gateway"
 msgstr "Default gateway"
 
-#: cui/ui/pages/net.py:140 cui/ui/pages/net.py:166
+#: cui/ui/pages/net.py:148 cui/ui/pages/net.py:174
 msgid "DNS servers"
 msgstr "DNS servers"
 
-#: cui/ui/pages/net.py:142
+#: cui/ui/pages/net.py:150
 msgid "Backend"
 msgstr "Backend"
 
-#: cui/ui/pages/net.py:143
+#: cui/ui/pages/net.py:151
 msgid "Routes and name servers"
 msgstr "Routes and name servers"
 
-#: cui/ui/pages/net.py:159
+#: cui/ui/pages/net.py:167 cui/ui/pages/net.py:222
 msgid "Gateway IPv4"
 msgstr "Gateway IPv4"
 
-#: cui/ui/pages/net.py:160
+#: cui/ui/pages/net.py:168 cui/ui/pages/net.py:223
 msgid "Gateway IPv6"
 msgstr "Gateway IPv6"
 
-#: cui/ui/pages/net.py:162
+#: cui/ui/pages/net.py:170
 msgid "Static routes"
 msgstr "Static routes"
 
-#: cui/ui/pages/net.py:175
+#: cui/ui/pages/net.py:183
 msgid "Device"
 msgstr "Device"
 
-#: cui/ui/pages/net.py:187
+#: cui/ui/pages/net.py:195
 #, python-format
 msgid "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
 msgstr "Bond mode: %(mode)s   MIIMON: %(miimon)d ms   Members: %(members)s"
 
-#: cui/ui/pages/net.py:190
+#: cui/ui/pages/net.py:198
 msgid "(none)"
 msgstr "(none)"
 
-#: cui/ui/pages/net.py:210
+#: cui/ui/pages/net.py:218
 #, python-format
 msgid "Invalid address '%(addr)s': %(err)s"
 msgstr "Invalid address '%(addr)s': %(err)s"
 
-#: cui/ui/pages/net.py:219
+#: cui/ui/pages/net.py:227
 #, python-format
 msgid "Invalid %(label)s '%(gw)s': %(err)s"
 msgstr "Invalid %(label)s '%(gw)s': %(err)s"
 
-#: cui/ui/pages/net.py:227
+#: cui/ui/pages/net.py:235
 #, python-format
 msgid "Invalid route '%(line)s': %(err)s"
 msgstr "Invalid route '%(line)s': %(err)s"
 
-#: cui/ui/pages/net.py:237
+#: cui/ui/pages/net.py:245
 #, python-format
 msgid "Invalid DNS server '%(d)s': %(err)s"
 msgstr "Invalid DNS server '%(d)s': %(err)s"
 
-#: cui/ui/pages/net.py:266
+#: cui/ui/pages/net.py:274
 msgid "Network configuration"
 msgstr "Network configuration"
 
-#: cui/ui/pages/net.py:267
+#: cui/ui/pages/net.py:275
 msgid "Failed to write the interface configuration."
 msgstr "Failed to write the interface configuration."
 
-#: cui/ui/pages/net.py:269
+#: cui/ui/pages/net.py:277
 #, python-format
 msgid "Interface %(iface)s saved."
 msgstr "Interface %(iface)s saved."
 
-#: cui/ui/pages/net.py:272 cui/ui/pages/net.py:347
+#: cui/ui/pages/net.py:280 cui/ui/pages/net.py:355
 msgid "Applying network configuration"
 msgstr "Applying network configuration"
 
-#: cui/ui/pages/net.py:282
+#: cui/ui/pages/net.py:290
 msgid "No physical interfaces available for bonding."
 msgstr "No physical interfaces available for bonding."
 
-#: cui/ui/pages/net.py:290
+#: cui/ui/pages/net.py:298
 msgid "Bond name"
 msgstr "Bond name"
 
-#: cui/ui/pages/net.py:291
+#: cui/ui/pages/net.py:299
 msgid "MIIMON (ms)"
 msgstr "MIIMON (ms)"
 
-#: cui/ui/pages/net.py:299
+#: cui/ui/pages/net.py:307
 msgid "Members"
 msgstr "Members"
 
-#: cui/ui/pages/net.py:317
+#: cui/ui/pages/net.py:325
 msgid "Bond name must look like 'bond0', 'bond1', ..."
 msgstr "Bond name must look like 'bond0', 'bond1', ..."
 
-#: cui/ui/pages/net.py:325
+#: cui/ui/pages/net.py:333
 msgid "MIIMON must be a positive integer (milliseconds)."
 msgstr "MIIMON must be a positive integer (milliseconds)."
 
-#: cui/ui/pages/net.py:331 cui/ui/pages/net.py:340
+#: cui/ui/pages/net.py:339 cui/ui/pages/net.py:348
 msgid "Bond creation"
 msgstr "Bond creation"
 
-#: cui/ui/pages/net.py:332
+#: cui/ui/pages/net.py:340
 msgid "Select at least one physical member."
 msgstr "Select at least one physical member."
 
-#: cui/ui/pages/net.py:341
+#: cui/ui/pages/net.py:349
 msgid "Failed to create the bond device."
 msgstr "Failed to create the bond device."
 
-#: cui/ui/pages/net.py:343
+#: cui/ui/pages/net.py:351
 #, python-format
 msgid "Bond %(name)s created with %(count)d members."
 msgstr "Bond %(name)s created with %(count)d members."
@@ -686,21 +692,21 @@ msgstr "grommunio is set up on this system."
 #: cui/ui/pages/web.py:29 cui/ui/pages/web.py:84 cui/ui/pages/web.py:130
 #: cui/ui/pages/web.py:194 cui/ui/pages/web.py:222
 msgid "Web console"
-msgstr ""
+msgstr "Web console"
 
 #: cui/ui/pages/overview.py:88 cui/ui/pages/overview.py:99
 #: cui/ui/pages/web.py:141 cui/ui/pages/web.py:146 cui/web/server.py:113
 msgid "One-time password"
-msgstr ""
+msgstr "One-time password"
 
 #: cui/ui/pages/overview.py:101 cui/ui/pages/web.py:143
 #, python-format
 msgid "works once, until %s"
-msgstr ""
+msgstr "works once, until %s"
 
 #: cui/ui/pages/overview.py:106 cui/ui/pages/web.py:160
 msgid "Show one-time password"
-msgstr ""
+msgstr "Show one-time password"
 
 #: cui/ui/pages/overview.py:119
 msgid "Set system password"
@@ -792,6 +798,10 @@ msgstr "Running since"
 msgid "Last login"
 msgstr "Last login"
 
+#: cui/ui/pages/overview.py:215
+msgid "Unknown"
+msgstr "Unknown"
+
 #: cui/ui/pages/overview.py:228
 #, python-format
 msgid "%(used)s of %(total)s"
@@ -830,6 +840,8 @@ msgid ""
 "Password of the system user root. It protects this console and the web "
 "console."
 msgstr ""
+"Password of the system user root. It protects this console and the web "
+"console."
 
 #: cui/ui/pages/passwords.py:96
 msgid "System password changed."
@@ -1044,7 +1056,7 @@ msgstr "Please wait while %s is invoked."
 
 #: cui/ui/pages/software.py:119
 msgid "The update has been cancelled."
-msgstr ""
+msgstr "The update has been cancelled."
 
 #: cui/ui/pages/software.py:122
 msgid "Press ENTER to return to the CUI."
@@ -1092,15 +1104,15 @@ msgstr "The system will shut down and power off."
 
 #: cui/ui/pages/web.py:32
 msgid "This console in a web browser, over an encrypted connection."
-msgstr ""
+msgstr "This console in a web browser, over an encrypted connection."
 
 #: cui/ui/pages/web.py:65
 msgid "The web console is not installed on this system."
-msgstr ""
+msgstr "The web console is not installed on this system."
 
 #: cui/ui/pages/web.py:72
 msgid "off"
-msgstr ""
+msgstr "off"
 
 #: cui/ui/pages/web.py:75
 #, python-format
@@ -1108,154 +1120,170 @@ msgid ""
 "Once switched on, the web console starts with the system and listens on port "
 "%d."
 msgstr ""
+"Once switched on, the web console starts with the system and listens on port "
+"%d."
 
 #: cui/ui/pages/web.py:79
 msgid "It is switched on but does not run; see Logs, grommunio-cui-web."
-msgstr ""
+msgstr "It is switched on but does not run; see Logs, grommunio-cui-web."
 
 #: cui/ui/pages/web.py:83
 msgid "Switch on"
-msgstr ""
+msgstr "Switch on"
 
 #: cui/ui/pages/web.py:90
 msgid "on"
-msgstr ""
+msgstr "on"
 
 #: cui/ui/pages/web.py:101 cui/ui/pages/web.py:212
 msgid "Firewall"
-msgstr ""
+msgstr "Firewall"
 
 #: cui/ui/pages/web.py:102
 #, python-format
 msgid "%(firewall)s blocks port %(port)d."
-msgstr ""
+msgstr "%(firewall)s blocks port %(port)d."
 
 #: cui/ui/pages/web.py:105 cui/ui/pages/web.py:109
 msgid "Certificate"
-msgstr ""
+msgstr "Certificate"
 
 #: cui/ui/pages/web.py:106
 msgid ""
 "self-signed: the browser warns about it. Compare the fingerprint it shows "
 "with this one:"
 msgstr ""
+"self-signed: the browser warns about it. Compare the fingerprint it shows "
+"with this one:"
 
 #: cui/ui/pages/web.py:110
 msgid ""
 "the certificate of grommunio (from the setup). If the browser warns about "
 "it, compare the fingerprint it shows with this one:"
 msgstr ""
+"the certificate of grommunio (from the setup). If the browser warns about "
+"it, compare the fingerprint it shows with this one:"
 
 #: cui/ui/pages/web.py:117
 msgid "Session"
-msgstr ""
+msgstr "Session"
 
 #: cui/ui/pages/web.py:118
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter."
 msgstr ""
+"A command started in the web console still runs (an update, the setup wizard "
+"or a shell), or waits for Enter."
 
 #: cui/ui/pages/web.py:124
 msgid "Open port"
-msgstr ""
+msgstr "Open port"
 
 #: cui/ui/pages/web.py:126 cui/ui/pages/web.py:231 cui/ui/pages/web.py:234
 msgid "End it"
-msgstr ""
+msgstr "End it"
 
 #: cui/ui/pages/web.py:127 cui/ui/pages/web.py:181
 msgid "Switch off"
-msgstr ""
+msgstr "Switch off"
 
 #: cui/ui/pages/web.py:136
 msgid ""
 "root has no password yet, so the web console asks for a one-time password. "
 "Each one works once, for 15 minutes."
 msgstr ""
+"root has no password yet, so the web console asks for a one-time password. "
+"Each one works once, for 15 minutes."
 
 #: cui/ui/pages/web.py:147
 msgid "shown here when you ask for one"
-msgstr ""
+msgstr "shown here when you ask for one"
 
 #: cui/ui/pages/web.py:153 cui/ui/pages/web.py:156
 msgid "Logged in"
-msgstr ""
+msgstr "Logged in"
 
 #: cui/ui/pages/web.py:153
 msgid "nobody"
-msgstr ""
+msgstr "nobody"
 
 #: cui/ui/pages/web.py:156
 #, python-format
 msgid "from %(address)s since %(time)s"
-msgstr ""
+msgstr "from %(address)s since %(time)s"
 
 #: cui/ui/pages/web.py:163 cui/ui/pages/web.py:242
 msgid "Log out web user"
-msgstr ""
+msgstr "Log out web user"
 
 #: cui/ui/pages/web.py:175
 msgid ""
 "A command started in the web console still runs (an update, the setup wizard "
 "or a shell), or waits for Enter. Switching off ends it."
 msgstr ""
+"A command started in the web console still runs (an update, the setup wizard "
+"or a shell), or waits for Enter. Switching off ends it."
 
 #: cui/ui/pages/web.py:179
 msgid "The web console stops, and whoever is logged in to it is logged out."
-msgstr ""
+msgstr "The web console stops, and whoever is logged in to it is logged out."
 
 #: cui/ui/pages/web.py:191
 msgid "The web console could not be switched on."
-msgstr ""
+msgstr "The web console could not be switched on."
 
 #: cui/ui/pages/web.py:193
 msgid "The web console could not be switched off."
-msgstr ""
+msgstr "The web console could not be switched off."
 
 #: cui/ui/pages/web.py:213
 msgid "The port could not be opened."
-msgstr ""
+msgstr "The port could not be opened."
 
 #: cui/ui/pages/web.py:232
 msgid ""
 "Ends the command started in the web console, as if its terminal were closed. "
 "An update ended this way may leave the system half updated."
 msgstr ""
+"Ends the command started in the web console, as if its terminal were closed. "
+"An update ended this way may leave the system half updated."
 
 #: cui/ui/pages/web.py:239
 msgid "The web user has been logged out."
-msgstr ""
+msgstr "The web user has been logged out."
 
 #: cui/ui/pages/web.py:243
 msgid ""
 "The browser has to log in again. Programs started from the web console, such "
 "as an update, are left to finish."
 msgstr ""
+"The browser has to log in again. Programs started from the web console, such "
+"as an update, are left to finish."
 
-#: cui/util.py:190
+#: cui/util.py:246
 msgid "No name found"
 msgstr "No name found"
 
-#: cui/util.py:191 cui/util.py:200
+#: cui/util.py:247 cui/util.py:256
 msgid "No version detectable"
 msgstr "No version detectable"
 
 #: cui/web/server.py:103
 msgid "grommunio console"
-msgstr ""
+msgstr "grommunio console"
 
 #: cui/web/server.py:104 cui/web/server.py:105
 msgid "Log in"
-msgstr ""
+msgstr "Log in"
 
 #: cui/web/server.py:106
 msgid "Log in with the password of the system user root."
-msgstr ""
+msgstr "Log in with the password of the system user root."
 
 #: cui/web/server.py:107
 msgid "Password of root"
-msgstr ""
+msgstr "Password of root"
 
 #: cui/web/server.py:109
 msgid ""
@@ -1264,6 +1292,10 @@ msgid ""
 "password\" on the start page or under Tools, Web console; or run \"grommunio-"
 "cui --web-otp\" as root."
 msgstr ""
+"The system user root has no password yet, so the web console asks for a one-"
+"time password. On the console of this server, choose \"Show one-time "
+"password\" on the start page or under Tools, Web console; or run \"grommunio-"
+"cui --web-otp\" as root."
 
 #: cui/web/server.py:115
 msgid ""
@@ -1271,493 +1303,73 @@ msgid ""
 "shows its fingerprint under Tools, Web console. Compare it with the one your "
 "browser shows before you log in."
 msgstr ""
+"If your browser warned about the certificate: the console of this server "
+"shows its fingerprint under Tools, Web console. Compare it with the one your "
+"browser shows before you log in."
 
 #: cui/web/server.py:119
 msgid "The connection was lost. Connecting again ..."
-msgstr ""
+msgstr "The connection was lost. Connecting again ..."
 
 #: cui/web/server.py:120
 msgid "If this persists, load the page again."
-msgstr ""
+msgstr "If this persists, load the page again."
 
 #: cui/web/server.py:121
 msgid "Load again"
-msgstr ""
+msgstr "Load again"
 
 #: cui/web/server.py:122
 msgid "The console has been closed."
-msgstr ""
+msgstr "The console has been closed."
 
 #: cui/web/server.py:123
 msgid "Start again"
-msgstr ""
+msgstr "Start again"
 
 #: cui/web/server.py:124
 msgid "The console has been opened in another window."
-msgstr ""
+msgstr "The console has been opened in another window."
 
 #: cui/web/server.py:125
 msgid "Use it here"
-msgstr ""
+msgstr "Use it here"
 
 #: cui/web/server.py:126
 msgid ""
 "A console started by an earlier version is still running a command. Finish "
 "it on the console of the server, or wait until it is done, then try again."
 msgstr ""
+"A console started by an earlier version is still running a command. Finish "
+"it on the console of the server, or wait until it is done, then try again."
 
 #: cui/web/server.py:129
 msgid "The server cannot be reached."
-msgstr ""
+msgstr "The server cannot be reached."
 
 #: cui/web/server.py:130
 msgid "Try again"
-msgstr ""
+msgstr "Try again"
 
 #: cui/web/server.py:131
 msgid "The password is not correct."
-msgstr ""
+msgstr "The password is not correct."
 
 #: cui/web/server.py:132
 msgid ""
 "The one-time password is not correct, has been used, or is older than 15 "
 "minutes."
 msgstr ""
+"The one-time password is not correct, has been used, or is older than 15 "
+"minutes."
 
 #: cui/web/server.py:134
 #, python-format
 msgid "Too many failed attempts. Try again in %d seconds."
-msgstr ""
+msgstr "Too many failed attempts. Try again in %d seconds."
 
 #: cui/web/server.py:135
 msgid ""
 "Logging in is not possible: python3-pamela is not installed on this server."
 msgstr ""
-
-#~ msgid ""
-#~ "Password of the system user root. It protects this console and is used "
-#~ "for SSH logins."
-#~ msgstr ""
-#~ "Password of the system user root. It protects this console and is used "
-#~ "for SSH logins."
-
-#~ msgid "DHCPv4"
-#~ msgstr "DHCPv4"
-
-#~ msgid "DHCPv6"
-#~ msgstr "DHCPv6"
-
-#~ msgid "Automatic"
-#~ msgstr "Automatic"
-
-#~ msgid "Check"
-#~ msgstr "Check"
-
-#~ msgid "Setup status"
-#~ msgstr "Setup status"
-
-#~ msgid "Administration web interface"
-#~ msgstr "Administration web interface"
-
-#~ msgid "All steps are completed."
-#~ msgstr "All steps are completed."
-
-#~ msgid "Available once the setup wizard has been completed."
-#~ msgstr "Available once the setup wizard has been completed."
-
-#~ msgid "System password is not set."
-#~ msgstr "System password is not set."
-
-#~ msgid "Network configuration is missing."
-#~ msgstr "Network configuration is missing."
-
-#~ msgid "grommunio-setup has not been run yet."
-#~ msgstr "grommunio-setup has not been run yet."
-
-#~ msgid "timesyncd configuration is missing."
-#~ msgstr "timesyncd configuration is missing."
-
-#~ msgid ""
-#~ "The \"requests\" Python package is required to validate supported "
-#~ "repository credentials but is not installed."
-#~ msgstr ""
-#~ "The \"requests\" Python package is required to validate supported "
-#~ "repository credentials but is not installed."
-
-#~ msgid " Average load: "
-#~ msgstr " Average load: "
-
-#, python-brace-format
-#~ msgid "Memory {used} used of {total} ({available} free)"
-#~ msgstr "Memory {used} used of {total} ({available} free)"
-
-#~ msgid "For further configuration, these URLs can be used:"
-#~ msgstr "For further configuration, these URLs can be used:"
-
-#~ msgid "It is generally NOT recommended to use localhost as hostname."
-#~ msgstr "It is generally NOT recommended to use localhost as hostname."
-
-#~ msgid "Boot Time: "
-#~ msgstr "Boot Time: "
-
-#, python-format
-#~ msgid "Last login time: %s"
-#~ msgstr "Last login time: %s"
-
-#, python-format
-#~ msgid "Current language / PPID: %(lang)s / %(ppid)d"
-#~ msgstr "Current language / PPID: %(lang)s / %(ppid)d"
-
-#~ msgid "Oops!"
-#~ msgstr "Oops!"
-
-#~ msgid "There should be nothing."
-#~ msgstr "There should be nothing."
-
-#~ msgid "Change admin-web password"
-#~ msgstr "Change admin-web password"
-
-#~ msgid "grommunio console user interface"
-#~ msgstr "grommunio console user interface"
-
-#, python-brace-format
-#~ msgid ""
-#~ "Active keyboard layout: {kbd}; color set: {colormode}{authorized_options}."
-#~ msgstr ""
-#~ "Active keyboard layout: {kbd}; color set: {colormode}{authorized_options}."
-
-#~ msgid "If you need help, press the 'L' key to view logs."
-#~ msgstr "If you need help, press the 'L' key to view logs."
-
-#~ msgid "Main Menu"
-#~ msgstr "Main Menu"
-
-#~ msgid "Here you can do the main actions"
-#~ msgstr "Here you can do the main actions"
-
-#~ msgid "Opens a dialog for selecting the system language via localectl."
-#~ msgstr "Opens a dialog for selecting the system language via localectl."
-
-#~ msgid ""
-#~ "Opens a dialog for selecting the console keyboard layout via localectl."
-#~ msgstr ""
-#~ "Opens a dialog for selecting the console keyboard layout via localectl."
-
-#~ msgid "Change system password"
-#~ msgstr "Change system password"
-
-#~ msgid "Password change"
-#~ msgstr "Password change"
-
-#~ msgid ""
-#~ "Opens a dialog for changing the password of the system root user. When a "
-#~ "password is set, you can login via ssh and rerun grommunio-cui."
-#~ msgstr ""
-#~ "Opens a dialog for changing the password of the system root user. When a "
-#~ "password is set, you can login via ssh and rerun grommunio-cui."
-
-#~ msgid "Network interface configuration"
-#~ msgstr "Network interface configuration"
-
-#~ msgid "Configuration of network"
-#~ msgstr "Configuration of network"
-
-#~ msgid ""
-#~ "Opens a dialog to configure network interfaces (DHCP or static IPv4/IPv6, "
-#~ "gateway, DNS). Uses systemd-networkd, NetworkManager or wicked depending "
-#~ "on what is active."
-#~ msgstr ""
-#~ "Opens a dialog to configure network interfaces (DHCP or static IPv4/IPv6, "
-#~ "gateway, DNS). Uses systemd-networkd, NetworkManager or wicked depending "
-#~ "on what is active."
-
-#~ msgid "Change hostname"
-#~ msgstr "Change hostname"
-
-#~ msgid "Opens a dialog for changing the system hostname via hostnamectl."
-#~ msgstr "Opens a dialog for changing the system hostname via hostnamectl."
-
-#~ msgid "Opens a dialog for selecting the system timezone via timedatectl."
-#~ msgstr "Opens a dialog for selecting the system timezone via timedatectl."
-
-#~ msgid "timesyncd configuration"
-#~ msgstr "timesyncd configuration"
-
-#~ msgid "timesyncd"
-#~ msgstr "timesyncd"
-
-#~ msgid ""
-#~ "Opens a simple configurator for configuring systemd-timesyncd as a "
-#~ "lightweight NTP client for time synchronization."
-#~ msgstr ""
-#~ "Opens a simple configurator for configuring systemd-timesyncd as a "
-#~ "lightweight NTP client for time synchronization."
-
-#~ msgid "Select software repositories"
-#~ msgstr "Select software repositories"
-
-#~ msgid "Software repositories selection"
-#~ msgstr "Software repositories selection"
-
-#~ msgid "Opens dialog for choosing software repositories."
-#~ msgstr "Opens dialog for choosing software repositories."
-
-#~ msgid "grommunio setup wizard"
-#~ msgstr "grommunio setup wizard"
-
-#~ msgid ""
-#~ "Opens a dialog for changing the password used by the administration web "
-#~ "interface."
-#~ msgstr ""
-#~ "Opens a dialog for changing the password used by the administration web "
-#~ "interface."
-
-#~ msgid "Reboot system."
-#~ msgstr "Reboot system."
-
-#~ msgid "Shutdown system."
-#~ msgstr "Shutdown system."
-
-#~ msgid "Shuts down the system and powers off."
-#~ msgstr "Shuts down the system and powers off."
-
-#~ msgid "Exit CUI"
-#~ msgstr "Exit CUI"
-
-#~ msgid "Idle"
-#~ msgstr "Idle"
-
-#~ msgid "Username: "
-#~ msgstr "Username: "
-
-#~ msgid "Password: "
-#~ msgstr "Password: "
-
-#~ msgid "Close"
-#~ msgstr "Close"
-
-#~ msgid "Add"
-#~ msgstr "Add"
-
-#~ msgid "Edit"
-#~ msgstr "Edit"
-
-#~ msgid "Details"
-#~ msgstr "Details"
-
-#~ msgid "Toggle"
-#~ msgstr "Toggle"
-
-#~ msgid "NOTHING"
-#~ msgstr "NOTHING"
-
-#~ msgid "Ok"
-#~ msgstr "Ok"
-
-#~ msgid "ok"
-#~ msgstr "ok"
-
-#~ msgid "was successful"
-#~ msgstr "was successful"
-
-#~ msgid "failed due to mismatching password values"
-#~ msgstr "failed due to mismatching password values"
-
-#~ msgid "failed"
-#~ msgstr "failed"
-
-#, python-format
-#~ msgid "System password reset %s!"
-#~ msgstr "System password reset %s!"
-
-#~ msgid "System password reset"
-#~ msgstr "System password reset"
-
-#~ msgid "cancel"
-#~ msgstr "cancel"
-
-#, python-format
-#~ msgid "Admin password reset %s!"
-#~ msgstr "Admin password reset %s!"
-
-#~ msgid "Admin password reset"
-#~ msgstr "Admin password reset"
-
-#~ msgid "save"
-#~ msgstr "save"
-
-#~ msgid "SAVE"
-#~ msgstr "SAVE"
-
-#, python-format
-#~ msgid "Timesyncd configuration change %s!"
-#~ msgstr "Timesyncd configuration change %s!"
-
-#~ msgid "Timesyncd Configuration"
-#~ msgstr "Timesyncd Configuration"
-
-#~ msgid "Are you sure?\n"
-#~ msgstr "Are you sure?\n"
-
-#~ msgid "After pressing OK, "
-#~ msgstr "After pressing OK, "
-
-#~ msgid "the system will reboot."
-#~ msgstr "the system will reboot."
-
-#~ msgid "the system will shut down and power off."
-#~ msgstr "the system will shut down and power off."
-
-#~ msgid "You need root privileges to use another user."
-#~ msgstr "You need root privileges to use another user."
-
-#, python-format
-#~ msgid "checking user %s with pass "
-#~ msgstr "checking user %s with pass "
-
-#~ msgid ", <F4> for Main-Menu"
-#~ msgstr ", <F4> for Main-Menu"
-
-#~ msgid "Password verification"
-#~ msgstr "Password verification"
-
-#, python-format
-#~ msgid "Login wrong! (%s)"
-#~ msgstr "Login wrong! (%s)"
-
-#~ msgid "UNKNOWN LABEL"
-#~ msgstr "UNKNOWN LABEL"
-
-#~ msgid "edit"
-#~ msgstr "edit"
-
-#~ msgid "Opening language selection"
-#~ msgstr "Opening language selection"
-
-#~ msgid "Opening keyboard layout selection"
-#~ msgstr "Opening keyboard layout selection"
-
-#~ msgid "Opening timezone selection"
-#~ msgstr "Opening timezone selection"
-
-#~ msgid "Opening hostname configuration"
-#~ msgstr "Opening hostname configuration"
-
-#~ msgid "Hostname: "
-#~ msgstr "Hostname: "
-
-#~ msgid "Configure hostname"
-#~ msgstr "Configure hostname"
-
-#~ msgid "Opening network configuration"
-#~ msgstr "Opening network configuration"
-
-#~ msgid "[ Create new bond device... ]"
-#~ msgstr "[ Create new bond device... ]"
-
-#, python-format
-#~ msgid ""
-#~ "Active backend: %s. Choose an interface and press Edit, or pick 'Create "
-#~ "new bond device' to set one up."
-#~ msgstr ""
-#~ "Active backend: %s. Choose an interface and press Edit, or pick 'Create "
-#~ "new bond device' to set one up."
-
-#~ msgid "Network interfaces"
-#~ msgstr "Network interfaces"
-
-#~ msgid "Addresses: "
-#~ msgstr "Addresses: "
-
-#~ msgid "Default gw v4: "
-#~ msgstr "Default gw v4: "
-
-#~ msgid "Default gw v6: "
-#~ msgstr "Default gw v6: "
-
-#~ msgid "Static routes: "
-#~ msgstr "Static routes: "
-
-#~ msgid "DNS servers: "
-#~ msgstr "DNS servers: "
-
-#, python-format
-#~ msgid "Interface: %(name)s (%(kind)s)"
-#~ msgstr "Interface: %(name)s (%(kind)s)"
-
-#, python-format
-#~ msgid "Edit interface %s"
-#~ msgstr "Edit interface %s"
-
-#~ msgid "No interface selected."
-#~ msgstr "No interface selected."
-
-#~ msgid "Bond name: "
-#~ msgstr "Bond name: "
-
-#~ msgid "MIIMON (ms): "
-#~ msgstr "MIIMON (ms): "
-
-#~ msgid "Mode:"
-#~ msgstr "Mode:"
-
-#~ msgid "Members:"
-#~ msgstr "Members:"
-
-#~ msgid ""
-#~ "If this is not that what you expected to see, you probably have "
-#~ "insufficient permissions."
-#~ msgstr ""
-#~ "If this is not that what you expected to see, you probably have "
-#~ "insufficient permissions."
-
-#~ msgid "Changing system password"
-#~ msgstr "Changing system password"
-
-#~ msgid "System Password Change"
-#~ msgstr "System Password Change"
-
-#~ msgid "Enter the new system password:"
-#~ msgstr "Enter the new system password:"
-
-#, python-format
-#~ msgid ""
-#~ "Use the arrow keys to switch between logfiles. <LEFT> and <RIGHT> switch "
-#~ "the logfile, while <+> and <-> changes the line count to view. (%s)"
-#~ msgstr ""
-#~ "Use the arrow keys to switch between logfiles. <LEFT> and <RIGHT> switch "
-#~ "the logfile, while <+> and <-> changes the line count to view. (%s)"
-
-#, python-format
-#~ msgid "Log file viewer has to open file {%s} ..."
-#~ msgstr "Log file viewer has to open file {%s} ..."
-
-#~ msgid "admin-web Password Change"
-#~ msgstr "admin-web Password Change"
-
-#~ msgid "Enter the new admin-web password:"
-#~ msgstr "Enter the new admin-web password:"
-
-#~ msgid "Opening timesyncd configuration"
-#~ msgstr "Opening timesyncd configuration"
-
-#~ msgid "Opening repository selection"
-#~ msgstr "Opening repository selection"
-
-#~ msgid "Login successful"
-#~ msgstr "Login successful"
-
-#~ msgid "Returning to main screen."
-#~ msgstr "Returning to main screen."
-
-#~ msgid "Opening keyboard configuration"
-#~ msgstr "Opening keyboard configuration"
-
-#~ msgid "Message"
-#~ msgstr "Message"
-
-#~ msgid "Input expected"
-#~ msgstr "Input expected"
-
-#~ msgid "No body"
-#~ msgstr "No body"
+"Logging in is not possible: python3-pamela is not installed on this server."
