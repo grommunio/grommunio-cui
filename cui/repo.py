@@ -3,8 +3,10 @@
 """The grommunio package repository: read, verify and write its setup."""
 import os
 import re
+import stat
 import subprocess
 import syslog
+import tempfile
 from pathlib import Path
 from typing import Callable, Optional, Tuple
 
@@ -105,6 +107,24 @@ def probe(channel: str, user: str = "", password: str = "") -> int:
         return 0
 
 
+def _license_credentials():
+    """(text, stat) of LICENSE_CREDENTIALS, or (None, None) unless it is a regular file."""
+    try:
+        # Not through a symlink, and without waiting on a pipe.
+        handle = os.open(LICENSE_CREDENTIALS, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
+    except OSError:
+        return None, None
+    try:
+        info = os.fstat(handle)
+        if not stat.S_ISREG(info.st_mode):
+            return None, None
+        return os.read(handle, 4096).decode("utf-8", "replace"), info
+    except OSError:
+        return None, None
+    finally:
+        os.close(handle)
+
+
 def store_license_credentials(user: str, password: str) -> None:
     """Keep the subscription credentials in LICENSE_CREDENTIALS, one line
     "user:password" as grommunio-admin writes it, for grommunio-admin and
@@ -118,22 +138,27 @@ def store_license_credentials(user: str, password: str) -> None:
                       "cannot be kept in %s" % LICENSE_CREDENTIALS)
         return
     text = "%s:%s" % (user, password)
+    old, info = _license_credentials()
+    if old is not None and old.strip() == text:
+        return
+    temporary = None
     try:
-        with open(LICENSE_CREDENTIALS, "r", encoding="utf-8") as handle:
-            if handle.read().strip() == text:
-                return
-    except OSError:
-        pass
-    try:
-        new = not os.path.exists(LICENSE_CREDENTIALS)
-        handle = os.open(LICENSE_CREDENTIALS, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o640)
+        owner = info if info is not None else os.stat(folder)
+        mode = info.st_mode & 0o777 if info is not None else 0o640
+        # The folder is not root's, so a new file takes the place of whatever is there.
+        handle, temporary = tempfile.mkstemp(dir=folder, prefix=".credentials.")
         with os.fdopen(handle, "w", encoding="utf-8") as stream:
             stream.write(text)
-        if new:
-            owner = os.stat(folder)
-            os.chown(LICENSE_CREDENTIALS, owner.st_uid, owner.st_gid)
+            os.fchown(handle, owner.st_uid, owner.st_gid)
+            os.fchmod(handle, mode)
+        os.replace(temporary, LICENSE_CREDENTIALS)
     except OSError as exc:
         syslog.syslog(syslog.LOG_WARNING, "Cannot write %s: %s" % (LICENSE_CREDENTIALS, exc))
+        if temporary is not None:
+            try:
+                os.unlink(temporary)
+            except OSError:
+                pass
 
 
 def credentials_valid(user: str, password: str) -> bool:
