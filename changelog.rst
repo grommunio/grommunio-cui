@@ -1,3 +1,10 @@
+unreleased
+==========
+
+* Choosing the "supported" repository also stores the credentials in
+  ``/etc/grommunio-admin-common/license/credentials.txt``, where
+  grommunio-admin and grommunio-repo read them.
+
 2.0 (2026-12-16)
 ================
 
